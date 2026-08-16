@@ -1,0 +1,375 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>AK STAR STORE</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-error": "#ffffff",
+                      "surface-container-low": "#f5f2fb",
+                      "outline": "#767683",
+                      "tertiary-container": "#5c1800",
+                      "on-primary-fixed-variant": "#343d96",
+                      "tertiary": "#380b00",
+                      "secondary-container": "#0f6df3",
+                      "on-primary-fixed": "#000767",
+                      "on-tertiary": "#ffffff",
+                      "surface-container-highest": "#e4e1ea",
+                      "outline-variant": "#c6c5d4",
+                      "secondary-fixed": "#d9e2ff",
+                      "error": "#ba1a1a",
+                      "background": "#fbf8ff",
+                      "surface-bright": "#fbf8ff",
+                      "surface-dim": "#dbd9e1",
+                      "on-tertiary-fixed": "#390c00",
+                      "error-container": "#ffdad6",
+                      "surface-container-high": "#eae7ef",
+                      "inverse-on-surface": "#f2eff8",
+                      "on-tertiary-fixed-variant": "#7b2e12",
+                      "secondary-fixed-dim": "#b0c6ff",
+                      "on-error-container": "#93000a",
+                      "inverse-surface": "#303036",
+                      "primary-fixed": "#e0e0ff",
+                      "surface-container-lowest": "#ffffff",
+                      "on-surface": "#1b1b21",
+                      "on-background": "#1b1b21",
+                      "primary-container": "#1a237e",
+                      "primary-fixed-dim": "#bdc2ff",
+                      "on-secondary": "#ffffff",
+                      "on-primary": "#ffffff",
+                      "tertiary-fixed-dim": "#ffb59d",
+                      "on-surface-variant": "#454652",
+                      "on-secondary-container": "#fefcff",
+                      "on-secondary-fixed": "#001945",
+                      "tertiary-fixed": "#ffdbd0",
+                      "surface-variant": "#e4e1ea",
+                      "inverse-primary": "#bdc2ff",
+                      "surface-container": "#efecf5",
+                      "surface": "#fbf8ff",
+                      "on-secondary-fixed-variant": "#00429b",
+                      "surface-tint": "#4c56af",
+                      "secondary": "#0056c5",
+                      "on-primary-container": "#8690ee",
+                      "on-tertiary-container": "#e17c5a",
+                      "primary": "#000666"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin-desktop": "64px",
+                      "sm": "8px",
+                      "base": "4px",
+                      "lg": "24px",
+                      "margin-mobile": "16px",
+                      "gutter": "16px",
+                      "xl": "32px",
+                      "xs": "4px",
+                      "md": "16px"
+              },
+              "fontFamily": {
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "label-md": [
+                              "Inter"
+                      ],
+                      "price-display": [
+                              "Inter"
+                      ],
+                      "headline-sm": [
+                              "Inter"
+                      ],
+                      "headline-md": [
+                              "Inter"
+                      ],
+                      "display-lg": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "body-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-lg": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-md": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "price-display": [
+                              "22px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-sm": [
+                              "20px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        /* Base styles to ensure proper rendering */
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        
+        /* Hide scrollbar for horizontal scrolling containers */
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen pb-[80px] md:pb-0 font-body-md text-body-md" data-mode="connect">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface-dim font-headline-md text-headline-md docked full-width top-0 sticky z-50 border-b border-outline-variant dark:border-outline shadow-sm"><div class="flex items-center justify-between px-margin-mobile h-16 w-full max-w-7xl mx-auto">
+<div class="flex items-center gap-2">
+<button class="text-on-surface-variant hover:bg-surface-container-low transition-colors active:scale-95 duration-100 p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="font-display-lg text-display-lg font-bold text-primary dark:text-primary-fixed-dim tracking-tight">{{DATA:COMPONENTS:COMPONENTS_42[0].headline}}</h1>
+</div>
+<div class="flex items-center gap-2">
+<button class="text-on-surface-variant hover:bg-surface-container-low transition-colors active:scale-95 duration-100 p-2 rounded-full flex items-center justify-center hidden md:flex">
+<span class="material-symbols-outlined">search</span>
+</button>
+<div class="flex items-center gap-2">
+<span class="hidden md:block font-label-md text-on-surface-variant">Welcome, {{user.name}}</span>
+<div class="w-8 h-8 rounded-full overflow-hidden border border-outline-variant">
+<img alt="{{user.name}}" class="w-full h-full object-cover" src="{{user.profile_image_url}}">
+</div>
+</div>
+</div>
+</div></header>
+<main class="max-w-7xl mx-auto w-full">
+<!-- Search Mobile Only -->
+<div class="px-margin-mobile py-sm md:hidden w-full">
+<div class="relative w-full">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline">search</span>
+<input class="w-full bg-surface-container-highest border border-outline-variant rounded-lg py-2 pl-10 pr-4 text-body-md font-body-md focus:border-secondary focus:ring-1 focus:ring-secondary outline-none transition-all placeholder:text-outline-variant shadow-sm" placeholder="Search apps..." type="text">
+</div>
+</div>
+<!-- Hero: Featured Apps Carousel -->
+{% if apps.featured %}
+<section class="mt-lg md:mt-xl px-margin-mobile">
+<div class="relative w-full h-[240px] md:h-[400px] rounded-xl overflow-hidden shadow-[0_4px_20px_rgba(26,35,126,0.05)] border border-outline-variant level-1">
+<div class="absolute inset-0 bg-gradient-to-r from-primary-container/80 to-transparent z-10 flex flex-col justify-end p-lg">
+<span class="bg-secondary-container text-on-secondary-container font-label-md text-label-md px-2 py-1 rounded-sm w-max mb-sm">Featured</span>
+<h2 class="font-display-lg text-display-lg text-on-primary leading-tight">{{apps.featured.name}}</h2>
+<p class="font-body-lg text-body-lg text-inverse-on-surface mt-xs max-w-md opacity-90">{{apps.featured.description}}</p>
+<div class="mt-md flex items-center gap-md">
+<button class="bg-secondary text-on-secondary font-label-md text-label-md px-lg py-2 rounded-lg hover:bg-secondary/90 transition-colors shadow-sm active:scale-95" onclick="window.location.href='/checkout?app_id=' + '{{apps.featured.id}}'">Get Premium</button>
+<button class="text-on-primary font-label-md text-label-md flex items-center gap-1 hover:underline">Learn More <span class="material-symbols-outlined text-[18px]">chevron_right</span></button>
+</div>
+</div>
+<div class="absolute inset-0 bg-cover bg-center w-full h-full" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBHefaDvvTCMFWvzrgcJoF9j20H4Kl3WbakiiWs-RDhvTm6e71mtG0jiEvu3gkBPl6QhdsXccT4fOoMSK2tqOEUX-jXKTZUcZfXIucsQQTbpqEPbZrBfHoe43pWgxsxZGdDO6lf3Zq6n3R470LzYTz7oY91Kdr8Y5jcATeE0xZNHr5RQt7yKdvzdii5rdVtApRmCcLgTKCtpydeO70F5nGLefYxtZACbvaIYYdBMDuP23yMdAJMUkKtvw')"></div>
+</div>
+</section>
+{% endif %}
+<!-- Free Trial Apps (Horizontal Scroll) -->
+<section class="mt-xl px-margin-mobile overflow-hidden">
+<div class="flex items-center justify-between mb-md">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold tracking-tight">Free Trial Apps</h3>
+<a class="font-label-md text-label-md text-secondary hover:text-secondary-fixed-variant transition-colors flex items-center gap-1" href="/apps?filter=trial">See All <span class="material-symbols-outlined text-[16px] align-middle">arrow_forward</span></a>
+</div>
+<div class="flex gap-md overflow-x-auto hide-scrollbar pb-sm -mx-margin-mobile px-margin-mobile">{% for app in apps.free_trial %}
+<div class="min-w-[280px] md:min-w-[320px] bg-surface rounded-xl border border-outline-variant shadow-[0_4px_20px_rgba(26,35,126,0.05)] p-md flex flex-col hover:border-secondary hover:shadow-[0_8px_30px_rgba(26,35,126,0.1)] transition-all">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-sm">
+<div class="w-12 h-12 bg-surface-container-high rounded-lg flex items-center justify-center border border-outline-variant shrink-0 overflow-hidden">
+<img alt="{{app.name}}" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDiJMVTkCAUUGQnsExvUaO7xEJbshls2aoGOphW-eKkak1LnGEUcbRO1LC1LYHVsKnRKqc_Z3GR2fmfyUlULs1d55bmRKKmHSrc7g1HX7aExQb2Zfs21Q4W_EPFOStRl1Vdfe7xTimBS8COMSJBQ-4m9PDYq5wvDOyKyLG7aPCpEKjiOYQk1epZDUXdw28cqO8L6hHZnH9OUBzJCjvNFEdr1s35hSnWG3CpWg5xFuOXBxh7omQQ0KGJg">
+</div>
+<div>
+<h4 class="font-body-lg text-body-lg text-on-surface font-semibold line-clamp-1">{{app.name}}</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">{{app.category}}</p>
+</div>
+</div>
+<span class="bg-primary-container text-on-primary-container font-label-md text-label-md px-2 py-1 rounded-sm border border-primary-container whitespace-nowrap">{{app.trial_period}} Days Trial</span>
+</div>
+<div class="mt-md pt-sm border-t border-outline-variant flex items-end justify-between">
+<div>
+<p class="font-body-md text-body-md text-on-surface-variant">After trial</p>
+<p class="font-price-display text-price-display text-primary">{{app.currency}}{{app.price}}<span class="font-body-md text-body-md text-on-surface-variant font-normal">/{{app.billing_cycle}}</span></p>
+</div>
+<button class="border border-secondary text-secondary font-label-md text-label-md px-4 py-2 rounded-lg hover:bg-secondary-fixed transition-colors">Start Trial</button>
+</div>
+</div>
+{% endfor %}</div>
+</section>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-xl px-margin-mobile mt-xl mb-xl">
+<!-- Premium Apps Grid -->
+<section class="col-span-1 md:col-span-2">
+<div class="flex items-center justify-between mb-md">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold tracking-tight">Premium Apps</h3>
+<a class="font-label-md text-label-md text-secondary hover:text-secondary-fixed-variant transition-colors flex items-center gap-1" href="/apps?filter=premium">See All <span class="material-symbols-outlined text-[16px] align-middle">arrow_forward</span></a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-md">{% for app in apps.premium %}
+<div class="bg-surface rounded-xl border border-outline-variant shadow-[0_4px_20px_rgba(26,35,126,0.05)] p-md flex flex-col hover:border-secondary hover:shadow-[0_8px_30px_rgba(26,35,126,0.1)] transition-all">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-sm">
+<div class="w-14 h-14 bg-surface-container-high rounded-lg flex items-center justify-center border border-outline-variant shrink-0 overflow-hidden">
+<img alt="{{app.name}}" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIlGwPOijswxJUM97kxwpZ-IJl5vsUMFJX75YY_WVkiotiwgsy6R5Nk6BVxOLXAImHnnxZAIxW5ztTKZlJ2rSSyhDVwQuxVsfXX7E4GFSUSjQ8xmQ4SHvqhWB39Go4PR2uO3_C55KoMccmupjbOMUR5V5LQOyjR2J7wHYl6Vr_2QFWjbVJh_muaCpYG3acEQN4ZzHv98YW-VL_f05D2Nj6z6B1IykR3UR0dSr2H9mT4SqprJbo-3I67Q">
+</div>
+<div>
+<h4 class="font-body-lg text-body-lg text-on-surface font-semibold line-clamp-1">{{app.name}}</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">{{app.category}}</p>
+</div>
+</div>
+<span class="bg-[#0f6df3] text-[#ffffff] font-label-md text-label-md px-2 py-1 rounded-sm border border-[#0f6df3] whitespace-nowrap flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">star</span> Premium</span>
+</div>
+<div class="grid grid-cols-2 gap-2 mt-md">
+<div class="bg-surface-container-low p-2 rounded">
+<p class="font-label-md text-label-md text-on-surface-variant">License</p>
+<p class="font-body-sm text-body-sm text-on-surface font-medium">{{app.license_type}}</p>
+</div>
+<div class="bg-surface-container-low p-2 rounded">
+<p class="font-label-md text-label-md text-on-surface-variant">Version</p>
+<p class="font-body-sm text-body-sm text-on-surface font-medium">{{app.version}}</p>
+</div>
+</div>
+<div class="mt-md pt-sm border-t border-outline-variant flex items-center justify-between">
+<p class="font-price-display text-price-display text-primary">{{app.currency}}{{app.price}}</p>
+<button class="bg-secondary text-on-secondary font-label-md text-label-md px-4 py-2 rounded-lg hover:bg-secondary/90 transition-colors shadow-sm" onclick="window.location.href='/checkout?app_id=' + '{{app.id}}'">Buy Now</button>
+</div>
+</div>
+{% endfor %}</div>
+</section>
+<!-- Categories & Best Sellers Sidebar -->
+<aside class="col-span-1 flex flex-col gap-lg">
+<!-- Categories Bento -->
+<div class="bg-surface rounded-xl border border-outline-variant shadow-[0_4px_20px_rgba(26,35,126,0.05)] p-md">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-md font-bold tracking-tight">Categories</h3>
+<div class="grid grid-cols-2 gap-2 w-full">{% for category in categories %}
+<a class="bg-surface-container-low hover:bg-surface-container-high transition-colors p-3 rounded-lg flex flex-col items-center justify-center gap-1 text-center border border-transparent hover:border-outline-variant" href="/apps?category={{category.slug}}">
+<span class="material-symbols-outlined text-primary">{{category.icon}}</span>
+<span class="font-label-md text-label-md text-on-surface-variant">{{category.name}}</span>
+</a>
+{% endfor %}</div>
+</div>
+<!-- Best Sellers List -->
+<div class="bg-surface rounded-xl border border-outline-variant shadow-[0_4px_20px_rgba(26,35,126,0.05)] p-md">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-md font-bold tracking-tight">Best Sellers</h3>
+<div class="flex flex-col gap-4">{% if apps.best_sellers %}
+{% for app in apps.best_sellers %}
+<div class="flex items-center justify-between group cursor-pointer" onclick="window.location.href='/apps/{{app.id}}'">
+<div class="flex items-center gap-3">
+<span class="font-label-md text-label-md text-on-surface-variant w-4">{{loop.index}}</span>
+<div class="w-10 h-10 bg-surface-container-high rounded-md border border-outline-variant overflow-hidden">
+<img alt="{{app.name}}" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmJxSkROLHo4FMxV8kCDn4D8zuMZYHpIBaJ_1gl03QxNVACXh4k2ixEcU_A298N-fzqtlYn6TYQkhrK2jmQATG6AMyshmx-ZZAI-wYL-u1tmDHCL5_nmiqQC4CnWUHQvvOM2CETkK-jw2npQU-jrZuGyn-taiaEu6t-QnsH94cGP_4uvLm5FToIlKYDjtb99O4fXkispQcw-3_xCbV1qPwNNTKugtx8iOZLHHTeqewzqq_6VhBMTrLYQ">
+</div>
+<div>
+<h5 class="font-body-md text-body-md text-on-surface font-semibold group-hover:text-secondary transition-colors">{{app.name}}</h5>
+<p class="font-label-md text-label-md text-on-surface-variant font-normal">{{app.category}}</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-secondary transition-colors">chevron_right</span>
+</div>
+{% endfor %}
+{% else %}
+<div class="flex flex-col gap-4 animate-pulse">
+  <div class="flex items-center gap-3">
+    <div class="w-10 h-10 bg-surface-container-high rounded-md"></div>
+    <div class="flex-1 space-y-2">
+      <div class="h-3 bg-surface-container-high rounded w-3/4"></div>
+      <div class="h-2 bg-surface-container-high rounded w-1/2"></div>
+    </div>
+  </div>
+  <div class="flex items-center gap-3">
+    <div class="w-10 h-10 bg-surface-container-high rounded-md"></div>
+    <div class="flex-1 space-y-2">
+      <div class="h-3 bg-surface-container-high rounded w-3/4"></div>
+      <div class="h-2 bg-surface-container-high rounded w-1/2"></div>
+    </div>
+  </div>
+</div>
+{% endif %}</div>
+</div>
+</aside>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="md:hidden bg-surface dark:bg-surface-container-lowest font-label-md text-label-md fixed bottom-0 w-full z-50 rounded-t-xl border-t border-outline-variant dark:border-outline shadow-[0_-4px_20px_rgba(26,35,126,0.05)] fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-2 pb-safe">
+<!-- Home (Active) -->
+<a class="hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 transition-transform duration-150 flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-4 py-1 font-bold" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="">Home</span>
+</a>
+<!-- Apps -->
+<a class="hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 transition-transform duration-150 flex flex-col items-center justify-center text-on-surface-variant" href="/apps">
+<span class="material-symbols-outlined">apps</span>
+<span class="">Apps</span>
+</a>
+<!-- Search -->
+<a class="hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 transition-transform duration-150 flex flex-col items-center justify-center text-on-surface-variant" href="/apps?focus=search">
+<span class="material-symbols-outlined">search</span>
+<span class="">Search</span>
+</a>
+<!-- Licenses -->
+<a class="hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 transition-transform duration-150 flex flex-col items-center justify-center text-on-surface-variant" href="/profile/licenses">
+<span class="material-symbols-outlined">vpn_key</span>
+<span class="">Licenses</span>
+</a>
+<!-- Profile -->
+<a class="hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 transition-transform duration-150 flex flex-col items-center justify-center text-on-surface-variant" href="/profile">
+<span class="material-symbols-outlined">person</span>
+<span class="">Profile</span>
+</a>
+</nav>
+
+
+</body></html>

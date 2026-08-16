@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>My Downloads &amp; History - AK STAR STORE</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "outline": "#767683",
+                      "inverse-on-surface": "#f2eff8",
+                      "tertiary": "#380b00",
+                      "tertiary-fixed-dim": "#ffb59d",
+                      "surface-variant": "#e4e1ea",
+                      "surface-container-highest": "#e4e1ea",
+                      "primary-container": "#1a237e",
+                      "secondary-container": "#0f6df3",
+                      "on-secondary": "#ffffff",
+                      "primary": "#000666",
+                      "inverse-surface": "#303036",
+                      "error-container": "#ffdad6",
+                      "on-error-container": "#93000a",
+                      "surface-dim": "#dbd9e1",
+                      "on-surface": "#1b1b21",
+                      "on-primary-container": "#8690ee",
+                      "primary-fixed-dim": "#bdc2ff",
+                      "surface-container-lowest": "#ffffff",
+                      "on-error": "#ffffff",
+                      "on-primary-fixed-variant": "#343d96",
+                      "on-surface-variant": "#454652",
+                      "tertiary-container": "#5c1800",
+                      "on-secondary-container": "#fefcff",
+                      "secondary-fixed-dim": "#b0c6ff",
+                      "surface-container-high": "#eae7ef",
+                      "on-secondary-fixed": "#001945",
+                      "tertiary-fixed": "#ffdbd0",
+                      "error": "#ba1a1a",
+                      "outline-variant": "#c6c5d4",
+                      "on-tertiary-fixed-variant": "#7b2e12",
+                      "background": "#fbf8ff",
+                      "secondary": "#0056c5",
+                      "surface-container-low": "#f5f2fb",
+                      "on-tertiary": "#ffffff",
+                      "secondary-fixed": "#d9e2ff",
+                      "surface-tint": "#4c56af",
+                      "surface-container": "#efecf5",
+                      "on-primary": "#ffffff",
+                      "on-background": "#1b1b21",
+                      "on-primary-fixed": "#000767",
+                      "on-secondary-fixed-variant": "#00429b",
+                      "inverse-primary": "#bdc2ff",
+                      "on-tertiary-fixed": "#390c00",
+                      "surface": "#fbf8ff",
+                      "on-tertiary-container": "#e17c5a",
+                      "primary-fixed": "#e0e0ff",
+                      "surface-bright": "#fbf8ff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "base": "4px",
+                      "lg": "24px",
+                      "margin-mobile": "16px",
+                      "md": "16px",
+                      "sm": "8px",
+                      "margin-desktop": "64px",
+                      "gutter": "16px",
+                      "xl": "32px",
+                      "xs": "4px",
+                      "safe": "env(safe-area-inset-bottom)"
+              },
+              "fontFamily": {
+                      "display-lg": ["Inter"],
+                      "price-display": ["Inter"],
+                      "label-md": ["Inter"],
+                      "body-lg": ["Inter"],
+                      "body-md": ["Inter"],
+                      "headline-sm": ["Inter"],
+                      "headline-md": ["Inter"]
+              },
+              "fontSize": {
+                      "display-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "price-display": ["22px", {"lineHeight": "28px", "fontWeight": "700"}],
+                      "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                      "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                      "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Hide scrollbar for cleaner UI */
+        ::-webkit-scrollbar { display: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col antialiased">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface dark:bg-background border-b border-outline-variant shadow-sm transition-colors duration-200">
+<div class="flex justify-between items-center px-margin-mobile h-16 max-w-[1280px] mx-auto w-full">
+<button class="text-on-surface-variant hover:bg-surface-container rounded-full p-2 transition-colors duration-200">
+<span class="material-symbols-outlined text-primary">grid_view</span>
+</button>
+<h1 class="font-headline-md text-headline-md font-bold text-primary tracking-tight">AK STAR STORE</h1>
+<div class="h-8 w-8 rounded-full bg-surface-container-high border border-outline-variant flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A professional user avatar image, headshot of a person with a neutral expression against a clean, light blue background. High resolution, corporate modernism style, well-lit, minimal shadows, fitting for a premium software marketplace interface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmKJaE8BjYk5TmVPkR_zq-WWH3mP6N67vziEF8lrUV8Kr00J8-tkiuMrIAjAvLzUmeuc2Y_nylz3CoVJwuED2YbTEdU8rDfefY3B9ZuwvH-p7G7cRiQXHB6UoRIQyqNMr61tjWIw3gyHzLnc3HBzxFx7WiKul1CtPM9LPrgkHTmMkh6WnauzlL-yqV8VYOl1JF0P-x7PYoUHTsyQKI4ficdTxskNvn4fD2PeZOS6HYEz2bOsiCS4us7Q"/>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 mt-16 mb-[calc(5rem+env(safe-area-inset-bottom))] px-margin-mobile md:px-margin-desktop py-lg max-w-[1280px] mx-auto w-full flex flex-col gap-lg">
+<!-- Header Section -->
+<div class="flex flex-col gap-sm">
+<h2 class="font-headline-sm text-headline-sm text-primary">My Downloads</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Manage your software licenses and installation history.</p>
+</div>
+<!-- Updates Card -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant p-md flex items-center justify-between shadow-[0px_4px_20px_rgba(26,35,126,0.05)] hover:shadow-[0px_8px_24px_rgba(26,35,126,0.08)] transition-all duration-300">
+<div class="flex items-center gap-md">
+<div class="h-10 w-10 rounded-full bg-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-container fill animate-pulse">sync</span>
+</div>
+<div>
+<h3 class="font-body-lg text-body-lg font-semibold text-on-surface">Checking for Updates</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Verifying licenses across 12 apps...</p>
+</div>
+</div>
+<button class="h-8 px-4 rounded-full border border-secondary text-secondary font-label-md text-label-md hover:bg-secondary hover:text-on-secondary transition-colors duration-200">
+                Refresh
+            </button>
+</div>
+<!-- Pending Downloads Section -->
+<section class="flex flex-col gap-md">
+<h3 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">In Progress</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-md">
+<!-- Pending Item 1 -->
+<div class="bg-surface-container-lowest rounded-xl border border-secondary p-md flex flex-col gap-sm shadow-[0px_4px_20px_rgba(26,35,126,0.05)] relative overflow-hidden group">
+<div class="absolute inset-0 bg-secondary/5 translate-y-[100%] group-hover:translate-y-0 transition-transform duration-500 ease-in-out"></div>
+<div class="flex items-start justify-between relative z-10">
+<div class="flex items-center gap-sm">
+<div class="h-12 w-12 rounded-lg bg-surface-container overflow-hidden border border-outline-variant">
+<img class="w-full h-full object-cover" data-alt="A sleek, modern app icon featuring a stylized blue shield with geometric circuitry patterns. Corporate modernism style, clean vector look, subtle gradients, highly professional, isolated on a white background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOsKwX2HhR774qv7Fa2fzsYRt_oyCE1yS6CF_QnW8T1exz3P9FWYmqWqI9WXahcdEdmfd9I2bwgzQL8Eg2sbxhqs0wTbx-EmFjr1iY0AsvpSVOYiVyDt03Bc5HfHLcG7y9SjdGW3-_i_C5IUQpncjaOEgPL-33PAizbm3NHzAi6-cDqk1MPIhgwE4_e14vDG3cDCCvb1sCGQcCOV1_pcGA5N8iCk4kDvchHLDpeLorqkPObjgvQp4n5w"/>
+</div>
+<div>
+<h4 class="font-body-lg text-body-lg font-semibold text-on-surface">SecureVault Pro</h4>
+<span class="font-label-md text-label-md text-secondary">Authorizing...</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-secondary animate-spin">progress_activity</span>
+</div>
+<div class="w-full bg-surface-variant rounded-full h-1.5 mt-2 relative z-10 overflow-hidden">
+<div class="bg-secondary h-1.5 rounded-full w-[45%] transition-all duration-1000 ease-in-out"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Download History Section -->
+<section class="flex flex-col gap-md mt-sm">
+<h3 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">History</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-md">
+<!-- History Item 1 -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant p-md flex flex-col gap-md shadow-[0px_4px_20px_rgba(26,35,126,0.05)] hover:border-secondary hover:shadow-[0px_6px_24px_rgba(41,121,255,0.1)] transition-all duration-300">
+<div class="flex items-start justify-between">
+<div class="flex gap-sm">
+<div class="h-12 w-12 rounded-lg bg-surface-container overflow-hidden border border-outline-variant shrink-0">
+<img class="w-full h-full object-cover" data-alt="App icon showing a minimalist, abstract representation of network nodes connected by glowing lines. Dark blue and cyan color palette, corporate modernism, premium software aesthetic, clean lines, isolated on light background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJtptMBsGCLxlQ4hjJMvChryMwEbJDLAqmK9l5tCVr7g1ZoA6CKGAsTdJ7qYV4ys2ceaZlFmG7YRNMFMd9tsz7OJ4UDJs936WxZytTUeoySzf5I0FyLvSsiFM-cDiG27wgoqZ9P-J2Ke9uDPMLE4BFVojnWRGk02ShrTXZfXLCu2tJFOkyt_zP-Ta5y2lAbJI6IrafRDJ-dg0qa9kWaSvKc16KFaadEA7ufT8DQFqYmaf7CzHLKuRL8w"/>
+</div>
+<div class="flex flex-col">
+<h4 class="font-body-lg text-body-lg font-semibold text-on-surface line-clamp-1">NetAnalyzer Suite</h4>
+<span class="font-label-md text-label-md text-on-surface-variant">v4.2.1 • Licensed</span>
+</div>
+</div>
+<div class="bg-[#10b981] px-2 py-1 rounded-full flex items-center justify-center shrink-0">
+<span class="font-label-md text-label-md text-white">Active</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-sm py-sm border-t border-b border-surface-variant">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface-variant">Last Download</span>
+<span class="font-body-md text-body-md font-medium text-on-surface">Oct 24, 2023</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface-variant">License Exp.</span>
+<span class="font-body-md text-body-md font-medium text-on-surface">Oct 24, 2024</span>
+</div>
+</div>
+<div class="flex justify-end gap-sm mt-auto">
+<button class="h-10 px-4 rounded-lg border border-outline text-on-surface font-label-md text-label-md hover:bg-surface-container transition-colors duration-200">
+                            View App
+                        </button>
+<button class="h-10 px-4 rounded-lg bg-secondary text-on-secondary font-label-md text-label-md hover:bg-primary transition-colors duration-200 flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">download</span>
+                            Download Again
+                        </button>
+</div>
+</div>
+<!-- History Item 2 -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant p-md flex flex-col gap-md shadow-[0px_4px_20px_rgba(26,35,126,0.05)] hover:border-secondary hover:shadow-[0px_6px_24px_rgba(41,121,255,0.1)] transition-all duration-300">
+<div class="flex items-start justify-between">
+<div class="flex gap-sm">
+<div class="h-12 w-12 rounded-lg bg-surface-container overflow-hidden border border-outline-variant shrink-0">
+<img class="w-full h-full object-cover" data-alt="App icon depicting a stylized, geometric compass or radar interface. Deep midnight blue with electric blue accents. Corporate modernism, clean vector aesthetic, professional software tool icon, isolated on a white background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLKLK7JBD3bj1gwzNJv_P16-kqdo2C3Crbe1CrIrmyDq5bpEdusW73KE42itnblHe8ZxuZGy_xVQZ_WRQvWw3Ko8WCLMm4dSHoZzDTG_QH41I0XiA5TxaMYgn9QeH_tiRaqqScS2d7xYKgNCm0VG_7HPArgBTO49cT_QAi_H1jSSupWyLzhvlZCIRhAcN8YYaAvdtb7S2lKVKmz6UhrZxnlgSL1sKnV83R89MKkWYaM4-oeh0aSd8EyQ"/>
+</div>
+<div class="flex flex-col">
+<h4 class="font-body-lg text-body-lg font-semibold text-on-surface line-clamp-1">DevTracker Pro</h4>
+<span class="font-label-md text-label-md text-on-surface-variant">v1.0.5 • Trial</span>
+</div>
+</div>
+<div class="bg-secondary-container px-2 py-1 rounded-full flex items-center justify-center shrink-0">
+<span class="font-label-md text-label-md text-on-secondary-container">Update Available</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-sm py-sm border-t border-b border-surface-variant">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface-variant">Last Download</span>
+<span class="font-body-md text-body-md font-medium text-on-surface">Sep 15, 2023</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface-variant">Trial Ends</span>
+<span class="font-body-md text-body-md font-medium text-on-surface">Nov 15, 2023</span>
+</div>
+</div>
+<div class="flex justify-end gap-sm mt-auto">
+<button class="h-10 px-4 rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-secondary transition-colors duration-200 w-full flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[18px]">update</span>
+                            Update Now
+                        </button>
+</div>
+</div>
+<!-- History Item 3 -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant p-md flex flex-col gap-md shadow-[0px_4px_20px_rgba(26,35,126,0.05)] hover:border-secondary hover:shadow-[0px_6px_24px_rgba(41,121,255,0.1)] transition-all duration-300 opacity-75">
+<div class="flex items-start justify-between">
+<div class="flex gap-sm">
+<div class="h-12 w-12 rounded-lg bg-surface-container overflow-hidden border border-outline-variant shrink-0 grayscale">
+<img class="w-full h-full object-cover" data-alt="App icon showing a layered database stack with a lock symbol. Corporate modernism style, muted colors, professional software utility aesthetic, clean vector rendering, isolated on a light background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0bG-aeQjt_LyZhM-rUSMOy5tHFLeED5cXi4L-VAWZXukCAC5iILoLm9l01O5OrcLS-2Ao1PE4plJR3zSKFjSu_HWKTAIeLpUf9T4NBvlw5NIsDvCLFjmBTZNcpbG4UpEVNms9qV2imOJnWZ5aClTDEp8-X91pGpwdZmJztl667x-9ILiFkq0Y4fIg9kLuMNTYfiqxk7vuJ6pPjQDH_Vh5uolsfCU-skNnHCGwB0AM5DIgnT0brS7zfw"/>
+</div>
+<div class="flex flex-col">
+<h4 class="font-body-lg text-body-lg font-semibold text-on-surface line-clamp-1">DataSync Basic</h4>
+<span class="font-label-md text-label-md text-on-surface-variant">v2.1.0 • Expired</span>
+</div>
+</div>
+<div class="bg-[#f59e0b] px-2 py-1 rounded-full flex items-center justify-center shrink-0">
+<span class="font-label-md text-label-md text-on-surface">Warning</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-sm py-sm border-t border-b border-surface-variant">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface-variant">Last Download</span>
+<span class="font-body-md text-body-md font-medium text-on-surface">Jan 10, 2023</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface-variant">Status</span>
+<span class="font-body-md text-body-md font-medium text-error">License Expired</span>
+</div>
+</div>
+<div class="flex justify-end gap-sm mt-auto">
+<button class="h-10 px-4 rounded-lg bg-surface-variant text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-high transition-colors duration-200 w-full">
+                            Renew License
+                        </button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 bg-surface dark:bg-background border-t border-outline-variant shadow-lg flex justify-around items-center h-20 px-xs pb-safe transition-transform duration-150">
+<!-- Home -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-low transition-colors duration-200 rounded-lg p-2 min-w-[64px]" href="#">
+<span class="material-symbols-outlined mb-1">home</span>
+<span class="font-label-md text-label-md">Home</span>
+</a>
+<!-- Apps (Active) -->
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-4 py-1 hover:bg-surface-container-low transition-colors duration-200 min-w-[64px]" href="#">
+<span class="material-symbols-outlined mb-1 fill">apps</span>
+<span class="font-label-md text-label-md">Apps</span>
+</a>
+<!-- Search -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-low transition-colors duration-200 rounded-lg p-2 min-w-[64px]" href="#">
+<span class="material-symbols-outlined mb-1">search</span>
+<span class="font-label-md text-label-md">Search</span>
+</a>
+<!-- Licenses -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-low transition-colors duration-200 rounded-lg p-2 min-w-[64px]" href="#">
+<span class="material-symbols-outlined mb-1">verified_user</span>
+<span class="font-label-md text-label-md">Licenses</span>
+</a>
+<!-- Profile -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-low transition-colors duration-200 rounded-lg p-2 min-w-[64px]" href="#">
+<span class="material-symbols-outlined mb-1">person</span>
+<span class="font-label-md text-label-md">Profile</span>
+</a>
+</nav>
+<!-- Desktop Side Navigation equivalent for responsive design (Hidden on Mobile) -->
+<div class="hidden md:flex fixed top-16 left-0 h-[calc(100vh-64px)] w-64 bg-surface border-r border-outline-variant flex-col py-lg z-40">
+<nav class="flex flex-col gap-sm px-md">
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container transition-colors" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-body-lg text-body-lg font-medium">Home</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg bg-secondary-container text-on-secondary-container transition-colors" href="#">
+<span class="material-symbols-outlined fill">apps</span>
+<span class="font-body-lg text-body-lg font-medium">My Downloads</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container transition-colors" href="#">
+<span class="material-symbols-outlined">search</span>
+<span class="font-body-lg text-body-lg font-medium">Search</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container transition-colors" href="#">
+<span class="material-symbols-outlined">verified_user</span>
+<span class="font-body-lg text-body-lg font-medium">Licenses</span>
+</a>
+</nav>
+</div>
+<!-- Adjust main content margin for desktop nav -->
+<style>
+        @media (min-width: 768px) {
+            main { margin-left: 16rem; /* 256px */ max-width: calc(1280px - 16rem); }
+        }
+    </style>
+</body></html>

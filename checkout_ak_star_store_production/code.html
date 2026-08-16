@@ -1,0 +1,220 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
+<title>Checkout - AK STAR STORE</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error": "#ba1a1a",
+                        "primary-fixed-dim": "#bdc2ff",
+                        "primary-fixed": "#e0e0ff",
+                        "surface-bright": "#fbf8ff",
+                        "on-secondary": "#ffffff",
+                        "tertiary": "#380b00",
+                        "surface-container-high": "#eae7ef",
+                        "on-primary": "#ffffff",
+                        "on-primary-fixed": "#000767",
+                        "surface": "#fbf8ff",
+                        "tertiary-container": "#5c1800",
+                        "outline": "#767683",
+                        "primary": "#000666",
+                        "outline-variant": "#c6c5d4",
+                        "on-secondary-fixed-variant": "#00429b",
+                        "on-tertiary": "#ffffff",
+                        "inverse-on-surface": "#f2eff8",
+                        "primary-container": "#1a237e",
+                        "on-background": "#1b1b21",
+                        "tertiary-fixed-dim": "#ffb59d",
+                        "on-tertiary-fixed": "#390c00",
+                        "secondary-container": "#0f6df3",
+                        "on-secondary-container": "#fefcff",
+                        "surface-dim": "#dbd9e1",
+                        "error-container": "#ffdad6",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed": "#ffdbd0",
+                        "inverse-surface": "#303036",
+                        "on-secondary-fixed": "#001945",
+                        "inverse-primary": "#bdc2ff",
+                        "background": "#fbf8ff",
+                        "on-surface": "#1b1b21",
+                        "surface-tint": "#4c56af",
+                        "surface-container-low": "#f5f2fb",
+                        "secondary": "#0056c5",
+                        "on-error": "#ffffff",
+                        "on-surface-variant": "#454652",
+                        "surface-container": "#efecf5",
+                        "secondary-fixed": "#d9e2ff",
+                        "on-tertiary-fixed-variant": "#7b2e12",
+                        "on-tertiary-container": "#e17c5a",
+                        "surface-variant": "#e4e1ea",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-container": "#8690ee",
+                        "on-primary-fixed-variant": "#343d96",
+                        "secondary-fixed-dim": "#b0c6ff",
+                        "surface-container-highest": "#e4e1ea"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "gutter": "16px",
+                        "xs": "4px",
+                        "base": "4px",
+                        "lg": "24px",
+                        "margin-mobile": "16px",
+                        "sm": "8px",
+                        "xl": "32px",
+                        "md": "16px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "price-display": ["Inter"],
+                        "label-md": ["Inter"],
+                        "headline-sm": ["Inter"],
+                        "headline-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "price-display": ["22px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { background-color: #fbf8ff; } /* surface */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            box-shadow: 0 4px 24px rgba(0, 6, 102, 0.05);
+        }
+        .input-glow:focus {
+            box-shadow: 0 0 0 4px rgba(15, 109, 243, 0.15); /* secondary-container with opacity */
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="text-on-surface antialiased min-h-screen flex flex-col font-body-md">
+<!-- TopAppBar - Suppressed navigation elements as this is a transactional page -->
+<header class="fixed top-0 w-full z-50 bg-surface border-b border-surface-variant transition-colors duration-200">
+<div class="flex items-center px-margin-mobile md:px-margin-desktop h-16 w-full max-w-screen-xl mx-auto">
+<a aria-label="Go back" class="mr-sm p-sm rounded-full hover:bg-surface-container-high transition-colors text-primary active:scale-95 inline-flex items-center justify-center" href="javascript:history.back()">
+<span class="material-symbols-outlined text-headline-md font-headline-md">arrow_back</span>
+</a>
+<h1 class="font-headline-sm text-headline-sm font-bold text-primary flex-1">Checkout</h1>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 mt-16 px-margin-mobile md:px-margin-desktop py-lg max-w-screen-md mx-auto w-full pb-32">
+<!-- Order Summary Card -->
+<section class="glass-card rounded-xl p-md mb-lg">
+<h2 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mb-sm">Order Summary</h2>
+<div class="flex items-center gap-md">
+<div class="w-16 h-16 rounded-lg overflow-hidden border border-surface-variant shadow-sm shrink-0 bg-surface-container-lowest flex items-center justify-center">
+<img class="w-full h-full object-cover" data-alt="A sleek, modern app icon for a VPN service named 'ProX VPN Premium'. The icon features a stylized shield or lock emblem in deep indigo and electric blue gradients against a stark white background. The aesthetic is highly professional, secure, and fits a high-end software marketplace light-mode interface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0AKcVDmDQShK3CRmw9ze6EGtnBnEQkPnZgGmd90vIjHkSHj3Ce1LRGNXdLKCHoZGQ_yfwdw4S7p_wK9hwFWybAHvj13CjWjzQ9z87rC8jFIwiSWHhCSs30rCayBEGzn4Lp1ZM2LwEiq-9GHzxd1nMLDsvGpeBjuU4klz3-jZULMF-6v9ZiULeASE0rVRAI_kQvgyDVp31FhMheappZnGNrcmwGdWJDL7_VLO_QB0k95dpEcFR6JbOnw">
+</div>
+<div class="flex-1 min-w-0">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">ProX VPN Premium</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">365 Days License</p>
+</div>
+<div class="text-right shrink-0">
+<span class="font-price-display text-price-display text-primary block">₹899</span>
+<span class="font-label-md text-label-md text-on-surface-variant uppercase">INR</span>
+</div>
+</div>
+</section>
+<!-- Account Section -->
+<section class="glass-card rounded-xl p-md mb-lg">
+<h2 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mb-sm">Account</h2>
+<div class="flex items-center gap-md">
+<div class="w-12 h-12 rounded-full bg-primary-fixed-dim text-on-primary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">person</span>
+</div>
+<div class="flex-1 min-w-0">
+<p class="font-body-lg text-body-lg text-on-surface font-semibold truncate">user@akstar.store</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Logged in securely</p>
+</div>
+</div>
+</section>
+<!-- Coupon Section -->
+<section class="glass-card rounded-xl p-md mb-lg">
+<h2 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mb-sm">Promo Code</h2>
+<form class="flex gap-sm" onsubmit="event.preventDefault();">
+<div class="relative flex-1">
+<span class="material-symbols-outlined absolute left-sm top-1/2 -translate-y-1/2 text-outline">local_offer</span>
+<input class="w-full pl-xl pr-sm py-sm rounded-lg border border-outline-variant bg-surface-container-lowest text-on-surface font-body-md focus:border-secondary-container focus:ring-0 input-glow transition-all uppercase placeholder:normal-case" id="coupon_input" name="coupon" placeholder="Enter coupon code" type="text">
+</div>
+<button class="px-md py-sm bg-surface-container text-primary font-label-md text-label-md rounded-lg border border-outline-variant hover:bg-surface-container-high transition-colors active:scale-95 shrink-0" type="submit">
+                    Apply
+                </button>
+</form>
+</section>
+<!-- Payment Method Summary -->
+<section class="glass-card rounded-xl p-md mb-lg">
+<h2 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mb-sm">Payment Method</h2>
+<div class="flex items-center justify-between p-sm border border-outline-variant rounded-lg bg-surface-container-lowest cursor-pointer hover:bg-surface-container-lowest/80 transition-colors hover:bg-surface-container-high">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary bg-primary-fixed-dim/20 p-xs rounded-full">account_balance_wallet</span>
+<span class="font-body-md text-body-md text-on-surface">UPI / Card / Netbanking</span>
+</div>
+<span class="material-symbols-outlined text-outline">chevron_right</span>
+</div>
+<p class="font-label-md text-label-md text-outline mt-sm flex items-center gap-xs">
+<span class="material-symbols-outlined" style="font-size: 14px;">lock</span> Secure payment gateway
+            </p>
+</section>
+<!-- Pricing Breakdown -->
+<section class="glass-card rounded-xl p-md mb-xl">
+<h2 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mb-md">Payment Details</h2>
+<div class="space-y-sm font-body-md text-body-md">
+<div class="flex justify-between text-on-surface-variant">
+<span class="">Subtotal</span>
+<span class="">₹899.00</span>
+</div>
+<div class="flex justify-between text-secondary">
+<span class="">Discount</span>
+<span class="">-₹0.00</span>
+</div>
+<div class="flex justify-between text-on-surface-variant">
+<span class="">Tax (18% GST)</span>
+<span class="">₹161.82</span>
+</div>
+<div class="border-t border-surface-variant pt-sm mt-sm flex justify-between items-center">
+<span class="font-headline-sm text-headline-sm text-on-surface">Total</span>
+<span class="font-price-display text-price-display text-primary">₹1060.82</span>
+</div>
+</div>
+</section>
+</main>
+<!-- Sticky Bottom Action Bar -->
+<div class="fixed bottom-0 left-0 w-full bg-surface border-t border-surface-variant p-margin-mobile shadow-[0_-4px_20px_rgba(0,0,0,0.05)] z-40 pb-safe pb-6 md:pb-margin-mobile">
+<div class="max-w-screen-md mx-auto">
+<button class="w-full bg-primary text-on-primary font-headline-sm text-headline-sm py-md rounded-xl hover:bg-primary/90 active:scale-[0.98] transition-all flex items-center justify-center gap-sm shadow-md" type="button"><span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">lock</span> PAY ₹1060.82</button>
+</div>
+</div>
+
+
+</body></html>

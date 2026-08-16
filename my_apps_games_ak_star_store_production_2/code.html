@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>My Apps &amp; Games - AK STAR STORE</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts: Inter -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                            "secondary-fixed": "#d9e2ff",
+                            "on-secondary-fixed": "#001945",
+                            "inverse-primary": "#bdc2ff",
+                            "surface-tint": "#4c56af",
+                            "error-container": "#ffdad6",
+                            "on-primary-fixed-variant": "#343d96",
+                            "inverse-surface": "#303036",
+                            "on-secondary-container": "#fefcff",
+                            "on-error": "#ffffff",
+                            "surface-dim": "#dbd9e1",
+                            "surface-container-low": "#f5f2fb",
+                            "primary-container": "#1a237e",
+                            "on-error-container": "#93000a",
+                            "tertiary-fixed": "#ffdbd0",
+                            "surface-container": "#efecf5",
+                            "surface-container-high": "#eae7ef",
+                            "on-secondary": "#ffffff",
+                            "primary-fixed-dim": "#bdc2ff",
+                            "surface": "#fbf8ff",
+                            "on-tertiary": "#ffffff",
+                            "primary-fixed": "#e0e0ff",
+                            "surface-container-lowest": "#ffffff",
+                            "error": "#ba1a1a",
+                            "on-secondary-fixed-variant": "#00429b",
+                            "secondary": "#0056c5",
+                            "surface-container-highest": "#e4e1ea",
+                            "secondary-container": "#0f6df3",
+                            "surface-variant": "#e4e1ea",
+                            "inverse-on-surface": "#f2eff8",
+                            "on-primary-container": "#8690ee",
+                            "on-tertiary-container": "#e17c5a",
+                            "on-background": "#1b1b21",
+                            "on-primary": "#ffffff",
+                            "outline-variant": "#c6c5d4",
+                            "tertiary-fixed-dim": "#ffb59d",
+                            "primary": "#000666",
+                            "secondary-fixed-dim": "#b0c6ff",
+                            "tertiary-container": "#5c1800",
+                            "on-tertiary-fixed-variant": "#7b2e12",
+                            "on-surface-variant": "#454652",
+                            "on-surface": "#1b1b21",
+                            "tertiary": "#380b00",
+                            "background": "#fbf8ff",
+                            "surface-bright": "#fbf8ff",
+                            "on-primary-fixed": "#000767",
+                            "outline": "#767683",
+                            "on-tertiary-fixed": "#390c00"
+                    },
+                    "borderRadius": {
+                            "DEFAULT": "0.25rem",
+                            "lg": "0.5rem",
+                            "xl": "0.75rem",
+                            "full": "9999px"
+                    },
+                    "spacing": {
+                            "lg": "24px",
+                            "sm": "8px",
+                            "margin-mobile": "16px",
+                            "xl": "32px",
+                            "md": "16px",
+                            "gutter": "16px",
+                            "base": "4px",
+                            "margin-desktop": "64px",
+                            "xs": "4px"
+                    },
+                    "fontFamily": {
+                            "label-md": [
+                                    "Inter"
+                            ],
+                            "display-lg": [
+                                    "Inter"
+                            ],
+                            "body-lg": [
+                                    "Inter"
+                            ],
+                            "price-display": [
+                                    "Inter"
+                            ],
+                            "body-md": [
+                                    "Inter"
+                            ],
+                            "headline-sm": [
+                                    "Inter"
+                            ],
+                            "headline-md": [
+                                    "Inter"
+                            ]
+                    },
+                    "fontSize": {
+                            "label-md": [
+                                    "12px",
+                                    {
+                                            "lineHeight": "16px",
+                                            "letterSpacing": "0.05em",
+                                            "fontWeight": "600"
+                                    }
+                            ],
+                            "display-lg": [
+                                    "32px",
+                                    {
+                                            "lineHeight": "40px",
+                                            "letterSpacing": "-0.02em",
+                                            "fontWeight": "700"
+                                    }
+                            ],
+                            "body-lg": [
+                                    "16px",
+                                    {
+                                            "lineHeight": "24px",
+                                            "fontWeight": "400"
+                                    }
+                            ],
+                            "price-display": [
+                                    "22px",
+                                    {
+                                            "lineHeight": "28px",
+                                            "fontWeight": "700"
+                                    }
+                            ],
+                            "body-md": [
+                                    "14px",
+                                    {
+                                            "lineHeight": "20px",
+                                            "fontWeight": "400"
+                                    }
+                            ],
+                            "headline-sm": [
+                                    "20px",
+                                    {
+                                            "lineHeight": "28px",
+                                            "fontWeight": "600"
+                                    }
+                            ],
+                            "headline-md": [
+                                    "24px",
+                                    {
+                                            "lineHeight": "32px",
+                                            "letterSpacing": "-0.01em",
+                                            "fontWeight": "600"
+                                    }
+                            ]
+                    }
+            }
+        }
+    </script>
+<style>
+        /* Hide scrollbar for tabs */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;  /* Firefox */
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background antialiased min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface-dim text-primary dark:text-primary-fixed-dim font-headline-md text-headline-md docked full-width top-0 sticky z-50 border-b border-outline-variant dark:border-outline shadow-sm active:scale-95 duration-100 flex items-center justify-between px-margin-mobile h-16 w-full max-w-7xl mx-auto">
+<button aria-label="Go back" class="w-12 h-12 flex items-center justify-center rounded-full hover:bg-surface-container-low transition-colors text-on-surface-variant">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">arrow_back</span>
+</button>
+<h1 class="flex-1 font-headline-md text-headline-md text-on-surface text-center">My apps &amp; games</h1>
+<button aria-label="More options" class="w-12 h-12 flex items-center justify-center rounded-full hover:bg-surface-container-low transition-colors text-on-surface-variant">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">more_vert</span>
+</button>
+</header>
+<!-- Tab Navigation -->
+<nav class="bg-surface border-b border-outline-variant sticky top-16 z-40">
+<div class="flex max-w-7xl mx-auto overflow-x-auto no-scrollbar px-margin-mobile">
+<button class="flex-1 min-w-[100px] py-4 text-center border-b-2 border-transparent text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-colors">Updates</button>
+<button class="flex-1 min-w-[100px] py-4 text-center border-b-2 border-primary text-primary font-label-md text-label-md">Installed</button>
+<button class="flex-1 min-w-[100px] py-4 text-center border-b-2 border-transparent text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-colors">Library</button>
+</div>
+</nav>
+<!-- Main Content Area -->
+<main class="max-w-7xl mx-auto px-margin-mobile pt-lg pb-xl space-y-md">
+<!-- Header Action -->
+<div class="flex items-center justify-between pb-sm">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Installed Apps</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-xs">4 apps installed on this device</p>
+</div>
+<button class="bg-primary-container text-on-primary-container rounded-lg py-2 px-4 font-label-md text-label-md flex items-center gap-2 hover:bg-primary-container/90 transition-colors shadow-sm">
+<span class="material-symbols-outlined text-[18px]">sync</span>
+            Scan
+        </button>
+</div>
+<!-- Version Management List -->
+<div class="space-y-sm">
+<!-- App 1 (Update available) -->
+<article class="bg-surface-container-lowest rounded-xl border border-outline-variant shadow-[0_4px_20px_rgba(26,35,126,0.05)] p-md flex flex-col gap-md hover:border-secondary transition-all group">
+<div class="flex items-start gap-md">
+<!-- Icon -->
+<div class="w-14 h-14 rounded-xl overflow-hidden flex-shrink-0 bg-surface-variant flex items-center justify-center border border-outline-variant/50">
+<img class="w-full h-full object-cover" data-alt="A modern, sleek icon for a secure messaging application." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAG97nrxAxBznM4zOGHAm4M1F7biaKSsVeY62Vkr3lyQvEjnqWcCrgprksAN4cJSRBF1z-hfNNXI7fHKR55nwDvOvmSoDNImTtXCQwiE3mJP3L68KihEMNLPDCZPRuER2Ot0xBcZ4bbuBqvJbiEcJ0nRAoV5E6-uvj1Ydjk6PSj9-XNWm8fs7JU5lhRNjg1KvIxRrleXGP6Ok1OJcs5c3qD1nX6QD5mlokteKIfvCFU6jeg2UMxqxQ14Q"/>
+</div>
+<!-- Info -->
+<div class="flex-1 min-w-0 pt-1">
+<h4 class="font-body-lg text-body-lg font-semibold text-on-surface truncate mb-xs">SecureChat Enterprise</h4>
+<div class="grid grid-cols-2 gap-x-2 gap-y-1 font-label-md text-label-md text-on-surface-variant mt-2">
+<div class="flex flex-col">
+<span class="text-on-surface-variant/70">Installed</span>
+<span class="font-medium text-on-surface">v2.4.1-stable</span>
+</div>
+<div class="flex flex-col">
+<span class="text-on-surface-variant/70">Latest</span>
+<span class="font-medium text-secondary">v2.5.0-release</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Action Bar -->
+<div class="flex items-center justify-between pt-sm border-t border-outline-variant/50">
+<div class="font-label-md text-label-md text-error flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">security_update_warning</span>
+            Critical security update (45 MB)
+        </div>
+<button class="px-6 py-2 bg-secondary text-on-secondary rounded-full font-label-md text-label-md hover:bg-secondary/90 transition-colors shadow-sm active:scale-95">
+            Update
+        </button>
+</div>
+</article>
+<!-- App 2 (Update available) -->
+<article class="bg-surface-container-lowest rounded-xl border border-outline-variant shadow-[0_4px_20px_rgba(26,35,126,0.05)] p-md flex flex-col gap-md hover:border-secondary transition-all group">
+<div class="flex items-start gap-md">
+<!-- Icon -->
+<div class="w-14 h-14 rounded-xl overflow-hidden flex-shrink-0 bg-surface-variant flex items-center justify-center border border-outline-variant/50">
+<img class="w-full h-full object-cover" data-alt="A highly polished icon for a cloud storage utility app." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCf3xO1P3prJFc2CrNBn9Oryz1H3lJSxKag_220zs2kbTSGgKO2g3e_-YXxCy3uNFOqsdKari4vMv-Lg8MmJt_QOjV7ZHoIImKRvrE_T0_HRP0q7zbTIWiEgFbKtrf8F97J7abUEHXXmHBF_itwBEacc32J3fOyH1mm_PQxRwsCKT8ZQDW32qHkejHT3uxa-h5CjhC6WG40fDLd_5LOmBO-k9A-I0q8K1krG1kyI_x2c_NDbSW3LhRKOA"/>
+</div>
+<!-- Info -->
+<div class="flex-1 min-w-0 pt-1">
+<h4 class="font-body-lg text-body-lg font-semibold text-on-surface truncate mb-xs">CloudVault Sync</h4>
+<div class="grid grid-cols-2 gap-x-2 gap-y-1 font-label-md text-label-md text-on-surface-variant mt-2">
+<div class="flex flex-col">
+<span class="text-on-surface-variant/70">Installed</span>
+<span class="font-medium text-on-surface">v4.1.0-build.12</span>
+</div>
+<div class="flex flex-col">
+<span class="text-on-surface-variant/70">Latest</span>
+<span class="font-medium text-secondary">v4.2.1-build.04</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Action Bar -->
+<div class="flex items-center justify-between pt-sm border-t border-outline-variant/50">
+<div class="font-label-md text-label-md text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">info</span>
+            Bug fixes (22 MB)
+        </div>
+<button class="px-6 py-2 bg-secondary text-on-secondary rounded-full font-label-md text-label-md hover:bg-secondary/90 transition-colors shadow-sm active:scale-95">
+            Update
+        </button>
+</div>
+</article>
+<!-- App 3 (Up to date) -->
+<article class="bg-surface-container-lowest rounded-xl border border-outline-variant shadow-[0_4px_20px_rgba(26,35,126,0.05)] p-md flex flex-col gap-md hover:border-outline transition-all group">
+<div class="flex items-start gap-md">
+<!-- Icon -->
+<div class="w-14 h-14 rounded-xl overflow-hidden flex-shrink-0 bg-surface-variant flex items-center justify-center border border-outline-variant/50">
+<img class="w-full h-full object-cover" data-alt="A professional icon for a mobile development toolkit." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBb9M4eQDp_alC_o0RAqzEJ4REI5OgftAC6QYZCbMsAVA4khyECMEbuQzX7HW31QRGoSRvGh2ycZtWT3UzYjkWs-jsPyotsgFY9IRh4dccmfUhTr_L8mRcOY4cYqZNbCzuj9wvGgwgAjduQepW4U3WXfa-JtT1CKHxq9Toldr3Efx4wdrTnIhvX3MjLrsPQk_W8oO7axRdriGF7efpS8Udg52ouvcl-TY_E1llA2SagDzM5eEMSMt0cVg"/>
+</div>
+<!-- Info -->
+<div class="flex-1 min-w-0 pt-1">
+<h4 class="font-body-lg text-body-lg font-semibold text-on-surface truncate mb-xs">DevKit Pro</h4>
+<div class="grid grid-cols-2 gap-x-2 gap-y-1 font-label-md text-label-md text-on-surface-variant mt-2">
+<div class="flex flex-col">
+<span class="text-on-surface-variant/70">Installed</span>
+<span class="font-medium text-on-surface">v1.0.5-build.44</span>
+</div>
+<div class="flex flex-col">
+<span class="text-on-surface-variant/70">Latest</span>
+<span class="font-medium text-on-surface">v1.0.5-build.44</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Action Bar -->
+<div class="flex items-center justify-between pt-sm border-t border-outline-variant/50">
+<div class="font-label-md text-label-md text-primary flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+            Up to date
+        </div>
+<button class="px-6 py-2 border border-outline text-on-surface rounded-full font-label-md text-label-md hover:bg-surface-container-low transition-colors active:scale-95">
+            Open
+        </button>
+</div>
+</article>
+<!-- App 4 (Up to date) -->
+<article class="bg-surface-container-lowest rounded-xl border border-outline-variant shadow-[0_4px_20px_rgba(26,35,126,0.05)] p-md flex flex-col gap-md hover:border-outline transition-all group">
+<div class="flex items-start gap-md">
+<!-- Icon -->
+<div class="w-14 h-14 rounded-xl overflow-hidden flex-shrink-0 bg-surface-variant flex items-center justify-center border border-outline-variant/50">
+<img class="w-full h-full object-cover" data-alt="A sleek, minimalist icon for a financial management app." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZxFgzvZMsoy6MDS44Dg1-0SFbN6__g2pHsOOEDxVpRjl9kQfZQayRatqGy3P7dMiDhcNX-D5PoWsxz95cDDcUjOmHVxBUoDNt7-IMXdo51zBF_kOkyzxtOD_endOP91IR5Q4UiP_GuNkmYdlxe_Xwdn2oVe7E2oMhxWzLxQSIxdBJho1-2rFX3os8Kfbd0g8cfbVpCOmWj7DuVZe5Rbc4tZhGH9X8bg5KI9l3YxvALCn9IvozcaQuNg"/>
+</div>
+<!-- Info -->
+<div class="flex-1 min-w-0 pt-1">
+<h4 class="font-body-lg text-body-lg font-semibold text-on-surface truncate mb-xs">FinanceTracker Plus</h4>
+<div class="grid grid-cols-2 gap-x-2 gap-y-1 font-label-md text-label-md text-on-surface-variant mt-2">
+<div class="flex flex-col">
+<span class="text-on-surface-variant/70">Installed</span>
+<span class="font-medium text-on-surface">v3.2.0-stable</span>
+</div>
+<div class="flex flex-col">
+<span class="text-on-surface-variant/70">Latest</span>
+<span class="font-medium text-on-surface">v3.2.0-stable</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Action Bar -->
+<div class="flex items-center justify-between pt-sm border-t border-outline-variant/50">
+<div class="font-label-md text-label-md text-primary flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+            Up to date
+        </div>
+<button class="px-6 py-2 border border-outline text-on-surface rounded-full font-label-md text-label-md hover:bg-surface-container-low transition-colors active:scale-95">
+            Open
+        </button>
+</div>
+</article>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="bg-surface dark:bg-surface-container-lowest text-primary dark:text-primary-fixed-dim font-label-md text-label-md fixed bottom-0 w-full z-50 rounded-t-xl border-t border-outline-variant dark:border-outline shadow-[0_-4px_20px_rgba(26,35,126,0.05)] fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-2 pb-safe bg-surface md:hidden">
+<!-- Home (Inactive) -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 transition-transform duration-150 p-2" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 0;">home</span>
+<span>Home</span>
+</a>
+<!-- Apps (Active) -->
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-4 py-1 font-bold hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">apps</span>
+<span>Apps</span>
+</a>
+<!-- Search (Inactive) -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 transition-transform duration-150 p-2" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 0;">search</span>
+<span>Search</span>
+</a>
+<!-- Licenses (Inactive) -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 transition-transform duration-150 p-2" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 0;">vpn_key</span>
+<span>Licenses</span>
+</a>
+<!-- Profile (Inactive) -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 transition-transform duration-150 p-2" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 0;">person</span>
+<span>Profile</span>
+</a>
+</nav>
+</body></html>

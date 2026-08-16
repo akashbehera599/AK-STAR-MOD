@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>My Apps &amp; Games - AK STAR STORE</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-container": "#fefcff",
+                        "primary-container": "#1a237e",
+                        "secondary-container": "#0f6df3",
+                        "primary-fixed-dim": "#bdc2ff",
+                        "secondary-fixed-dim": "#b0c6ff",
+                        "primary": "#000666",
+                        "on-tertiary": "#ffffff",
+                        "surface-variant": "#e4e1ea",
+                        "on-primary-container": "#8690ee",
+                        "surface-container-highest": "#e4e1ea",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed": "#e0e0ff",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-fixed": "#390c00",
+                        "on-secondary-fixed-variant": "#00429b",
+                        "surface-tint": "#4c56af",
+                        "on-tertiary-container": "#e17c5a",
+                        "on-primary-fixed-variant": "#343d96",
+                        "inverse-on-surface": "#f2eff8",
+                        "on-secondary-fixed": "#001945",
+                        "on-error": "#ffffff",
+                        "background": "#fbf8ff",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-surface": "#303036",
+                        "outline-variant": "#c6c5d4",
+                        "tertiary-container": "#5c1800",
+                        "tertiary-fixed-dim": "#ffb59d",
+                        "surface-bright": "#fbf8ff",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-fixed-variant": "#7b2e12",
+                        "tertiary-fixed": "#ffdbd0",
+                        "on-surface": "#1b1b21",
+                        "secondary-fixed": "#d9e2ff",
+                        "tertiary": "#380b00",
+                        "outline": "#767683",
+                        "surface": "#fbf8ff",
+                        "error": "#ba1a1a",
+                        "surface-dim": "#dbd9e1",
+                        "secondary": "#0056c5",
+                        "inverse-primary": "#bdc2ff",
+                        "on-primary-fixed": "#000767",
+                        "surface-container-low": "#f5f2fb",
+                        "on-background": "#1b1b21",
+                        "on-surface-variant": "#454652",
+                        "surface-container": "#efecf5",
+                        "surface-container-high": "#eae7ef",
+                        "on-primary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "32px",
+                        "gutter": "16px",
+                        "lg": "24px",
+                        "sm": "8px",
+                        "base": "4px",
+                        "margin-desktop": "64px",
+                        "margin-mobile": "16px",
+                        "md": "16px",
+                        "xs": "4px",
+                        "safe": "env(safe-area-inset-bottom)"
+                    },
+                    "fontFamily": {
+                        "headline-sm": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "price-display": ["Inter"],
+                        "label-md": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "price-display": ["22px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { background-color: #fbf8ff; }
+        .tab-content { display: none; }
+        .tab-content.active { display: block; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col font-body-md">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface dark:bg-background border-b border-outline-variant dark:border-outline shadow-sm transition-colors duration-200">
+<div class="flex justify-between items-center px-margin-mobile h-16">
+<div class="flex items-center gap-4">
+<button class="text-primary dark:text-primary-fixed hover:bg-surface-container dark:hover:bg-surface-container-high p-2 rounded-full transition-colors duration-200">
+<span class="material-symbols-outlined" data-icon="grid_view">grid_view</span>
+</button>
+<h1 class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed">AK STAR STORE</h1>
+</div>
+<div>
+<img alt="User Avatar" class="w-8 h-8 rounded-full object-cover" data-alt="A professional user profile avatar showing a confident person in a modern, light-filled office environment, high resolution and sharp focus, subtle corporate blue tones in the background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGoTaPA1zMkpA64Q_pmNQ2oWbirwkN-mbOsvCiPbHE8fp1gArtprYQOC1PlUzce569NIq55bC8cvg1Z4SdNL8JgMVQW-uQyq-ldi1VeiIVZZa1YrG9UqdPJ0fv1B_ckRlQauHvE7E2nfo6qyZaU6fntImc8OQWWpEEVkKNs8PEZE_Sjg1pV2-JqmIX1QUOOcLTWdV3aMA57EepdVDS3UgW66R1s-dSa3SeqPsI4xNWQtjQEntNFXcOhw"/>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-[88px] pb-[104px] px-margin-mobile md:px-margin-desktop max-w-[1280px] mx-auto w-full">
+<div class="mb-lg">
+<h2 class="font-display-lg text-display-lg text-primary mb-2">My Apps &amp; Games</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Manage your licenses, updates, and installation history.</p>
+</div>
+<!-- Tabs -->
+<div class="flex border-b border-outline-variant mb-lg overflow-x-auto hide-scrollbar">
+<button class="flex-1 py-3 px-4 font-headline-sm text-headline-sm text-secondary border-b-2 border-secondary whitespace-nowrap transition-colors" id="tab-updates" onclick="switchTab('updates')">
+                UPDATES
+            </button>
+<button class="flex-1 py-3 px-4 font-headline-sm text-headline-sm text-on-surface-variant hover:bg-surface-container-low border-b-2 border-transparent whitespace-nowrap transition-colors" id="tab-installed" onclick="switchTab('installed')">
+                INSTALLED
+            </button>
+<button class="flex-1 py-3 px-4 font-headline-sm text-headline-sm text-on-surface-variant hover:bg-surface-container-low border-b-2 border-transparent whitespace-nowrap transition-colors" id="tab-library" onclick="switchTab('library')">
+                LIBRARY
+            </button>
+</div>
+<!-- Updates Tab -->
+<div class="tab-content active" id="content-updates">
+<div class="flex justify-between items-center mb-md">
+<span class="font-body-md text-on-surface-variant">2 updates pending</span>
+<button class="bg-secondary text-on-secondary font-label-md text-label-md px-4 py-2 rounded uppercase tracking-wider hover:bg-secondary-container transition-colors">Update All</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-lg">
+<!-- App Card: Update -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md shadow-sm hover:border-secondary hover:shadow-[0_4px_20px_rgba(26,35,126,0.05)] transition-all">
+<div class="flex items-start justify-between mb-sm">
+<div class="flex items-center gap-sm">
+<div class="w-12 h-12 rounded bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[32px]" data-icon="forum">forum</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">SecureChat Enterprise</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Communication</p>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-sm mb-md p-sm bg-surface-container-low rounded">
+<div>
+<span class="font-label-md text-label-md text-on-surface-variant block uppercase">Current</span>
+<span class="font-body-md text-body-md font-semibold text-on-surface">v4.2.1</span>
+</div>
+<div>
+<span class="font-label-md text-label-md text-secondary block uppercase">Available</span>
+<span class="font-body-md text-body-md font-semibold text-secondary">v4.3.0</span>
+</div>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-body-md text-body-md text-on-surface-variant text-xs">Size: 45MB</span>
+<button class="bg-secondary text-on-secondary font-label-md text-label-md px-4 py-2 rounded uppercase hover:bg-secondary-container transition-colors">Update</button>
+</div>
+</div>
+<!-- App Card: Update 2 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md shadow-sm hover:border-secondary hover:shadow-[0_4px_20px_rgba(26,35,126,0.05)] transition-all">
+<div class="flex items-start justify-between mb-sm">
+<div class="flex items-center gap-sm">
+<div class="w-12 h-12 rounded bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[32px]" data-icon="shield">shield</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">VaultGuard Pro</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Security</p>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-sm mb-md p-sm bg-surface-container-low rounded">
+<div>
+<span class="font-label-md text-label-md text-on-surface-variant block uppercase">Current</span>
+<span class="font-body-md text-body-md font-semibold text-on-surface">v2.1.0</span>
+</div>
+<div>
+<span class="font-label-md text-label-md text-secondary block uppercase">Available</span>
+<span class="font-body-md text-body-md font-semibold text-secondary">v2.1.5</span>
+</div>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-body-md text-body-md text-on-surface-variant text-xs">Size: 12MB</span>
+<button class="bg-secondary text-on-secondary font-label-md text-label-md px-4 py-2 rounded uppercase hover:bg-secondary-container transition-colors">Update</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Installed Tab -->
+<div class="tab-content" id="content-installed">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-lg">
+<!-- App Card: Installed -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md shadow-sm hover:border-secondary hover:shadow-[0_4px_20px_rgba(26,35,126,0.05)] transition-all">
+<div class="flex items-start justify-between mb-sm">
+<div class="flex items-center gap-sm">
+<div class="w-12 h-12 rounded bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[32px]" data-icon="data_usage">data_usage</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">DataSync Connect</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Utilities</p>
+</div>
+</div>
+<span class="bg-[#10b981] text-white font-label-md text-label-md px-2 py-1 rounded-full uppercase tracking-wide">Active</span>
+</div>
+<div class="mb-md">
+<div class="flex justify-between text-xs text-on-surface-variant mb-1">
+<span>License: 284 days left</span>
+</div>
+<div class="w-full bg-surface-variant rounded-full h-1.5">
+<div class="bg-[#10b981] h-1.5 rounded-full" style="width: 75%"></div>
+</div>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-body-md text-body-md text-on-surface-variant text-xs">v1.8.4</span>
+<button class="border border-secondary text-secondary font-label-md text-label-md px-4 py-2 rounded uppercase hover:bg-surface-container-low transition-colors">Open</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Library Tab -->
+<div class="tab-content" id="content-library">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-lg">
+<!-- App Card: Library -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md shadow-sm opacity-75 hover:opacity-100 hover:border-secondary transition-all">
+<div class="flex items-start justify-between mb-sm">
+<div class="flex items-center gap-sm">
+<div class="w-12 h-12 rounded bg-surface-container flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined text-[32px]" data-icon="design_services">design_services</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">VectorFlow Design</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Creative</p>
+</div>
+</div>
+</div>
+<div class="mb-md text-on-surface-variant font-body-md text-sm">
+                        Previously installed on this device.
+                    </div>
+<div class="flex justify-end items-center">
+<button class="bg-primary text-on-primary font-label-md text-label-md px-4 py-2 rounded uppercase hover:bg-primary-container transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]" data-icon="download">download</span> Install
+                        </button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 bg-surface dark:bg-background border-t border-outline-variant dark:border-outline shadow-lg md:hidden">
+<div class="flex justify-around items-center h-20 px-xs pb-safe">
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-low dark:hover:bg-surface-container-highest scale-95 active:scale-90 transition-transform duration-150 p-2 rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-label-md text-label-md mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-secondary-container dark:bg-secondary-container text-on-secondary-container rounded-full px-4 py-1 scale-95 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="apps">apps</span>
+<span class="font-label-md text-label-md mt-1">Apps</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-low dark:hover:bg-surface-container-highest scale-95 active:scale-90 transition-transform duration-150 p-2 rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+<span class="font-label-md text-label-md mt-1">Search</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-low dark:hover:bg-surface-container-highest scale-95 active:scale-90 transition-transform duration-150 p-2 rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="verified_user">verified_user</span>
+<span class="font-label-md text-label-md mt-1">Licenses</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-low dark:hover:bg-surface-container-highest scale-95 active:scale-90 transition-transform duration-150 p-2 rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-label-md text-label-md mt-1">Profile</span>
+</a>
+</div>
+</nav>
+<script>
+        function switchTab(tabId) {
+            // Hide all content
+            document.querySelectorAll('.tab-content').forEach(el => {
+                el.classList.remove('active');
+            });
+            // Reset all tabs styling
+            const tabs = ['updates', 'installed', 'library'];
+            tabs.forEach(t => {
+                const btn = document.getElementById('tab-' + t);
+                btn.classList.remove('text-secondary', 'border-secondary');
+                btn.classList.add('text-on-surface-variant', 'border-transparent');
+            });
+
+            // Show selected content
+            document.getElementById('content-' + tabId).classList.add('active');
+            
+            // Highlight selected tab
+            const activeBtn = document.getElementById('tab-' + tabId);
+            activeBtn.classList.remove('text-on-surface-variant', 'border-transparent');
+            activeBtn.classList.add('text-secondary', 'border-secondary');
+        }
+    </script>
+</body></html>

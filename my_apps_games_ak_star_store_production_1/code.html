@@ -1,0 +1,347 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport">
+<title>AK STAR STORE - My Apps &amp; Games</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-tint": "#4c56af",
+                    "primary": "#000666",
+                    "on-secondary-fixed-variant": "#00429b",
+                    "surface-container": "#efecf5",
+                    "primary-fixed": "#e0e0ff",
+                    "surface-container-highest": "#e4e1ea",
+                    "on-tertiary-fixed-variant": "#7b2e12",
+                    "on-primary": "#ffffff",
+                    "on-secondary-container": "#fefcff",
+                    "secondary-fixed": "#d9e2ff",
+                    "on-error-container": "#93000a",
+                    "surface-bright": "#fbf8ff",
+                    "on-error": "#ffffff",
+                    "inverse-primary": "#bdc2ff",
+                    "inverse-surface": "#303036",
+                    "error-container": "#ffdad6",
+                    "on-secondary": "#ffffff",
+                    "error": "#ba1a1a",
+                    "on-secondary-fixed": "#001945",
+                    "on-tertiary-fixed": "#390c00",
+                    "on-background": "#1b1b21",
+                    "surface-container-high": "#eae7ef",
+                    "surface-container-low": "#f5f2fb",
+                    "surface-dim": "#dbd9e1",
+                    "surface-variant": "#e4e1ea",
+                    "tertiary": "#380b00",
+                    "tertiary-fixed-dim": "#ffb59d",
+                    "on-primary-container": "#8690ee",
+                    "secondary-fixed-dim": "#b0c6ff",
+                    "outline": "#767683",
+                    "on-surface-variant": "#454652",
+                    "secondary": "#0056c5",
+                    "inverse-on-surface": "#f2eff8",
+                    "primary-container": "#1a237e",
+                    "on-primary-fixed-variant": "#343d96",
+                    "on-tertiary-container": "#e17c5a",
+                    "outline-variant": "#c6c5d4",
+                    "tertiary-container": "#5c1800",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed-dim": "#bdc2ff",
+                    "on-primary-fixed": "#000767",
+                    "tertiary-fixed": "#ffdbd0",
+                    "surface-container-lowest": "#ffffff",
+                    "surface": "#fbf8ff",
+                    "background": "#fbf8ff",
+                    "secondary-container": "#0f6df3",
+                    "on-surface": "#1b1b21"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "sm": "8px",
+                    "md": "16px",
+                    "xl": "32px",
+                    "margin-mobile": "16px",
+                    "gutter": "16px",
+                    "base": "4px",
+                    "lg": "24px",
+                    "margin-desktop": "64px",
+                    "xs": "4px",
+                    "safe": "env(safe-area-inset-bottom)"
+            },
+            "fontFamily": {
+                    "price-display": ["Inter"],
+                    "headline-sm": ["Inter"],
+                    "body-md": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "label-md": ["Inter"],
+                    "display-lg": ["Inter"],
+                    "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "price-display": ["22px", {"lineHeight": "28px", "fontWeight": "700"}],
+                    "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "display-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        /* Custom scrollbar for webkit */
+        ::-webkit-scrollbar {
+            width: 4px;
+            height: 4px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #c6c5d4;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #767683;
+        }
+        /* Tap highlight removal for mobile */
+        * {
+            -webkit-tap-highlight-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen pb-24 font-body-md antialiased md:pb-0">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface-dim border-b border-outline-variant dark:border-outline shadow-sm docked full-width top-0 sticky z-50 md:hidden">
+<div class="flex items-center justify-between px-margin-mobile h-16 w-full max-w-7xl mx-auto">
+<button class="p-2 -ml-2 text-primary dark:text-primary-fixed-dim hover:bg-surface-container-low transition-colors rounded-full active:scale-95 duration-100 flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="font-display-lg text-display-lg font-bold text-primary dark:text-primary-fixed-dim tracking-tight">AK STAR STORE</h1>
+<button class="p-2 -mr-2 text-primary dark:text-primary-fixed-dim hover:bg-surface-container-low transition-colors rounded-full active:scale-95 duration-100 flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="dark_mode">dark_mode</span>
+</button>
+</div>
+</header>
+<!-- Desktop Navigation Cluster (Top Bar variant) -->
+<header class="hidden md:flex bg-surface dark:bg-surface-dim border-b border-outline-variant dark:border-outline shadow-sm docked full-width top-0 sticky z-50">
+<div class="flex items-center justify-between px-margin-desktop h-20 w-full max-w-7xl mx-auto">
+<div class="flex items-center gap-xl">
+<h1 class="font-display-lg text-display-lg font-bold text-primary dark:text-primary-fixed-dim tracking-tight">AK STAR STORE</h1>
+<nav class="flex items-center gap-2">
+<a class="px-4 py-2 rounded-full font-label-md text-label-md text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-low transition-colors flex items-center gap-2" href="#">
+<span class="material-symbols-outlined text-[18px]">home</span>Home
+                    </a>
+<a class="px-4 py-2 rounded-full font-label-md text-label-md flex items-center gap-2 bg-secondary-container text-on-secondary-container font-bold hover:bg-surface-container-low transition-colors" href="#">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">apps</span>Apps
+                    </a>
+<a class="px-4 py-2 rounded-full font-label-md text-label-md text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-low transition-colors flex items-center gap-2" href="#">
+<span class="material-symbols-outlined text-[18px]">search</span>Search
+                    </a>
+<a class="px-4 py-2 rounded-full font-label-md text-label-md text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-low transition-colors flex items-center gap-2" href="#">
+<span class="material-symbols-outlined text-[18px]">vpn_key</span>Licenses
+                    </a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 text-primary dark:text-primary-fixed-dim hover:bg-surface-container-low transition-colors rounded-full active:scale-95 duration-100 flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="dark_mode">dark_mode</span>
+</button>
+<a class="p-2 text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-low transition-colors rounded-full flex items-center justify-center" href="#">
+<span class="material-symbols-outlined">person</span>
+</a>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="w-full max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop py-lg">
+<div class="flex items-center justify-between mb-lg">
+<h2 class="font-headline-md text-headline-md text-on-surface">Manage Apps &amp; Games</h2>
+<button class="hidden md:flex font-label-md text-label-md text-secondary hover:bg-surface-container-low px-4 py-2 rounded-full transition-colors active:scale-95 duration-100 items-center gap-2 border border-outline-variant">
+<span class="material-symbols-outlined text-[16px]">sync</span> Check for updates
+             </button>
+</div>
+<!-- Section Tabs (Optional secondary nav within page) -->
+<div class="flex gap-4 border-b border-outline-variant mb-lg overflow-x-auto hide-scrollbar pb-2">
+<button class="font-label-md text-label-md text-primary border-b-2 border-primary pb-2 px-2 whitespace-nowrap" id="tab-updates">Updates available (3)</button>
+<button class="font-label-md text-label-md text-on-surface-variant pb-2 px-2 hover:text-primary transition-colors whitespace-nowrap" id="tab-installed">Installed (12)</button>
+</div>
+<!-- Content Area -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-xl">
+<!-- Main List Area -->
+<div class="lg:col-span-8 flex flex-col gap-lg">
+<!-- Updates Section -->
+<div id="section-updates">
+<div class="flex items-center justify-between mb-4">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Updates pending</h3>
+<button class="font-label-md text-label-md text-secondary hover:underline">Update all</button>
+</div>
+<div class="flex flex-col gap-2 bg-surface-container-lowest rounded-xl border border-outline-variant p-2 shadow-sm">
+<!-- Update Card 1 -->
+<div class="flex items-center justify-between p-3 hover:bg-surface-container-low rounded-lg transition-colors group cursor-pointer"><div class="flex items-center gap-4"><div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center shrink-0 overflow-hidden relative"><img class="w-full h-full object-cover" data-alt="AK Security Pro Icon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZpNvc3QRRlAv312eAIPuXUpFyg-Z5rsECIq0PDN6cVgN6UNPaP_O4UJQcC0kkC_De4i4a2GLVVh50felYoHZ_ns5k_U5sZTleBsVvVNhvTWt6hGVmBFS-3ELEHwadyX5R8qfLZaufZWADY8b9fAwSrMYHEvQ3tw9vbAjmvRmixg2MjWzaBkdPNiqa3rbhQSHMXxl06bAgZu4cg00f1fzWHuzwvE1bE8gpZRdSINYTVxQtHNJ4G7Todg"><div class="absolute inset-0 ring-1 ring-inset ring-black/10 rounded-lg"></div></div><div class="flex flex-col"><span class="font-headline-sm text-[16px] leading-[24px] font-semibold text-on-surface group-hover:text-primary transition-colors">AK Security Pro</span><div class="flex items-center gap-2 mt-1"><span class="font-body-md text-[12px] text-on-surface-variant flex items-center gap-1">v4.2.1 <span class="material-symbols-outlined text-[14px]">arrow_right_alt</span> v4.3.0</span><span class="w-1 h-1 rounded-full bg-outline-variant"></span><span class="font-body-md text-[12px] text-on-surface-variant">45 MB</span></div></div></div><button class="shrink-0 bg-secondary-container text-on-secondary-container font-label-md text-label-md px-4 py-2 rounded-full hover:bg-secondary hover:text-white transition-all active:scale-95 duration-100 shadow-sm" onclick="triggerSecureHandshake('ak_security_pro')">Update</button></div>
+<!-- Divider -->
+<div class="h-px bg-surface-variant mx-4"></div>
+<!-- Update Card 2 -->
+<div class="flex items-center justify-between p-3 hover:bg-surface-container-low rounded-lg transition-colors group cursor-pointer"><div class="flex items-center gap-4"><div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center shrink-0 overflow-hidden relative"><img class="w-full h-full object-cover" data-alt="CloudSync Master Icon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNuW5Nw-LuDogXKDZDd0gsfBgF23LVeKpAPX0zLn7SnoR0JF8KRl2p26AMXSSk0zeT5ezTf6MU_gFtNAVpdq7Yvl44Kvs_ulr3cGUJwmV8dPFngR8axLoJs-c_EkwE8FQbkWp_OTZ1yuipHN7isIgphWr_kGbz09BC87dTyQD7zy-IQ-q1LTtkyIbNU8e-h55qGBNHx1cCeHInnsTUlkZuhbq-sH6X15mN16_ADkBz0qZCy26j1aepaA"><div class="absolute inset-0 ring-1 ring-inset ring-black/10 rounded-lg"></div></div><div class="flex flex-col"><span class="font-headline-sm text-[16px] leading-[24px] font-semibold text-on-surface group-hover:text-primary transition-colors">CloudSync Master</span><div class="flex items-center gap-2 mt-1"><span class="font-body-md text-[12px] text-on-surface-variant flex items-center gap-1">v2.1.0 <span class="material-symbols-outlined text-[14px]">arrow_right_alt</span> v2.1.4</span><span class="w-1 h-1 rounded-full bg-outline-variant"></span><span class="font-body-md text-[12px] text-on-surface-variant">12 MB</span></div></div></div><button class="shrink-0 bg-secondary-container text-on-secondary-container font-label-md text-label-md px-4 py-2 rounded-full hover:bg-secondary hover:text-white transition-all active:scale-95 duration-100 shadow-sm" onclick="triggerSecureHandshake('cloudsync_master')">Update</button></div>
+<!-- Divider -->
+<div class="h-px bg-surface-variant mx-4"></div>
+<!-- Update Card 3 -->
+<div class="flex items-center justify-between p-3 hover:bg-surface-container-low rounded-lg transition-colors group cursor-pointer"><div class="flex items-center gap-4"><div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center shrink-0 overflow-hidden relative"><img class="w-full h-full object-cover" data-alt="DB Optimizer Icon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFKm3r-93S5DA5ZoTS0h8lkP9STw0fROQU0BkfzRTTpF0WRVZR8cOPflCPpGRFdw8GPoT2MlUJwX8eAAyS3AuvNVjiHG4sPcUmUkmkeF4550aVHWeBhRZV4Kzs6hL68bUd2dEhyQPRxQcVngwi1TCciddCp7JVzImL_9KEMO4eTNJUyuq_1sqSpzwh0OGuHFghsosbiZNwuL28sTafmub9T2MyKXz0estanMBu-OQ0bOc9QRLTvx8y4w"><div class="absolute inset-0 ring-1 ring-inset ring-black/10 rounded-lg"></div></div><div class="flex flex-col"><span class="font-headline-sm text-[16px] leading-[24px] font-semibold text-on-surface group-hover:text-primary transition-colors">DB Optimizer</span><div class="flex items-center gap-2 mt-1"><span class="font-body-md text-[12px] text-on-surface-variant flex items-center gap-1">v1.0.9 <span class="material-symbols-outlined text-[14px]">arrow_right_alt</span> v1.1.0</span><span class="w-1 h-1 rounded-full bg-outline-variant"></span><span class="font-body-md text-[12px] text-on-surface-variant">89 MB</span></div></div></div><button class="shrink-0 bg-secondary-container text-on-secondary-container font-label-md text-label-md px-4 py-2 rounded-full hover:bg-secondary hover:text-white transition-all active:scale-95 duration-100 shadow-sm" onclick="triggerSecureHandshake('db_optimizer')">Update</button></div>
+</div>
+</div>
+<!-- Installed Section (Initially shown, imagine toggling via JS) -->
+<div class="mt-4" id="section-installed">
+<div class="flex items-center justify-between mb-4">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Installed on this device</h3>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">sort</span>
+<span class="font-label-md text-label-md text-on-surface-variant hidden md:inline">Recently updated</span>
+</div>
+</div>
+<div class="flex flex-col gap-2 bg-surface-container-lowest rounded-xl border border-outline-variant p-2 shadow-sm">
+<!-- Installed Card 1 (Up to date) -->
+<div class="flex items-center justify-between p-3 hover:bg-surface-container-low rounded-lg transition-colors group cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center shrink-0 overflow-hidden relative">
+<img class="w-full h-full object-cover grayscale-[20%] group-hover:grayscale-0 transition-all" data-alt="A modern UI icon representing a code editor, featuring angled brackets in vibrant primary blue on a dark slate background, clean lines, professional software design aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCoTii4onqEQIvJJQnz0GrsJ7vY6yIZ7VO-0yIOxYvMGHGy-Uco7CjohZnjgq0CDTSscr-QW_s-HuuDKeehHTKz0VgryaAuaasljt4z4nkSRaFdWi6XPNK7WA2Zh6Mj4W8WBUJYn4i1vMNwI2Yji-M8fjfZs_uyfjhbq_szUved7j1PlUBDSbRR0TKdVuToIiVJZlIxKjcsAz0Vq6_lwtBP7CpU85arYpbbmQtnCsAmkFmGs5l9Ubta3A">
+<div class="absolute inset-0 ring-1 ring-inset ring-black/10 rounded-lg"></div>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-[16px] leading-[24px] font-semibold text-on-surface group-hover:text-primary transition-colors">AK Code Editor Studio</span>
+<div class="flex items-center gap-2 mt-1">
+<span class="font-body-md text-[12px] text-on-surface-variant">Version 5.0.2</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="font-body-md text-[12px] text-on-surface-variant">1.2 GB</span>
+</div>
+</div>
+</div>
+<button class="shrink-0 border border-outline text-on-surface font-label-md text-label-md px-4 py-2 rounded-full hover:bg-surface-container-low transition-all active:scale-95 duration-100">
+                                Open
+                            </button>
+</div>
+<!-- Divider -->
+<div class="h-px bg-surface-variant mx-4"></div>
+<!-- Installed Card 2 (Not installed on this device, but authorized) -->
+<div class="flex items-center justify-between p-3 hover:bg-surface-container-low rounded-lg transition-colors group cursor-pointer">
+<div class="flex items-center gap-4 opacity-70 group-hover:opacity-100 transition-opacity">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center shrink-0 overflow-hidden relative">
+<img class="w-full h-full object-cover" data-alt="A minimalist icon of a magnifying glass over a document, utilizing deep midnight blue and bright white colors, representing search and indexing software in a corporate environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJApdb5GqETxshoOQgAhTYgdZy73aw4xQuzCs0NsYagtKNZLtrt-LTRWxmrisZ3dDDX0b3hbbDQXb5nj2PsoSXGTaiIoWrwAzqzBg0E-46EbAPmWBExirwgL7vcHURL11EeIDDiufQycNiXzUcC8D5QaB9aOQCvXlXfwNSTjydfsJ517874RffaRxFhcA_A2GYeVvCgTlpPVJrkqQl8CBAGdQyVyNZkFWzHQLCFUBDL_3ni8XF-35WNA">
+<div class="absolute inset-0 ring-1 ring-inset ring-black/10 rounded-lg"></div>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-[16px] leading-[24px] font-semibold text-on-surface group-hover:text-primary transition-colors">Enterprise Indexer</span>
+<div class="flex items-center gap-2 mt-1">
+<span class="font-body-md text-[12px] text-on-surface-variant">Not installed on this device</span>
+</div>
+</div>
+</div>
+<button class="shrink-0 bg-primary text-white font-label-md text-label-md px-4 py-2 rounded-full hover:bg-primary-container transition-all active:scale-95 duration-100 shadow-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">download</span> Download
+                            </button>
+</div>
+<!-- Empty State Example (Hidden by default, shown for completeness) -->
+<div class="hidden flex-col items-center justify-center py-12 px-4 text-center">
+<div class="w-20 h-20 bg-surface-container-low rounded-full flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-display-lg text-outline-variant" style="font-size: 40px;">apps</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">No apps in your account yet</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 max-w-sm">Purchase licenses or download free apps from the store to see them here.</p>
+<button class="bg-primary text-white font-label-md text-label-md px-6 py-3 rounded-full hover:bg-primary-container transition-all active:scale-95 duration-100 shadow-sm">
+                                Browse Apps
+                            </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Side Panel (Desktop only - Device Storage info) -->
+<div class="hidden lg:flex lg:col-span-4 flex-col gap-lg">
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant p-6 shadow-sm sticky top-28">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-6">Device Storage</h3>
+<div class="flex items-end justify-between mb-2">
+<span class="font-headline-md text-[32px] leading-tight font-bold text-on-surface">64<span class="text-[16px] font-normal text-on-surface-variant ml-1">GB</span></span>
+<span class="font-body-md text-on-surface-variant mb-1">of 128 GB used</span>
+</div>
+<!-- Progress Bar -->
+<div class="w-full h-2 bg-surface-variant rounded-full overflow-hidden mb-6 flex">
+<div class="h-full bg-primary" style="width: 30%;"></div>
+<div class="h-full bg-secondary" style="width: 20%;"></div>
+</div>
+<ul class="flex flex-col gap-3 font-body-md text-body-md">
+<li class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-primary"></span>
+<span class="text-on-surface">Apps &amp; Games</span>
+</div>
+<span class="font-semibold text-on-surface-variant">38.4 GB</span>
+</li>
+<li class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-secondary"></span>
+<span class="text-on-surface">System</span>
+</div>
+<span class="font-semibold text-on-surface-variant">25.6 GB</span>
+</li>
+<li class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-surface-variant"></span>
+<span class="text-on-surface">Free Space</span>
+</div>
+<span class="font-semibold text-on-surface-variant">64.0 GB</span>
+</li>
+</ul>
+<div class="mt-8 pt-6 border-t border-outline-variant">
+<button class="w-full flex items-center justify-center gap-2 border border-outline text-on-surface font-label-md text-label-md px-4 py-3 rounded-lg hover:bg-surface-container-low transition-all active:scale-95 duration-100">
+<span class="material-symbols-outlined text-[18px]">cleaning_services</span> Free up space
+                         </button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="bg-surface dark:bg-surface-container-lowest border-t border-outline-variant dark:border-outline shadow-[0_-4px_20px_rgba(26,35,126,0.05)] fixed bottom-0 w-full z-50 rounded-t-xl md:hidden">
+<div class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-2 pb-safe bg-surface">
+<!-- Inactive: Home -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 duration-150 w-16" href="#">
+<span class="material-symbols-outlined text-[24px] mb-1">home</span>
+<span class="font-label-md text-[10px] leading-tight">Home</span>
+</a>
+<!-- Active: Apps -->
+<a class="flex flex-col items-center justify-center text-on-secondary-container hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 duration-150 w-16" href="#">
+<div class="bg-secondary-container px-4 py-1 rounded-full flex items-center justify-center mb-1">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 1;">apps</span>
+</div>
+<span class="font-label-md text-[10px] leading-tight font-bold">Apps</span>
+</a>
+<!-- Inactive: Search -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 duration-150 w-16" href="#">
+<span class="material-symbols-outlined text-[24px] mb-1">search</span>
+<span class="font-label-md text-[10px] leading-tight">Search</span>
+</a>
+<!-- Inactive: Licenses -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 duration-150 w-16" href="#">
+<span class="material-symbols-outlined text-[24px] mb-1">vpn_key</span>
+<span class="font-label-md text-[10px] leading-tight">Licenses</span>
+</a>
+<!-- Inactive: Profile -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 duration-150 w-16" href="#">
+<span class="material-symbols-outlined text-[24px] mb-1">person</span>
+<span class="font-label-md text-[10px] leading-tight">Profile</span>
+</a>
+</div>
+</nav>
+
+
+</body></html>

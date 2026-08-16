@@ -1,0 +1,466 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>AK STAR STORE</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "on-tertiary-container": "#e17c5a",
+                "on-primary-container": "#8690ee",
+                "on-secondary-fixed-variant": "#00429b",
+                "inverse-surface": "#303036",
+                "on-error": "#ffffff",
+                "on-primary-fixed-variant": "#343d96",
+                "surface-tint": "#4c56af",
+                "primary-fixed": "#e0e0ff",
+                "surface-container-low": "#f5f2fb",
+                "surface-bright": "#fbf8ff",
+                "on-surface-variant": "#454652",
+                "background": "#fbf8ff",
+                "secondary-fixed": "#d9e2ff",
+                "on-error-container": "#93000a",
+                "tertiary-container": "#5c1800",
+                "inverse-on-surface": "#f2eff8",
+                "inverse-primary": "#bdc2ff",
+                "on-secondary-fixed": "#001945",
+                "secondary-container": "#0f6df3",
+                "surface-container": "#efecf5",
+                "on-primary": "#ffffff",
+                "outline-variant": "#c6c5d4",
+                "on-background": "#1b1b21",
+                "error-container": "#ffdad6",
+                "surface-container-high": "#eae7ef",
+                "on-secondary": "#ffffff",
+                "surface-variant": "#e4e1ea",
+                "primary-container": "#1a237e",
+                "on-tertiary-fixed": "#390c00",
+                "tertiary-fixed-dim": "#ffb59d",
+                "on-tertiary": "#ffffff",
+                "error": "#ba1a1a",
+                "secondary-fixed-dim": "#b0c6ff",
+                "on-tertiary-fixed-variant": "#7b2e12",
+                "primary": "#000666",
+                "primary-fixed-dim": "#bdc2ff",
+                "surface-container-lowest": "#ffffff",
+                "on-secondary-container": "#fefcff",
+                "tertiary-fixed": "#ffdbd0",
+                "surface": "#fbf8ff",
+                "surface-dim": "#dbd9e1",
+                "surface-container-highest": "#e4e1ea",
+                "secondary": "#0056c5",
+                "tertiary": "#380b00",
+                "on-surface": "#1b1b21",
+                "outline": "#767683",
+                "on-primary-fixed": "#000767"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+        },
+        "spacing": {
+                "margin-desktop": "64px",
+                "xs": "4px",
+                "margin-mobile": "16px",
+                "sm": "8px",
+                "lg": "24px",
+                "base": "4px",
+                "gutter": "16px",
+                "xl": "32px",
+                "md": "16px"
+        },
+        "fontFamily": {
+                "label-md": [
+                        "Inter"
+                ],
+                "headline-sm": [
+                        "Inter"
+                ],
+                "price-display": [
+                        "Inter"
+                ],
+                "body-lg": [
+                        "Inter"
+                ],
+                "headline-md": [
+                        "Inter"
+                ],
+                "body-md": [
+                        "Inter"
+                ],
+                "display-lg": [
+                        "Inter"
+                ]
+        },
+        "fontSize": {
+                "label-md": [
+                        "12px",
+                        {
+                                "lineHeight": "16px",
+                                "letterSpacing": "0.05em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "headline-sm": [
+                        "20px",
+                        {
+                                "lineHeight": "28px",
+                                "fontWeight": "600"
+                        }
+                ],
+                "price-display": [
+                        "22px",
+                        {
+                                "lineHeight": "28px",
+                                "fontWeight": "700"
+                        }
+                ],
+                "body-lg": [
+                        "16px",
+                        {
+                                "lineHeight": "24px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "headline-md": [
+                        "24px",
+                        {
+                                "lineHeight": "32px",
+                                "letterSpacing": "-0.01em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "body-md": [
+                        "14px",
+                        {
+                                "lineHeight": "20px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "display-lg": [
+                        "32px",
+                        {
+                                "lineHeight": "40px",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "700"
+                        }
+                ]
+        }
+},
+    },
+  }
+</script>
+<style>
+        /* Base styles to ensure proper rendering */
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        
+        /* Hide scrollbar for horizontal scrolling containers */
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .pb-safe { padding-bottom: env(safe-area-inset-bottom, 24px); }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen pb-[80px] md:pb-0 font-body-md" data-mode="connect">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface-container-highest text-primary dark:text-primary-fixed-dim font-headline-md text-headline-md fixed top-0 w-full z-50 border-b border-outline-variant dark:border-outline shadow-sm transition-colors duration-200">
+  <div class="flex justify-between items-center px-margin-mobile h-16 max-w-container-max mx-auto">
+    <div class="flex items-center gap-4">
+      <span class="material-symbols-outlined">menu</span>
+      <h1 class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed-dim">AK STAR STORE</h1>
+    </div>
+    <a class="w-8 h-8 rounded-full overflow-hidden border-2 border-outline-variant cursor-pointer hover:border-primary transition-colors block" href="{{DATA:SCREEN:SCREEN_86}}">
+      <img alt="User profile avatar" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLTsBZObBiqizCR_PxM1JeQHWTUlXls0Ve3uUeRZ6S4gAqKPDtzlw8Mm3sOZm7BKJy0XND5gq_aJ9OrnqyelOnGgJbHmpXBFBmUe_1MNgcovH1FVX-6vIV5r81DSz4ACYuHVBf1zeGeGXRDWXu8AB3OspjL6nC3fY2s8Ur5nCkFO6Mo3Mn6psl_d8rkH1VDT7uhRCweY1vmZFeNl6IeG0iNWIugDCrL3DriqYBWUleweN_Xk6EMRYNJQ">
+    </a>
+  </div>
+</header>
+<main class="max-w-7xl mx-auto w-full pt-16">
+<!-- Search Mobile Only -->
+<section class="relative w-full px-margin-mobile py-sm md:hidden">
+<div class="relative flex items-center w-full group">
+<span class="material-symbols-outlined absolute left-4 text-on-surface-variant z-10" data-icon="search">search</span>
+<div class="relative flex items-center w-full">
+<input class="w-full h-14 pl-12 pr-12 border border-outline-variant rounded-lg font-body-lg text-on-surface focus:outline-none focus:border-secondary focus:ring-2 focus:ring-secondary/20 transition-all shadow-sm placeholder:text-on-surface-variant bg-surface-container" id="main-search-input" onfocus="window.location.href='{{DATA:SCREEN:SCREEN_115}}'" placeholder="Search apps, tools, and security..." type="text">
+</div>
+</div>
+</section>
+<!-- Categories Grid -->
+<section class="mt-md px-margin-mobile">
+<div class="grid grid-cols-3 md:grid-cols-6 gap-sm">
+<button class="flex flex-col items-center justify-center p-md bg-surface border border-outline-variant shadow-sm hover:shadow-md hover:border-secondary transition-all active:scale-95 group focus:outline-none focus:ring-2 focus:ring-secondary/20 rounded-xl">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center mb-sm group-hover:bg-secondary transition-colors">
+<span class="material-symbols-outlined text-on-primary-container group-hover:text-on-secondary" data-icon="music_note">music_note</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface">Music</span>
+</button>
+<button class="flex flex-col items-center justify-center p-md bg-surface border border-outline-variant shadow-sm hover:shadow-md hover:border-secondary transition-all active:scale-95 group focus:outline-none focus:ring-2 focus:ring-secondary/20 rounded-xl">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center mb-sm group-hover:bg-secondary transition-colors">
+<span class="material-symbols-outlined text-on-primary-container group-hover:text-on-secondary" data-icon="movie">movie</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface">Video</span>
+</button>
+<button class="flex flex-col items-center justify-center p-md bg-surface border border-outline-variant shadow-sm hover:shadow-md hover:border-secondary transition-all active:scale-95 group focus:outline-none focus:ring-2 focus:ring-secondary/20 rounded-xl">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center mb-sm group-hover:bg-secondary transition-colors">
+<span class="material-symbols-outlined text-on-primary-container group-hover:text-on-secondary" data-icon="build">build</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface">Tools</span>
+</button>
+<button class="flex flex-col items-center justify-center p-md bg-surface border border-outline-variant shadow-sm hover:shadow-md hover:border-secondary transition-all active:scale-95 group focus:outline-none focus:ring-2 focus:ring-secondary/20 rounded-xl">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center mb-sm group-hover:bg-secondary transition-colors">
+<span class="material-symbols-outlined text-on-primary-container group-hover:text-on-secondary" data-icon="security">security</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface">Security</span>
+</button>
+<button class="flex flex-col items-center justify-center p-md bg-surface border border-outline-variant shadow-sm hover:shadow-md hover:border-secondary transition-all active:scale-95 group focus:outline-none focus:ring-2 focus:ring-secondary/20 rounded-xl">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center mb-sm group-hover:bg-secondary transition-colors">
+<span class="material-symbols-outlined text-on-primary-container group-hover:text-on-secondary" data-icon="sports_esports">sports_esports</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface">Games</span>
+</button>
+<button class="flex flex-col items-center justify-center p-md bg-surface border border-outline-variant shadow-sm hover:shadow-md hover:border-secondary transition-all active:scale-95 group focus:outline-none focus:ring-2 focus:ring-secondary/20 rounded-xl">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center mb-sm group-hover:bg-secondary transition-colors">
+<span class="material-symbols-outlined text-on-primary-container group-hover:text-on-secondary" data-icon="work">work</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface">Business</span>
+</button>
+</div>
+</section>
+<!-- Hero: Featured Apps Carousel -->
+<section class="mt-lg md:mt-xl px-margin-mobile">
+<div class="relative w-full rounded-xl overflow-hidden shadow-sm border border-outline-variant bg-surface group flex flex-col">
+<div class="w-full h-[200px] relative">
+<img class="w-full h-full object-cover" data-alt="A high-end, abstract 3D rendering of a video editing workspace. Glowing neon accents in primary indigo and electric blue weave through structural metallic grids, suggesting precision and professional creativity. The style is sleek, modern corporate, resembling a digital vault of high-value software assets. Crisp, high-contrast lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAoLraNI1x7r8bL3xk_68jgvIoNAim5AaGWFkRtRP5uwV15CVv_ze75vaEyRcw2ROPUjXjS5TohJABo8bDSHgH_JXNKFsDxOgsf5mSpCtxmdQXoZtqZxa3jQomC0r9FzKbC9T3zpJiytBfRWkhkKSnF1Uq2lR3IDizTe2Nk4ensjFxRmCpN2rvSIQPKtu0o3YzF-cx48eJSKUOFGbKcUVAUjRFTnTp72ZjMh92GxmtPtWsQcRns-QfeHg">
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 to-transparent flex items-end p-md">
+<div class="flex gap-md items-end w-full">
+<div class="w-16 h-16 rounded-lg bg-surface shadow-md border border-outline-variant p-sm flex-shrink-0 flex items-center justify-center overflow-hidden">
+<img alt="Pro Video Editor X Icon" class="w-full h-full object-cover" data-alt="A sleek, modern app icon design for 'Pro Video Editor X'." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBz_PJkozBpD_oRndIbtKyGea0cMsUy9qHeAi9xwUOXnRyNS6BlhgI-TnOA0xQYl7hRgFPkZ5D7QAyhRxd9WmWtEDGHiDb4Hu-D8QtVRNUl-aXlsNfdZJPKApeO13pIvtvKp9whuscbLK8MSm8MkuqhQT5E7QPwyMmkSg7-5h7FAzyyT93jxCmhSr1qBKtrKkeJNhZjys1rNMWAx480dMYDgXoODUjxINzVMywbPfCfpICGvvcUL_fePg">
+</div>
+<div class="flex-grow pb-xs">
+<span class="bg-secondary-container text-on-secondary-container font-label-md text-label-md px-2 py-1 rounded-sm w-max mb-sm inline-block">Featured</span>
+<h3 class="font-headline-md text-headline-md text-on-primary">Pro Video Editor X</h3>
+<p class="font-body-md text-body-md text-surface-container-high opacity-90">Industry standard timelines.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="p-md bg-surface flex justify-between items-center border-t border-outline-variant">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-primary uppercase tracking-wider">Premium Access</span>
+<span class="font-price-display text-price-display text-on-surface">₹1,499<span class="text-[14px] text-outline font-body-md ml-1">/year</span></span>
+</div>
+<button class="bg-secondary text-on-secondary px-lg py-sm rounded-lg font-label-md text-label-md shadow-sm hover:shadow-md hover:bg-on-secondary-fixed transition-all active:scale-95" onclick="window.location.href='{{DATA:SCREEN:SCREEN_3}}'">
+                        Get Premium
+                    </button>
+</div>
+</div>
+</section>
+<!-- Free Trial Apps (Horizontal Scroll) -->
+<section class="mt-xl px-margin-mobile overflow-hidden">
+<div class="flex items-center justify-between mb-md">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Free Trial Apps</h3>
+<a class="font-label-md text-label-md text-secondary hover:text-secondary-fixed-variant transition-colors" href="{{DATA:SCREEN:SCREEN_98}}">See All</a>
+</div>
+<div class="flex gap-md overflow-x-auto hide-scrollbar pb-sm -mx-margin-mobile px-margin-mobile">
+<!-- App Card 1 -->
+<div class="min-w-[280px] md:min-w-[320px] bg-surface rounded-xl border border-outline-variant shadow-[0_4px_20px_rgba(26,35,126,0.05)] p-md flex flex-col hover:border-secondary transition-all cursor-pointer" onclick="window.location.href='{{DATA:SCREEN:SCREEN_3}}'">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-sm">
+<div class="w-12 h-12 bg-surface-container-high rounded-lg flex items-center justify-center border border-outline-variant shrink-0 overflow-hidden">
+<span class="material-symbols-outlined text-[32px] text-on-surface-variant">graphic_eq</span>
+</div>
+<div>
+<h4 class="font-body-lg text-body-lg text-on-surface font-semibold line-clamp-1">AudioPro Suite</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Music &amp; Audio</p>
+</div>
+</div>
+<span class="bg-[#e6f4ea] text-[#137333] border border-[#137333]/20 font-label-md text-label-md px-2 py-1 rounded-sm whitespace-nowrap">Trial</span>
+</div>
+<div class="mt-md pt-sm border-t border-outline-variant flex items-end justify-between">
+<div>
+<p class="font-body-md text-body-md text-on-surface-variant">After trial</p>
+<p class="font-price-display text-price-display text-primary">₹199<span class="font-body-md text-body-md text-on-surface-variant font-normal">/Month</span></p>
+</div>
+<button class="border border-secondary text-secondary font-label-md text-label-md px-4 py-2 rounded-lg hover:bg-secondary-fixed transition-colors">Start Trial</button>
+</div>
+</div>
+<!-- App Card 2 -->
+<div class="min-w-[280px] md:min-w-[320px] bg-surface rounded-xl border border-outline-variant shadow-[0_4px_20px_rgba(26,35,126,0.05)] p-md flex flex-col hover:border-secondary transition-all cursor-pointer" onclick="window.location.href='{{DATA:SCREEN:SCREEN_3}}'">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-sm">
+<div class="w-12 h-12 bg-surface-container-high rounded-lg flex items-center justify-center border border-outline-variant shrink-0 overflow-hidden">
+<span class="material-symbols-outlined text-[32px] text-on-surface-variant">photo_camera</span>
+</div>
+<div>
+<h4 class="font-body-lg text-body-lg text-on-surface font-semibold line-clamp-1">PhotoEdit Max</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Photography</p>
+</div>
+</div>
+<span class="bg-[#e6f4ea] text-[#137333] border border-[#137333]/20 font-label-md text-label-md px-2 py-1 rounded-sm whitespace-nowrap">Trial</span>
+</div>
+<div class="mt-md pt-sm border-t border-outline-variant flex items-end justify-between">
+<div>
+<p class="font-body-md text-body-md text-on-surface-variant">After trial</p>
+<p class="font-price-display text-price-display text-primary">₹299<span class="font-body-md text-body-md text-on-surface-variant font-normal">/Month</span></p>
+</div>
+<button class="border border-secondary text-secondary font-label-md text-label-md px-4 py-2 rounded-lg hover:bg-secondary-fixed transition-colors">Start Trial</button>
+</div>
+</div>
+</div>
+</section>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-xl px-margin-mobile mt-xl mb-xl">
+<!-- Premium Apps Grid -->
+<section class="col-span-1 md:col-span-2">
+<div class="flex items-center justify-between mb-md">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Premium Apps</h3>
+<a class="font-label-md text-label-md text-secondary hover:text-secondary-fixed-variant transition-colors" href="{{DATA:SCREEN:SCREEN_98}}">See All</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-md">
+<!-- Premium App 1 -->
+<div class="bg-surface rounded-xl border border-outline-variant shadow-[0_4px_20px_rgba(26,35,126,0.05)] p-md flex flex-col hover:border-secondary transition-all cursor-pointer" onclick="window.location.href='{{DATA:SCREEN:SCREEN_7}}'">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-sm">
+<div class="w-14 h-14 bg-surface-container-high rounded-lg flex items-center justify-center border border-outline-variant shrink-0 overflow-hidden">
+<span class="material-symbols-outlined text-[32px] text-primary">cloud_sync</span>
+</div>
+<div>
+<h4 class="font-body-lg text-body-lg text-on-surface font-semibold line-clamp-1">Data Sync Enterprise</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Business Tools</p>
+</div>
+</div>
+<span class="bg-secondary-fixed text-on-secondary-fixed font-label-md text-label-md px-2 py-1 rounded-sm border border-secondary-fixed-dim whitespace-nowrap flex items-center gap-1">Premium</span>
+</div>
+<div class="grid grid-cols-2 gap-2 mt-md">
+<div class="bg-surface-container-low p-2 rounded">
+<p class="font-label-md text-label-md text-on-surface-variant">License</p>
+<p class="font-body-md text-body-md text-on-surface font-medium">Lifetime</p>
+</div>
+<div class="bg-surface-container-low p-2 rounded">
+<p class="font-label-md text-label-md text-on-surface-variant">Version</p>
+<p class="font-body-md text-body-md text-on-surface font-medium">v4.2.1</p>
+</div>
+</div>
+<div class="mt-md pt-sm border-t border-outline-variant flex items-center justify-between">
+<p class="font-price-display text-price-display text-primary">₹4,999</p>
+<button class="bg-secondary text-on-secondary font-label-md text-label-md px-4 py-2 rounded-lg hover:bg-secondary/90 transition-colors shadow-sm" onclick="window.location.href='{{DATA:SCREEN:SCREEN_7}}'">Buy Now</button>
+</div>
+</div>
+<!-- Premium App 2 -->
+<div class="bg-surface rounded-xl border border-outline-variant shadow-[0_4px_20px_rgba(26,35,126,0.05)] p-md flex flex-col hover:border-secondary transition-all cursor-pointer" onclick="window.location.href='{{DATA:SCREEN:SCREEN_7}}'">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-sm">
+<div class="w-14 h-14 bg-surface-container-high rounded-lg flex items-center justify-center border border-outline-variant shrink-0 overflow-hidden">
+<span class="material-symbols-outlined text-[32px] text-primary">architecture</span>
+</div>
+<div>
+<h4 class="font-body-lg text-body-lg text-on-surface font-semibold line-clamp-1">Vector Studio Pro</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Design &amp; Art</p>
+</div>
+</div>
+<span class="bg-secondary-fixed text-on-secondary-fixed font-label-md text-label-md px-2 py-1 rounded-sm border border-secondary-fixed-dim whitespace-nowrap flex items-center gap-1">Premium</span>
+</div>
+<div class="grid grid-cols-2 gap-2 mt-md">
+<div class="bg-surface-container-low p-2 rounded">
+<p class="font-label-md text-label-md text-on-surface-variant">License</p>
+<p class="font-body-md text-body-md text-on-surface font-medium">1 Year</p>
+</div>
+<div class="bg-surface-container-low p-2 rounded">
+<p class="font-label-md text-label-md text-on-surface-variant">Version</p>
+<p class="font-body-md text-body-md text-on-surface font-medium">v2.0.5</p>
+</div>
+</div>
+<div class="mt-md pt-sm border-t border-outline-variant flex items-center justify-between">
+<p class="font-price-display text-price-display text-primary">₹2,499</p>
+<button class="bg-secondary text-on-secondary font-label-md text-label-md px-4 py-2 rounded-lg hover:bg-secondary/90 transition-colors shadow-sm" onclick="window.location.href='{{DATA:SCREEN:SCREEN_7}}'">Buy Now</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Best Sellers Sidebar -->
+<aside class="col-span-1 flex flex-col gap-lg">
+<div class="bg-surface rounded-xl border border-outline-variant shadow-[0_4px_20px_rgba(26,35,126,0.05)] p-md">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-md">Best Sellers</h3>
+<div class="flex flex-col gap-4">
+<div class="flex items-center justify-between group cursor-pointer" onclick="window.location.href='{{DATA:SCREEN:SCREEN_3}}'">
+<div class="flex items-center gap-3">
+<span class="font-headline-md text-outline-variant w-6 text-center">1</span>
+<div class="w-10 h-10 bg-surface-container-high rounded-md border border-outline-variant overflow-hidden flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">vpn_key</span>
+</div>
+<div>
+<h5 class="font-body-md text-body-md text-on-surface font-semibold group-hover:text-secondary transition-colors line-clamp-1">SecureVPN Premium</h5>
+<p class="font-label-md text-label-md text-on-surface-variant font-normal">Security</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-secondary transition-colors">chevron_right</span>
+</div>
+<div class="flex items-center justify-between group cursor-pointer" onclick="window.location.href='{{DATA:SCREEN:SCREEN_3}}'">
+<div class="flex items-center gap-3">
+<span class="font-headline-md text-outline-variant w-6 text-center">2</span>
+<div class="w-10 h-10 bg-surface-container-high rounded-md border border-outline-variant overflow-hidden flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">terminal</span>
+</div>
+<div>
+<h5 class="font-body-md text-body-md text-on-surface font-semibold group-hover:text-secondary transition-colors line-clamp-1">CodeCraft IDE</h5>
+<p class="font-label-md text-label-md text-on-surface-variant font-normal">Developer Tools</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-secondary transition-colors">chevron_right</span>
+</div>
+<div class="flex items-center justify-between group cursor-pointer" onclick="window.location.href='{{DATA:SCREEN:SCREEN_3}}'">
+<div class="flex items-center gap-3">
+<span class="font-headline-md text-outline-variant w-6 text-center">3</span>
+<div class="w-10 h-10 bg-surface-container-high rounded-md border border-outline-variant overflow-hidden flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">folder_open</span>
+</div>
+<div>
+<h5 class="font-body-md text-body-md text-on-surface font-semibold group-hover:text-secondary transition-colors line-clamp-1">FileVault Manager</h5>
+<p class="font-label-md text-label-md text-on-surface-variant font-normal">Productivity</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-secondary transition-colors">chevron_right</span>
+</div>
+</div>
+</div>
+</aside>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 bg-surface dark:bg-surface-container-highest border-t border-outline-variant dark:border-outline shadow-lg flex justify-around items-center h-20 pb-safe px-base">
+  <a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container dark:bg-secondary-container dark:text-on-secondary-container rounded-full px-4 py-1 transition-transform duration-100 active:scale-95" href="#">
+    <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+    <span class="font-label-md text-label-md">Home</span>
+  </a>
+  <a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-transform duration-100 active:scale-95" href="{{DATA:SCREEN:SCREEN_98}}">
+    <span class="material-symbols-outlined">apps</span>
+    <span class="font-label-md text-label-md">Apps</span>
+  </a>
+  <a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-transform duration-100 active:scale-95" href="{{DATA:SCREEN:SCREEN_115}}">
+    <span class="material-symbols-outlined">search</span>
+    <span class="font-label-md text-label-md">Search</span>
+  </a>
+  <a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-transform duration-100 active:scale-95" href="{{DATA:SCREEN:SCREEN_90}}">
+    <span class="material-symbols-outlined">verified</span>
+    <span class="font-label-md text-label-md">Licenses</span>
+  </a>
+  <a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-transform duration-100 active:scale-95" href="{{DATA:SCREEN:SCREEN_86}}">
+    <span class="material-symbols-outlined">person</span>
+    <span class="font-label-md text-label-md">Profile</span>
+  </a>
+</nav>
+
+
+</body></html>

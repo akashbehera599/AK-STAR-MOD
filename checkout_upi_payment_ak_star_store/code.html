@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>Checkout - AK STAR STORE</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#390c00",
+                        "outline-variant": "#c6c5d4",
+                        "primary": "#000666",
+                        "on-primary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "tertiary": "#380b00",
+                        "on-tertiary-container": "#e17c5a",
+                        "surface-tint": "#4c56af",
+                        "on-surface-variant": "#454652",
+                        "surface-bright": "#fbf8ff",
+                        "on-background": "#1b1b21",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed": "#ffdbd0",
+                        "surface-dim": "#dbd9e1",
+                        "on-tertiary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "surface-container-low": "#f5f2fb",
+                        "on-tertiary-fixed-variant": "#7b2e12",
+                        "surface-container-highest": "#e4e1ea",
+                        "on-primary-fixed-variant": "#343d96",
+                        "primary-container": "#1a237e",
+                        "on-secondary-container": "#fefcff",
+                        "surface": "#fbf8ff",
+                        "on-primary-fixed": "#000767",
+                        "tertiary-fixed-dim": "#ffb59d",
+                        "background": "#fbf8ff",
+                        "inverse-primary": "#bdc2ff",
+                        "on-secondary": "#ffffff",
+                        "secondary-container": "#0f6df3",
+                        "on-primary-container": "#8690ee",
+                        "primary-fixed": "#e0e0ff",
+                        "inverse-surface": "#303036",
+                        "error-container": "#ffdad6",
+                        "surface-variant": "#e4e1ea",
+                        "on-secondary-fixed": "#001945",
+                        "on-surface": "#1b1b21",
+                        "inverse-on-surface": "#f2eff8",
+                        "secondary-fixed": "#d9e2ff",
+                        "primary-fixed-dim": "#bdc2ff",
+                        "surface-container-lowest": "#ffffff",
+                        "outline": "#767683",
+                        "on-secondary-fixed-variant": "#00429b",
+                        "surface-container": "#efecf5",
+                        "secondary": "#0056c5",
+                        "tertiary-container": "#5c1800",
+                        "secondary-fixed-dim": "#b0c6ff",
+                        "surface-container-high": "#eae7ef"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "sm": "8px",
+                        "base": "4px",
+                        "md": "16px",
+                        "xs": "4px",
+                        "lg": "24px",
+                        "xl": "32px",
+                        "gutter": "16px",
+                        "margin-desktop": "64px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Inter"],
+                        "headline-sm": ["Inter"],
+                        "price-display": ["Inter"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "label-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "price-display": ["22px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col antialiased">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-margin-mobile h-16 bg-surface border-b border-outline-variant shadow-sm transition-colors duration-200">
+<button aria-label="Back" class="text-on-surface-variant hover:bg-surface-container rounded-full p-2" onclick="history.back()">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-headline-md text-headline-md font-bold text-primary">AK STAR STORE</h1>
+<div class="w-10 h-10 rounded-full bg-surface-container overflow-hidden flex items-center justify-center border border-outline-variant">
+<img alt="User Avatar" class="object-cover w-full h-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuABPIumnlcIUIeJKPgqrs8wuSvS8DbMXtFPguWVuLS5d5eaA3vdfc-RlpVTuR8avp3Cq1uWFNF7Ggn_Bt4JEziINtxONJ5M0lZCERTJ6fcmAVj8zCJ_NKL5oBEUUKijYgnyrcDvkwBi1_M8hn-8QVMUEBz3wYWN93Je4Y4JLu-mX1iSTAvkhKnlLk7hTkG8AwXRS-cwNuN2dowZG1tDPSoWtF9z8tC1eXFwN835zBJ7hJktAKEb-8d4qg"/>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow pt-[80px] pb-[100px] px-margin-mobile flex flex-col gap-lg max-w-lg mx-auto w-full">
+<!-- Header Intent -->
+<div>
+<h2 class="font-headline-sm text-headline-sm text-primary-container mb-1">Checkout</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Review your order details below.</p>
+</div>
+<!-- Order Summary Card -->
+<section class="bg-surface-container-lowest rounded-lg border border-outline-variant shadow-sm p-md flex flex-col gap-md relative overflow-hidden">
+<div class="absolute top-0 left-0 w-1 h-full bg-secondary"></div>
+<div class="flex gap-md items-start">
+<div class="w-16 h-16 rounded-lg bg-surface-container flex items-center justify-center shrink-0 border border-outline-variant">
+<span class="material-symbols-outlined text-primary-container text-3xl" data-icon="movie_edit">movie_edit</span>
+</div>
+<div class="flex-grow">
+<h3 class="font-headline-sm text-headline-sm text-on-background">Pro Video Editor X</h3>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase mt-1">365 Days Plan</p>
+</div>
+</div>
+<div class="h-px bg-outline-variant w-full"></div>
+<div class="flex justify-between items-center">
+<span class="font-body-lg text-body-lg text-on-surface-variant">Subtotal</span>
+<span class="font-body-lg text-body-lg font-semibold text-on-background">₹1499</span>
+</div>
+</section>
+<!-- User Info -->
+<section class="bg-surface-container-lowest rounded-lg border border-outline-variant shadow-sm p-md">
+<div class="flex items-center gap-sm mb-sm">
+<span class="material-symbols-outlined text-outline" data-icon="account_circle">account_circle</span>
+<h3 class="font-body-lg text-body-lg font-semibold text-on-background">Account</h3>
+</div>
+<p class="font-body-md text-body-md text-on-background">Alex Carter</p>
+<p class="font-body-md text-body-md text-on-surface-variant">alex.carter@example.com</p>
+</section>
+<!-- Coupon Section -->
+<section class="bg-surface-container-lowest rounded-lg border border-outline-variant shadow-sm p-md">
+<label class="font-body-lg text-body-lg font-semibold text-on-background block mb-sm" for="coupon">Coupon Code</label>
+<div class="flex gap-sm">
+<input class="flex-grow rounded-lg border border-outline-variant bg-surface px-sm py-2 font-body-md focus:border-secondary focus:ring-1 focus:ring-secondary outline-none transition-all" id="coupon" placeholder="Enter code" type="text"/>
+<button class="bg-surface-container border border-outline-variant text-on-surface rounded-lg px-md font-label-md text-label-md hover:bg-surface-container-high transition-colors" id="apply-coupon-btn" type="button">Apply</button>
+</div>
+</section>
+<!-- Total Breakdown -->
+<section class="bg-surface-container-low rounded-lg p-md flex flex-col gap-sm">
+<div class="flex justify-between items-center text-on-surface-variant font-body-md hidden" id="discount-row">
+<span>Discount</span>
+<span class="text-green-600">-₹<span id="discount-amount">0</span></span>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant font-body-md">
+<span>Tax (Included)</span>
+<span>₹0</span>
+</div>
+<div class="h-px bg-outline-variant w-full my-sm"></div>
+<div class="flex justify-between items-center">
+<span class="font-headline-sm text-headline-sm text-on-background">Total</span>
+<span class="font-price-display text-price-display text-primary">₹<span id="total-amount">1499</span></span>
+</div>
+</section>
+<!-- UPI Payment Section -->
+<section class="bg-surface-container-lowest rounded-lg border border-outline-variant shadow-sm p-md flex flex-col gap-md">
+<h3 class="font-headline-sm text-headline-sm text-on-background text-center">PAY ₹<span id="upi-display-amount">1499</span> VIA UPI</h3>
+<div class="flex flex-col items-center gap-sm">
+<div class="w-48 h-48 bg-surface-container rounded-lg border border-outline-variant p-2 flex items-center justify-center">
+<img alt="UPI QR Code" class="w-full h-full object-contain" onerror="this.src='https://placehold.co/400x400?text=QR+Code'" src="https://www.gstatic.com/labs-code/stitch/stitch-placeholder-300x300.svg"/>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Scan QR to pay</p>
+</div>
+<div class="flex items-center justify-between bg-surface-container-low rounded-lg p-sm border border-outline-variant">
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase">UPI ID</p>
+<p class="font-body-lg text-body-lg font-semibold text-on-background">akstarstore@upi</p>
+</div>
+<button class="text-secondary font-label-md text-label-md px-sm py-1 rounded-lg border border-outline-variant hover:bg-surface-container transition-colors flex items-center gap-1" onclick="navigator.clipboard.writeText('akstarstore@upi'); alert('UPI ID copied!')" type="button">
+<span class="material-symbols-outlined text-[18px]" data-icon="content_copy">content_copy</span> Copy
+        </button>
+</div>
+<div class="flex items-center gap-sm my-2">
+<div class="h-px bg-outline-variant flex-grow"></div>
+<span class="font-label-md text-label-md text-on-surface-variant uppercase">OR</span>
+<div class="h-px bg-outline-variant flex-grow"></div>
+</div>
+<a class="w-full bg-surface-container text-on-surface font-headline-sm text-headline-sm rounded-lg py-3 flex justify-center items-center gap-sm hover:bg-surface-container-high transition-colors border border-outline-variant" href="upi://pay?pa=akstarstore@upi&amp;pn=AK%20STAR%20STORE&amp;am=1499&amp;cu=INR" id="upi-deep-link">
+<span class="material-symbols-outlined" data-icon="account_balance_wallet">account_balance_wallet</span>
+        Pay Using UPI App
+    </a>
+</section>
+<!-- Payment Proof -->
+<section class="bg-surface-container-lowest rounded-lg border border-outline-variant shadow-sm p-md flex flex-col gap-sm">
+<h3 class="font-body-lg text-body-lg font-semibold text-on-background">Payment Proof</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-2">After making the payment, please enter your transaction ID or UTR number below.</p>
+<label class="sr-only" for="utr">Transaction ID / UTR</label>
+<input class="w-full rounded-lg border border-outline-variant bg-surface px-md py-3 font-body-md focus:border-secondary focus:ring-1 focus:ring-secondary outline-none transition-all" id="utr" placeholder="Enter Transaction ID / UTR" type="text"/>
+</section>
+</main>
+<!-- Bottom Action Anchor -->
+<div class="fixed bottom-0 w-full z-50 bg-surface border-t border-outline-variant p-margin-mobile shadow-lg">
+<button class="w-full bg-primary text-on-primary font-headline-sm text-headline-sm rounded-lg py-3 flex justify-center items-center gap-sm transition-all relative overflow-hidden opacity-50 cursor-not-allowed" disabled="" id="pay-btn">
+<span id="btn-text">I Have Paid</span>
+<span class="hidden material-symbols-outlined animate-spin" data-icon="progress_activity" id="btn-spinner">progress_activity</span>
+</button>
+</div>
+<script>
+        let currentTotal = 1499;
+
+        // Coupon Logic
+        document.getElementById('apply-coupon-btn').addEventListener('click', function() {
+            const code = document.getElementById('coupon').value.trim().toUpperCase();
+            if (code === 'SAVE200') {
+                const discount = 200;
+                currentTotal = 1499 - discount;
+                
+                document.getElementById('discount-row').classList.remove('hidden');
+                document.getElementById('discount-amount').textContent = discount;
+                
+                document.getElementById('total-amount').textContent = currentTotal;
+                document.getElementById('upi-display-amount').textContent = currentTotal;
+                
+                const upiLink = document.getElementById('upi-deep-link');
+                const url = new URL(upiLink.href);
+                url.searchParams.set('am', currentTotal);
+                upiLink.href = url.toString();
+                
+                alert('Coupon applied successfully!');
+            } else if (code) {
+                alert('Invalid coupon code.');
+            }
+        });
+
+        // UTR Input Logic
+        const utrInput = document.getElementById('utr');
+        const payBtn = document.getElementById('pay-btn');
+
+        utrInput.addEventListener('input', function() {
+            if (this.value.trim().length > 5) {
+                payBtn.disabled = false;
+                payBtn.classList.remove('opacity-50', 'cursor-not-allowed');
+                payBtn.classList.add('active:scale-[0.98]');
+            } else {
+                payBtn.disabled = true;
+                payBtn.classList.add('opacity-50', 'cursor-not-allowed');
+                payBtn.classList.remove('active:scale-[0.98]');
+            }
+        });
+
+        // Payment Proof Submit Logic
+        payBtn.addEventListener('click', function() {
+            if (this.disabled) return;
+            
+            const btn = this;
+            const text = document.getElementById('btn-text');
+            const spinner = document.getElementById('btn-spinner');
+            
+            if (btn.classList.contains('opacity-75')) return; // Prevent double click
+
+            btn.classList.add('opacity-75', 'cursor-not-allowed');
+            text.textContent = 'Verifying...';
+            spinner.classList.remove('hidden');
+
+            // Simulate API call
+            setTimeout(() => {
+                text.textContent = 'Verified Successfully';
+                spinner.classList.add('hidden');
+                btn.classList.remove('opacity-75', 'cursor-not-allowed', 'bg-primary');
+                btn.classList.add('bg-green-600'); 
+                setTimeout(() => {
+                   alert('Payment Verified! Order Complete.');
+                }, 500);
+            }, 2000);
+        });
+    </script>
+</body></html>

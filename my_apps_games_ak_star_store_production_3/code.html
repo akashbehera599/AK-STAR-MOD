@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>My Apps &amp; Games - AK STAR STORE</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error-container": "#ffdad6",
+                        "surface-variant": "#e4e1ea",
+                        "tertiary-fixed": "#ffdbd0",
+                        "secondary-container": "#0f6df3",
+                        "tertiary": "#380b00",
+                        "surface-container-high": "#eae7ef",
+                        "inverse-primary": "#bdc2ff",
+                        "on-secondary": "#ffffff",
+                        "surface-container": "#efecf5",
+                        "secondary": "#0056c5",
+                        "surface-bright": "#fbf8ff",
+                        "surface-dim": "#dbd9e1",
+                        "on-secondary-container": "#fefcff",
+                        "on-surface": "#1b1b21",
+                        "outline": "#767683",
+                        "surface": "#fbf8ff",
+                        "on-background": "#1b1b21",
+                        "background": "#fbf8ff",
+                        "primary": "#000666",
+                        "on-tertiary-fixed-variant": "#7b2e12",
+                        "inverse-surface": "#303036",
+                        "on-secondary-fixed": "#001945",
+                        "on-secondary-fixed-variant": "#00429b",
+                        "on-primary": "#ffffff",
+                        "primary-fixed": "#e0e0ff",
+                        "secondary-fixed": "#d9e2ff",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-highest": "#e4e1ea",
+                        "primary-fixed-dim": "#bdc2ff",
+                        "surface-tint": "#4c56af",
+                        "error": "#ba1a1a",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-container": "#e17c5a",
+                        "tertiary-fixed-dim": "#ffb59d",
+                        "on-tertiary-fixed": "#390c00",
+                        "on-surface-variant": "#454652",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-low": "#f5f2fb",
+                        "on-error": "#ffffff",
+                        "on-primary-container": "#8690ee",
+                        "inverse-on-surface": "#f2eff8",
+                        "primary-container": "#1a237e",
+                        "on-primary-fixed-variant": "#343d96",
+                        "secondary-fixed-dim": "#b0c6ff",
+                        "on-primary-fixed": "#000767",
+                        "outline-variant": "#c6c5d4",
+                        "tertiary-container": "#5c1800"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "32px",
+                        "gutter": "16px",
+                        "base": "4px",
+                        "sm": "8px",
+                        "xs": "4px",
+                        "margin-mobile": "16px",
+                        "md": "16px",
+                        "margin-desktop": "64px",
+                        "lg": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-sm": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "label-md": ["Inter"],
+                        "price-display": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "price-display": ["22px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            -webkit-tap-highlight-color: transparent;
+        }
+        .tab-active {
+            border-bottom: 2px solid theme('colors.primary');
+            color: theme('colors.primary');
+        }
+        .tab-inactive {
+            color: theme('colors.on-surface-variant');
+        }
+        /* Custom scrollbar hiding for cleaner mobile view */
+        ::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen pb-[80px]">
+<!-- TopAppBar -->
+<header class="docked full-width top-0 sticky z-50 border-b border-outline-variant shadow-sm bg-surface">
+<div class="flex items-center justify-between px-margin-mobile h-16 w-full max-w-7xl mx-auto">
+<button class="flex items-center justify-center p-2 text-primary hover:bg-surface-container-low transition-colors active:scale-95 duration-100 rounded-full">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="font-display-lg text-display-lg font-bold text-primary tracking-tight">AK STAR STORE</h1>
+<button class="flex items-center justify-center p-2 text-primary hover:bg-surface-container-low transition-colors active:scale-95 duration-100 rounded-full">
+<span class="material-symbols-outlined">dark_mode</span>
+</button>
+</div>
+</header>
+<!-- Page Title & Tabs -->
+<div class="bg-surface sticky top-16 z-40 border-b border-surface-variant">
+<div class="px-margin-mobile pt-lg pb-sm">
+<h2 class="font-headline-md text-headline-md text-on-surface">My Apps &amp; Games</h2>
+</div>
+<div class="flex w-full px-margin-mobile gap-lg">
+<button class="pb-sm font-label-md text-label-md tab-active transition-colors flex-1 text-center" onclick="switchTab('updates')">
+                Updates (2)
+            </button>
+<button class="pb-sm font-label-md text-label-md tab-inactive transition-colors flex-1 text-center" onclick="switchTab('installed')">
+                Installed
+            </button>
+</div>
+</div>
+<!-- Main Content Canvas -->
+<main class="px-margin-mobile py-md flex flex-col gap-md">
+<!-- UPDATES TAB CONTENT -->
+<div class="flex flex-col gap-md" id="tab-updates">
+<div class="flex justify-between items-center mb-sm">
+<p class="font-body-md text-body-md text-on-surface-variant">Pending updates for your devices</p>
+<button class="font-label-md text-label-md bg-secondary-container text-on-secondary-container px-4 py-2 rounded-full active:scale-95 transition-transform font-bold">
+                    Update All
+                </button>
+</div>
+<!-- Update Card 1 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-md shadow-[0_4px_20px_rgba(26,35,126,0.05)] flex flex-col gap-sm">
+<div class="flex items-center gap-md">
+<div class="w-16 h-16 rounded-lg bg-surface-variant flex-shrink-0 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A sleek, modern 3D icon for a system utility app. The icon features a glowing blue shield with geometric circuitry patterns set against a polished, deep indigo background. The lighting is crisp and studio-like, emphasizing a premium, secure digital vault aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDu1X0QoDBuY1VETPCLpPAfCy-ibT7-C8HgM9A5iFxgUXAQW5rhjS2yZFQ6X-C-QbaMjb-uQwH5JMZoUVn-TZseJsSEXAQDHD9tps-54fVu8KQA4dt6Ht7aLSbs5vWYWR8QOWO2FQr5mF74qnbBBs7M5K70z1PehcNaY_9ipOb2wNFwppjdXFLTZg_U1J6iQESeiCNxdxyfgRtMMyQOO4bhe9MdsJbDvyDAJqW6dsKfRidkdJdHvHhqFg"/>
+</div>
+<div class="flex-1 min-w-0">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">AK Secure Shield Plus</h3>
+<div class="flex items-center gap-sm mt-xs">
+<span class="inline-flex px-2 py-0.5 rounded-sm bg-emerald-100 text-emerald-800 font-label-md text-label-md text-[10px] border border-emerald-200">LICENSE ACTIVE</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-xs">v2.1.0 → v2.2.4</span>
+</div>
+</div>
+</div>
+<div class="flex justify-between items-center mt-sm pt-sm border-t border-surface-variant">
+<p class="font-body-md text-body-md text-on-surface-variant text-xs line-clamp-1">Security patches and performance improvements.</p>
+<button class="font-label-md text-label-md bg-secondary text-on-secondary px-4 py-1.5 rounded-full active:scale-95 transition-transform whitespace-nowrap">
+                        Update
+                    </button>
+</div>
+</div>
+<!-- Update Card 2 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-md shadow-[0_4px_20px_rgba(26,35,126,0.05)] flex flex-col gap-sm">
+<div class="flex items-center gap-md">
+<div class="w-16 h-16 rounded-lg bg-surface-variant flex-shrink-0 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A modern, high-contrast application icon for a cloud storage manager. The design shows a stylized, glowing white cloud connected to a data node structure, set on a dark slate background. The aesthetic is clean, corporate modernism, conveying reliability and high-speed data transfer." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCth95s_TFOCZ_Kscbd_a88bxZonfSE14NKwkw0l7949upAXHUmA8boWxYdXBUvr2X8qQ0E9wA-zhbXFKT8zNudy_q9d2vKJylWknOx8vxyr3I7dtOiSLm5H-PTTB0Eg9SE0fQ8YtHlp5FpvgrtJtANwu0V-BL6t2oI6KppfLxudl6iYccUPE0AaoyRHB-F3g3mn4k-ZSeqR9hoKyXrGtzXq-zJa75wd_B5sVsOseWRsOcgD2IPUE0olg"/>
+</div>
+<div class="flex-1 min-w-0">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">CloudSync Pro Manager</h3>
+<div class="flex items-center gap-sm mt-xs">
+<span class="inline-flex px-2 py-0.5 rounded-sm bg-blue-100 text-blue-800 font-label-md text-label-md text-[10px] border border-blue-200">TRIAL ACTIVE</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-xs">v1.4.2 → v1.5.0</span>
+</div>
+</div>
+</div>
+<div class="flex justify-between items-center mt-sm pt-sm border-t border-surface-variant">
+<p class="font-body-md text-body-md text-on-surface-variant text-xs line-clamp-1">New syncing protocol added.</p>
+<button class="font-label-md text-label-md bg-secondary text-on-secondary px-4 py-1.5 rounded-full active:scale-95 transition-transform whitespace-nowrap">
+                        Update
+                    </button>
+</div>
+</div>
+</div>
+<!-- INSTALLED TAB CONTENT (Initially Hidden) -->
+<div class="hidden flex-col gap-md" id="tab-installed">
+<div class="flex justify-between items-center mb-sm">
+<p class="font-body-md text-body-md text-on-surface-variant">All apps on this account</p>
+<button class="p-2 text-primary hover:bg-surface-container-low rounded-full transition-colors">
+<span class="material-symbols-outlined">filter_list</span>
+</button>
+</div>
+<!-- Installed Card 1 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-md shadow-[0_4px_20px_rgba(26,35,126,0.05)] flex items-center justify-between gap-md">
+<div class="flex items-center gap-md flex-1 min-w-0">
+<div class="w-12 h-12 rounded-lg bg-surface-variant flex-shrink-0 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A minimalist app icon for a battery optimization tool. Features a vibrant, electric blue lightning bolt inside a solid circle, set against a pristine white and soft gray background. The lighting is soft and diffused, creating a premium light-mode digital aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqgkmLkY9S5cuHbFC0WSMTlBKJu6EwGzbz20LRPOib-1sq5vjD0ai0xf9aei1CFXYnoEYFjDNBgoG7Z1mdt86vEQiDOojJzRQ5RRGNBUu-qv4mRQt266gW50V6s6uQmjHP0WqwC4XU4F3qRtauOu1Ogw_pJn8y-L5506eG9Je8hnEEr3w7ijDuOqguqfPulDtO1TluY27vvYUpW78QW-jbil2j_HdA2VU1YURjEgQfOzbL27TGw4RiAw"/>
+</div>
+<div class="flex-1 min-w-0">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-base truncate">AK Power Optimizer</h3>
+<div class="flex items-center gap-sm mt-xs">
+<span class="font-body-md text-body-md text-on-surface-variant text-xs">v3.0.1</span>
+<span class="inline-flex px-2 py-0.5 rounded-sm bg-emerald-100 text-emerald-800 font-label-md text-label-md text-[10px] border border-emerald-200">LICENSE ACTIVE</span>
+</div>
+</div>
+</div>
+<button class="font-label-md text-label-md border border-secondary text-secondary px-4 py-1.5 rounded-full active:bg-surface-container-low transition-colors whitespace-nowrap">
+                    Open
+                </button>
+</div>
+<!-- Installed Card 2 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-md shadow-[0_4px_20px_rgba(26,35,126,0.05)] flex items-center justify-between gap-md">
+<div class="flex items-center gap-md flex-1 min-w-0">
+<div class="w-12 h-12 rounded-lg bg-surface-variant flex-shrink-0 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A professional app icon for a network diagnostic tool. Shows an abstract, high-tech radar or signal wave motif in deep midnight blue and cyan. The design is clean, structured, and set against a light, corporate background, emphasizing stability and technical precision." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYeT9LgvlLn6cv5_lj70VMiDtF5kIAHqaaeC2JqK2_aWZwJFVOJWTg6qonRvmVrcmPMTfgBQZJhfvO9MXynyfdtir8gAZ3ZADXr7ilJYkyYdtk1ZVcEb7-RG1jIDKGlSmrO_enFuwITP0kqWgI1K7v3x8Mud0ZNjnzuA2YF-udP5PPWrtxvQ-y2B628qDHaMYCaU87y5gdkCXnrSWetru3zZj9t-3j_4mYq84eTbFpWTF6BWBAII2ipw"/>
+</div>
+<div class="flex-1 min-w-0">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-base truncate">NetAnalyzer Studio</h3>
+<div class="flex items-center gap-sm mt-xs">
+<span class="font-body-md text-body-md text-on-surface-variant text-xs">v1.1.0</span>
+<span class="inline-flex px-2 py-0.5 rounded-sm bg-amber-100 text-amber-900 font-label-md text-label-md text-[10px] border border-amber-200">EXPIRED</span>
+</div>
+</div>
+</div>
+<button class="font-label-md text-label-md border border-outline text-on-surface-variant px-4 py-1.5 rounded-full hover:bg-surface-container-low transition-colors whitespace-nowrap">
+                    Renew
+                </button>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 rounded-t-xl border-t border-outline-variant bg-surface shadow-[0_-4px_20px_rgba(26,35,126,0.05)] md:hidden">
+<div class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-2 pb-safe bg-surface">
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-90 duration-150 w-16">
+<span class="material-symbols-outlined mb-1">home</span>
+<span class="font-label-md text-label-md text-[10px]">Home</span>
+</button>
+<!-- Active Tab -->
+<button class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-4 py-1 font-bold active:scale-90 transition-transform duration-150 w-20">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">apps</span>
+<span class="font-label-md text-label-md text-[10px]">Apps</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-90 duration-150 w-16">
+<span class="material-symbols-outlined mb-1">search</span>
+<span class="font-label-md text-label-md text-[10px]">Search</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-90 duration-150 w-16">
+<span class="material-symbols-outlined mb-1">vpn_key</span>
+<span class="font-label-md text-label-md text-[10px]">Licenses</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-90 duration-150 w-16">
+<span class="material-symbols-outlined mb-1">person</span>
+<span class="font-label-md text-label-md text-[10px]">Profile</span>
+</button>
+</div>
+</nav>
+<script>
+        function switchTab(tabName) {
+            const updatesTab = document.getElementById('tab-updates');
+            const installedTab = document.getElementById('tab-installed');
+            const buttons = document.querySelectorAll('button[onclick^="switchTab"]');
+
+            // Reset styles
+            buttons.forEach(btn => {
+                btn.classList.remove('tab-active');
+                btn.classList.add('tab-inactive');
+            });
+
+            // Set active styles and visibility
+            if (tabName === 'updates') {
+                buttons[0].classList.add('tab-active');
+                buttons[0].classList.remove('tab-inactive');
+                updatesTab.style.display = 'flex';
+                installedTab.style.display = 'none';
+            } else {
+                buttons[1].classList.add('tab-active');
+                buttons[1].classList.remove('tab-inactive');
+                updatesTab.style.display = 'none';
+                installedTab.style.display = 'flex';
+            }
+        }
+    </script>
+</body></html>
