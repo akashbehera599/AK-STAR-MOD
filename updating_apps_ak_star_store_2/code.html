@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>Updating Apps - AK STAR STORE</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-container": "#8690ee",
+                        "tertiary-fixed": "#ffdbd0",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed-dim": "#bdc2ff",
+                        "surface-dim": "#dbd9e1",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface-variant": "#454652",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed": "#d9e2ff",
+                        "on-tertiary-fixed-variant": "#7b2e12",
+                        "on-background": "#1b1b21",
+                        "on-tertiary-container": "#e17c5a",
+                        "surface-tint": "#4c56af",
+                        "secondary-fixed-dim": "#b0c6ff",
+                        "tertiary-fixed-dim": "#ffb59d",
+                        "secondary-container": "#0f6df3",
+                        "tertiary-container": "#5c1800",
+                        "outline-variant": "#c6c5d4",
+                        "primary-fixed": "#e0e0ff",
+                        "on-surface": "#1b1b21",
+                        "surface-container-high": "#eae7ef",
+                        "on-secondary-fixed": "#001945",
+                        "inverse-surface": "#303036",
+                        "error-container": "#ffdad6",
+                        "inverse-on-surface": "#f2eff8",
+                        "on-primary-fixed-variant": "#343d96",
+                        "surface-variant": "#e4e1ea",
+                        "primary-container": "#1a237e",
+                        "surface-container-low": "#f5f2fb",
+                        "background": "#fbf8ff",
+                        "surface-container-highest": "#e4e1ea",
+                        "primary": "#000666",
+                        "error": "#ba1a1a",
+                        "outline": "#767683",
+                        "inverse-primary": "#bdc2ff",
+                        "on-secondary-fixed-variant": "#00429b",
+                        "surface-bright": "#fbf8ff",
+                        "surface-container": "#efecf5",
+                        "on-error-container": "#93000a",
+                        "surface": "#fbf8ff",
+                        "on-error": "#ffffff",
+                        "tertiary": "#380b00",
+                        "secondary": "#0056c5",
+                        "on-tertiary-fixed": "#390c00",
+                        "on-primary-fixed": "#000767",
+                        "on-secondary-container": "#fefcff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "32px",
+                        "base": "4px",
+                        "margin-mobile": "16px",
+                        "gutter": "16px",
+                        "margin-desktop": "64px",
+                        "md": "16px",
+                        "xs": "4px",
+                        "lg": "24px",
+                        "sm": "8px",
+                        "pb-safe": "env(safe-area-inset-bottom, 20px)"
+                    },
+                    "fontFamily": {
+                        "headline-sm": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "price-display": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "label-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "price-display": ["22px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .circular-progress {
+            transform: rotate(-90deg);
+        }
+        .circular-progress-circle {
+            transition: stroke-dashoffset 1s ease-in-out;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased flex flex-col min-h-screen">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface-dim font-headline-md text-headline-md docked full-width top-0 sticky z-50 border-b border-outline-variant dark:border-outline shadow-sm flex items-center justify-between px-margin-mobile h-16 w-full max-w-7xl mx-auto">
+<button class="text-primary dark:text-primary-fixed-dim hover:bg-surface-container-low transition-colors active:scale-95 duration-100 p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="font-display-lg text-display-lg font-bold text-primary dark:text-primary-fixed-dim tracking-tight">Updating Apps</h1>
+<button class="text-primary dark:text-primary-fixed-dim hover:bg-surface-container-low transition-colors active:scale-95 duration-100 p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="dark_mode">dark_mode</span>
+</button>
+</header>
+<!-- Main Content -->
+<main class="flex-1 overflow-y-auto px-margin-mobile py-lg pb-32 max-w-3xl mx-auto w-full">
+<!-- Central Progress Ring -->
+<div class="flex flex-col items-center justify-center mb-xl bg-surface-container-lowest p-lg rounded-xl shadow-[0_4px_20px_rgba(26,35,126,0.05)] border border-outline-variant">
+<div class="relative w-48 h-48 mb-md">
+<svg class="circular-progress w-full h-full" viewbox="0 0 100 100">
+<!-- Background circle -->
+<circle class="text-surface-variant stroke-[8px]" cx="50" cy="50" fill="none" r="45" stroke="currentColor"></circle>
+<!-- Progress circle (75% = 283 circumference * 0.75 = 212.25, offset = 283 - 212.25 = 70.75) -->
+<circle class="text-primary-container stroke-[8px] circular-progress-circle" cx="50" cy="50" fill="none" r="45" stroke="currentColor" stroke-dasharray="282.743" stroke-dashoffset="70.686" stroke-linecap="round"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="font-display-lg text-display-lg text-primary-container">75%</span>
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest mt-1">Overall</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant text-center max-w-[200px]">Updating 3 applications. Please do not close the app.</p>
+</div>
+<!-- App List -->
+<h2 class="font-headline-sm text-headline-sm text-primary mb-md">Installing</h2>
+<div class="flex flex-col gap-md mb-xl">
+<!-- Card 1: SecureChat Enterprise -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-md shadow-[0_4px_20px_rgba(26,35,126,0.05)] flex items-center gap-md relative overflow-hidden group hover:border-secondary transition-colors">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center flex-shrink-0">
+<img class="w-8 h-8 object-contain" data-alt="A sleek, modern app icon for an enterprise secure chat application. The icon features a stylized shield or lock motif intertwined with a speech bubble, rendered in deep indigo and electric blue gradients against a crisp white background. The aesthetic is highly professional, clean, and corporate modern." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-IFeLsFeSLNfUCkfMhqubmQru85doCBSQmBiNX9tpmoQCtVQRMWwZ1zXzsQ4CZDpsGwNKPUB5wSNi7HJF1llxrwtTBUFbP6KINd1eu_ff4CWX3Im1JOvyoR7uNebxyNyTUHPZOvnttQhspmHPhpswaAYebWK4jnmP86nyeYFSIoi50JpuKU-SYKGMnKTQxyQj7c05tIHb47-mtfJpR706-R9MH2tuU4zNqsmhyYy2EsZYwrf1bnPnyA"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-end mb-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">SecureChat Enterprise</h3>
+<span class="font-label-md text-label-md text-on-surface-variant">45%</span>
+</div>
+<div class="flex items-center gap-sm mb-sm">
+<span class="material-symbols-outlined text-secondary text-[16px]">download</span>
+<p class="font-body-md text-body-md text-secondary">Downloading...</p>
+</div>
+<!-- Linear Progress Bar -->
+<div class="w-full h-1.5 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-[45%] rounded-full transition-all duration-300"></div>
+</div>
+</div>
+</div>
+<!-- Card 2: CloudVault Sync -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-md shadow-[0_4px_20px_rgba(26,35,126,0.05)] flex items-center gap-md relative overflow-hidden group hover:border-secondary transition-colors">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center flex-shrink-0">
+<img class="w-8 h-8 object-contain" data-alt="A sleek, modern app icon for a cloud storage and synchronization application. The icon depicts a stylized vault door seamlessly integrated with a cloud shape, utilizing a professional color palette of midnight blue and silver. The design is crisp, minimal, and conveys strong security and reliability in a light-mode context." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7xd4L1aowB08UNmtECEl6PhMlXt5GKopu4e_5GEqQmza0PaN1QRPSWJ6ekX7bISajtqh-Yi13rrHgs3oWbSOMTL01f2qbWdq-w7Dc10RXa65w5BBC--FtP0Kh8JiDkhGjykzsAXCuWulO9GIonZ2df6S4YAori-RtSn1lEtI9vkrP0WCSi9F_R3FvrUmIEsIo29lSA5OoVjSEAP_uKa1gjyJrdglFoF_wT2SdyQ9k46aJHMSFjpgJ-w"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-end mb-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">CloudVault Sync</h3>
+<span class="font-label-md text-label-md text-on-surface-variant">90%</span>
+</div>
+<div class="flex items-center gap-sm mb-sm">
+<span class="material-symbols-outlined text-primary-container text-[16px]">sync</span>
+<p class="font-body-md text-body-md text-primary-container">Installing...</p>
+</div>
+<!-- Linear Progress Bar -->
+<div class="w-full h-1.5 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-primary-container w-[90%] rounded-full transition-all duration-300"></div>
+</div>
+</div>
+</div>
+<!-- Card 3: DevKit Pro -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-md shadow-[0_4px_20px_rgba(26,35,126,0.05)] flex items-center gap-md relative overflow-hidden group hover:border-secondary transition-colors opacity-75">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center flex-shrink-0">
+<img class="w-8 h-8 object-contain" data-alt="A modern, technical app icon for a developer toolkit application. The icon shows abstract, precise geometric shapes representing code blocks or tools, rendered in deep dark blues and subtle gray accents on a clean white background. The style is highly technical, precise, and suitable for a professional software marketplace." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxW3fkYtNz7DXo6-UsRVGaNMtttPp8pUVaw9Mj7RrI_Tqn2ruAuqD4BR9HSdlBY4MgjDJDwrWsJESBncOgH8woyXtTFiDq2Rw2D9EXN-_UJzm-q7nUGF8WkQkLur8lbd223MI8H1hBI-cLlAUFCrW2ZNNIWjgcv5_5Tpm7V3j8U8Vxe2i8Y-v0HXudnda6umLtnq1SkhASuP98yEjMdhExC1YRPb10ZGfEBlTSp5_dokIx8jN5saSfiQ"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-end mb-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">DevKit Pro</h3>
+<span class="font-label-md text-label-md text-on-surface-variant">0%</span>
+</div>
+<div class="flex items-center gap-sm mb-sm">
+<span class="material-symbols-outlined text-outline text-[16px]">schedule</span>
+<p class="font-body-md text-body-md text-outline">Waiting...</p>
+</div>
+<!-- Linear Progress Bar -->
+<div class="w-full h-1.5 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-outline w-[0%] rounded-full transition-all duration-300"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Cancel Button -->
+<div class="flex justify-center mt-lg">
+<button class="font-label-md text-label-md text-error hover:bg-error-container hover:text-on-error-container px-6 py-3 rounded-full transition-colors active:scale-95 duration-150 tracking-widest uppercase">
+                Cancel All Updates
+            </button>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="bg-surface dark:bg-surface-container-lowest font-label-md text-label-md fixed bottom-0 w-full z-50 rounded-t-xl border-t border-outline-variant dark:border-outline shadow-[0_-4px_20px_rgba(26,35,126,0.05)] fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-2 pb-safe bg-surface">
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 transition-transform duration-150 w-16 h-14">
+<span class="material-symbols-outlined mb-1" data-icon="home">home</span>
+<span class="truncate w-full text-center">Home</span>
+</button>
+<button class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-4 py-1 font-bold hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 transition-transform duration-150 h-14 min-w-[64px]">
+<span class="material-symbols-outlined mb-1" data-icon="apps" style="font-variation-settings: 'FILL' 1;">apps</span>
+<span class="truncate w-full text-center">Apps</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 transition-transform duration-150 w-16 h-14">
+<span class="material-symbols-outlined mb-1" data-icon="search">search</span>
+<span class="truncate w-full text-center">Search</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 transition-transform duration-150 w-16 h-14">
+<span class="material-symbols-outlined mb-1" data-icon="vpn_key">vpn_key</span>
+<span class="truncate w-full text-center">Licenses</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 transition-transform duration-150 w-16 h-14">
+<span class="material-symbols-outlined mb-1" data-icon="person">person</span>
+<span class="truncate w-full text-center">Profile</span>
+</button>
+</nav>
+</body></html>

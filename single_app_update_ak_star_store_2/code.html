@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/>
+<title>AK STAR STORE - Updating App</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-variant": "#e4e1ea",
+                        "error": "#ba1a1a",
+                        "primary-fixed": "#e0e0ff",
+                        "on-tertiary-container": "#e17c5a",
+                        "tertiary-fixed": "#ffdbd0",
+                        "on-primary": "#ffffff",
+                        "surface": "#fbf8ff",
+                        "surface-container-high": "#eae7ef",
+                        "on-secondary": "#ffffff",
+                        "inverse-on-surface": "#f2eff8",
+                        "on-tertiary-fixed-variant": "#7b2e12",
+                        "surface-container-low": "#f5f2fb",
+                        "on-secondary-fixed": "#001945",
+                        "primary": "#000666",
+                        "tertiary": "#380b00",
+                        "secondary": "#0056c5",
+                        "surface-container-highest": "#e4e1ea",
+                        "on-background": "#1b1b21",
+                        "on-primary-fixed-variant": "#343d96",
+                        "on-tertiary": "#ffffff",
+                        "primary-container": "#1a237e",
+                        "on-secondary-fixed-variant": "#00429b",
+                        "tertiary-container": "#5c1800",
+                        "surface-dim": "#dbd9e1",
+                        "inverse-surface": "#303036",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-fixed": "#390c00",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-primary": "#bdc2ff",
+                        "surface-bright": "#fbf8ff",
+                        "primary-fixed-dim": "#bdc2ff",
+                        "on-primary-container": "#8690ee",
+                        "outline-variant": "#c6c5d4",
+                        "on-secondary-container": "#fefcff",
+                        "background": "#fbf8ff",
+                        "on-surface-variant": "#454652",
+                        "surface-tint": "#4c56af",
+                        "surface-container": "#efecf5",
+                        "outline": "#767683",
+                        "on-surface": "#1b1b21",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed-dim": "#ffb59d",
+                        "secondary-container": "#0f6df3",
+                        "on-primary-fixed": "#000767",
+                        "secondary-fixed": "#d9e2ff",
+                        "secondary-fixed-dim": "#b0c6ff",
+                        "on-error": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "sm": "8px",
+                        "margin-desktop": "64px",
+                        "margin-mobile": "16px",
+                        "lg": "24px",
+                        "xl": "32px",
+                        "base": "4px",
+                        "md": "16px",
+                        "gutter": "16px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Inter"],
+                        "headline-sm": ["Inter"],
+                        "price-display": ["Inter"],
+                        "label-md": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "display-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "price-display": ["22px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style type="text/tailwindcss">
+        @layer utilities {
+            .material-symbols-outlined {
+                font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            }
+            .fill-icon {
+                font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            }
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-lg min-h-screen flex flex-col items-center justify-center pt-safe pb-safe md:pt-16 md:pb-16 antialiased">
+<!-- Top Navigation Placeholder (Hidden due to focused intent) -->
+<!-- Content Canvas -->
+<main class="w-full max-w-md px-margin-mobile flex flex-col items-center flex-grow justify-center relative">
+<!-- App Title Anchor -->
+<h1 class="font-headline-md text-headline-md font-bold text-primary mb-xl tracking-tight text-center">AK STAR STORE</h1>
+<!-- Circular Progress Container -->
+<div class="relative w-48 h-48 mb-lg flex items-center justify-center">
+<!-- Background Circle -->
+<svg class="w-full h-full transform -rotate-90" viewbox="0 0 100 100">
+<circle class="text-surface-variant" cx="50" cy="50" fill="transparent" r="45" stroke="currentColor" stroke-width="6"></circle>
+<!-- Progress Circle (45%) -->
+<circle class="text-secondary drop-shadow-[0_0_12px_rgba(0,86,197,0.4)] transition-all duration-500 ease-out" cx="50" cy="50" fill="transparent" r="45" stroke="currentColor" stroke-dasharray="283" stroke-dashoffset="155" stroke-width="6"></circle>
+</svg>
+<!-- Center Text -->
+<div class="absolute inset-0 flex flex-col items-center justify-center text-center">
+<span class="font-display-lg text-display-lg text-primary tracking-tighter">45%</span>
+<span class="font-label-md text-label-md text-secondary uppercase mt-xs tracking-widest">Updating</span>
+</div>
+</div>
+<!-- Status Details -->
+<div class="text-center mb-xl w-full">
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-xs">SecureChat Enterprise</h2>
+<div class="flex items-center justify-center gap-sm text-on-surface-variant font-body-md mb-xs">
+<span class="material-symbols-outlined text-[18px]">download</span>
+<span>Downloading... 15.2 MB / 45.0 MB</span>
+</div>
+<div class="flex items-center justify-center gap-sm text-primary-fixed-variant font-body-md font-medium">
+<span class="material-symbols-outlined text-[18px]">schedule</span>
+<span>~ 2 mins remaining</span>
+</div>
+</div>
+<!-- App Details Card -->
+<div class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg p-md mb-xl shadow-[0_4px_20px_rgba(26,35,126,0.05)] relative overflow-hidden group hover:border-secondary hover:shadow-[0_8px_30px_rgba(26,35,126,0.1)] transition-all duration-300">
+<!-- Subtle glow effect top edge -->
+<div class="absolute top-0 left-0 w-full h-[2px] bg-gradient-to-r from-transparent via-secondary to-transparent opacity-50"></div>
+<div class="flex items-center justify-between mb-sm">
+<div class="flex items-center gap-sm">
+<!-- Icon Placeholder -->
+<div class="w-10 h-10 bg-primary-container rounded flex items-center justify-center flex-shrink-0 relative overflow-hidden">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="A clean, flat vector icon of a highly secure chat shield in deep indigo and electric blue, set on a dark technical background. The mood is corporate and reliable, with crisp lines and no gradients, pure solid colors." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9Q6dcAHFv9IbaqY_IUHI_tog9DDE4hNu3lmT7Gdv_rAKsgdTWCLN56NOwvFb6OpQNJT0v5RqwLQ6_XVNUU2oCXxNgcN_Y3hBma_60zPBljerPb6qGVZnsq06doza5vLw4GcclXLqa89NlZYSCC5BKlVDOY9DVva7-X_ySyLkLlakvUyru5RIwv83CbLDIpAfP_9_vlXzE_3qrHV63LWdEAnajAuoasVii84KS2LgvwP09_YzjoCMP2g"/>
+<span class="material-symbols-outlined text-on-primary-container fill-icon z-10 drop-shadow-md">shield</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface uppercase tracking-wider">Version Update</p>
+</div>
+</div>
+<div class="flex items-center gap-xs text-on-surface-variant">
+<span class="font-body-md text-body-md line-through opacity-70">v4.2.1</span>
+<span class="material-symbols-outlined text-[16px] text-secondary">arrow_forward</span>
+<span class="font-headline-sm text-headline-sm text-primary">v4.3.0</span>
+</div>
+</div>
+<!-- Secondary Progress Bar -->
+<div class="w-full bg-surface-variant h-2 rounded-full overflow-hidden mt-sm">
+<div class="bg-secondary h-full rounded-full transition-all duration-500 ease-out w-[45%]"></div>
+</div>
+<p class="font-label-md text-label-md text-on-surface-variant text-right mt-xs">Installation phase starting soon</p>
+</div>
+<!-- Action Area -->
+<div class="w-full mt-auto pt-lg border-t border-outline-variant/30 flex justify-center">
+<button class="flex items-center justify-center gap-sm px-lg py-sm rounded border border-error text-error hover:bg-error-container hover:text-on-error-container transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-error focus:ring-offset-2 w-full md:w-auto min-w-[200px]">
+<span class="material-symbols-outlined">cancel</span>
+<span class="font-label-md text-label-md uppercase tracking-wider">Cancel Update</span>
+</button>
+</div>
+</main>
+</body></html>

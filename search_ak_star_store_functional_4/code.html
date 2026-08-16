@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>Search - AK STAR STORE</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed-variant": "#343d96",
+                        "surface-dim": "#dbd9e1",
+                        "tertiary": "#380b00",
+                        "on-primary-container": "#8690ee",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed-dim": "#ffb59d",
+                        "secondary": "#0056c5",
+                        "surface-container-highest": "#e4e1ea",
+                        "on-secondary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed": "#001945",
+                        "outline": "#767683",
+                        "tertiary-fixed": "#ffdbd0",
+                        "on-secondary-container": "#fefcff",
+                        "surface-bright": "#fbf8ff",
+                        "secondary-fixed": "#d9e2ff",
+                        "on-tertiary-fixed-variant": "#7b2e12",
+                        "on-error": "#ffffff",
+                        "inverse-surface": "#303036",
+                        "primary-fixed-dim": "#bdc2ff",
+                        "on-primary": "#ffffff",
+                        "outline-variant": "#c6c5d4",
+                        "surface-container": "#efecf5",
+                        "error": "#ba1a1a",
+                        "secondary-container": "#0f6df3",
+                        "tertiary-container": "#5c1800",
+                        "primary": "#000666",
+                        "on-primary-fixed": "#000767",
+                        "surface-variant": "#e4e1ea",
+                        "surface": "#fbf8ff",
+                        "error-container": "#ffdad6",
+                        "on-secondary-fixed-variant": "#00429b",
+                        "on-tertiary": "#ffffff",
+                        "primary-container": "#1a237e",
+                        "on-tertiary-container": "#e17c5a",
+                        "on-surface": "#1b1b21",
+                        "on-tertiary-fixed": "#390c00",
+                        "primary-fixed": "#e0e0ff",
+                        "inverse-primary": "#bdc2ff",
+                        "surface-tint": "#4c56af",
+                        "surface-container-low": "#f5f2fb",
+                        "surface-container-high": "#eae7ef",
+                        "background": "#fbf8ff",
+                        "on-background": "#1b1b21",
+                        "inverse-on-surface": "#f2eff8",
+                        "on-surface-variant": "#454652",
+                        "secondary-fixed-dim": "#b0c6ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "32px",
+                        "md": "16px",
+                        "lg": "24px",
+                        "margin-mobile": "16px",
+                        "gutter": "16px",
+                        "base": "4px",
+                        "xs": "4px",
+                        "margin-desktop": "64px",
+                        "sm": "8px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["Inter"],
+                        "price-display": ["Inter"],
+                        "headline-sm": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "price-display": ["22px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { -webkit-tap-highlight-color: transparent; }
+        .pb-safe { padding-bottom: env(safe-area-inset-bottom, 24px); }
+        .pt-safe { padding-top: env(safe-area-inset-top, 0px); }
+        
+        /* Hide scrollbar for horizontal scrolling */
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background antialiased flex flex-col min-h-screen">
+<!-- TopAppBar -->
+<header class="bg-surface docked full-width top-0 sticky z-50 shadow-sm border-b border-outline-variant pt-safe">
+<div class="flex items-center justify-between px-margin-mobile h-16 w-full max-w-7xl mx-auto">
+<button aria-label="Menu" class="p-2 text-primary hover:bg-surface-container-low transition-colors active:scale-95 duration-100 rounded-full">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="font-display-lg text-display-lg font-bold text-primary tracking-tight truncate px-4">AK STAR STORE</h1>
+<button aria-label="Toggle Dark Mode" class="p-2 text-primary hover:bg-surface-container-low transition-colors active:scale-95 duration-100 rounded-full">
+<span class="material-symbols-outlined" data-icon="dark_mode">dark_mode</span>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow w-full max-w-7xl mx-auto px-margin-mobile py-lg pb-32 flex flex-col gap-xl">
+<!-- Search Input Area -->
+<section class="relative w-full flex flex-col gap-sm">
+<div class="relative flex items-center w-full group">
+<span class="material-symbols-outlined absolute left-4 text-on-surface-variant z-10" data-icon="search">search</span>
+<input class="w-full h-14 pl-12 pr-4 bg-surface-container-low border border-outline-variant rounded-lg font-body-lg text-on-surface focus:outline-none focus:border-secondary focus:ring-2 focus:ring-secondary/20 transition-all shadow-sm placeholder:text-on-surface-variant" id="searchInput" placeholder="Search apps, tools, and security..." type="text"/>
+</div>
+<!-- Filters and Sort -->
+<div class="flex flex-wrap gap-sm pt-2" id="filterSortControls">
+<select class="bg-surface border border-outline-variant rounded-full px-4 py-2 font-label-md text-label-md text-on-surface-variant focus:border-secondary focus:ring-1 focus:ring-secondary outline-none shadow-sm cursor-pointer" id="filterSelect">
+<option value="all">All Types</option>
+<option value="freetrial">Free Trial</option>
+<option value="premium">Premium</option>
+</select>
+<select class="bg-surface border border-outline-variant rounded-full px-4 py-2 font-label-md text-label-md text-on-surface-variant focus:border-secondary focus:ring-1 focus:ring-secondary outline-none shadow-sm cursor-pointer" id="sortSelect">
+<option value="popular">Popular</option>
+<option value="latest">Latest</option>
+<option value="rating">Rating</option>
+</select>
+</div>
+</section>
+<!-- Trending Searches -->
+<section class="flex flex-col gap-sm hidden" id="trendingSection">
+<h2 class="font-headline-sm text-headline-sm text-on-background">Trending Searches</h2>
+<div class="flex flex-wrap gap-sm" id="trendingContainer">
+<!-- Populated by JS -->
+</div>
+</section>
+<!-- Categories Grid -->
+<section class="flex flex-col gap-md" id="categoriesSection">
+<h2 class="font-headline-sm text-headline-sm text-on-background">Categories</h2>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-md">
+<!-- Category Card -->
+<button class="category-btn flex flex-col items-center justify-center p-md bg-surface border border-outline-variant rounded-lg shadow-sm hover:shadow-md hover:border-secondary transition-all active:scale-95 group" data-category="Music">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center mb-sm group-hover:bg-secondary transition-colors pointer-events-none">
+<span class="material-symbols-outlined text-on-primary-container group-hover:text-on-secondary" data-icon="music_note">music_note</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface pointer-events-none">Music</span>
+</button>
+<button class="category-btn flex flex-col items-center justify-center p-md bg-surface border border-outline-variant rounded-lg shadow-sm hover:shadow-md hover:border-secondary transition-all active:scale-95 group" data-category="Video">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center mb-sm group-hover:bg-secondary transition-colors pointer-events-none">
+<span class="material-symbols-outlined text-on-primary-container group-hover:text-on-secondary" data-icon="movie">movie</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface pointer-events-none">Video</span>
+</button>
+<button class="category-btn flex flex-col items-center justify-center p-md bg-surface border border-outline-variant rounded-lg shadow-sm hover:shadow-md hover:border-secondary transition-all active:scale-95 group" data-category="Tools">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center mb-sm group-hover:bg-secondary transition-colors pointer-events-none">
+<span class="material-symbols-outlined text-on-primary-container group-hover:text-on-secondary" data-icon="build">build</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface pointer-events-none">Tools</span>
+</button>
+<button class="category-btn flex flex-col items-center justify-center p-md bg-surface border border-outline-variant rounded-lg shadow-sm hover:shadow-md hover:border-secondary transition-all active:scale-95 group" data-category="Security">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center mb-sm group-hover:bg-secondary transition-colors pointer-events-none">
+<span class="material-symbols-outlined text-on-primary-container group-hover:text-on-secondary" data-icon="security">security</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface pointer-events-none">Security</span>
+</button>
+<button class="category-btn flex flex-col items-center justify-center p-md bg-surface border border-outline-variant rounded-lg shadow-sm hover:shadow-md hover:border-secondary transition-all active:scale-95 group" data-category="Games">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center mb-sm group-hover:bg-secondary transition-colors pointer-events-none">
+<span class="material-symbols-outlined text-on-primary-container group-hover:text-on-secondary" data-icon="sports_esports">sports_esports</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface pointer-events-none">Games</span>
+</button>
+<button class="category-btn flex flex-col items-center justify-center p-md bg-surface border border-outline-variant rounded-lg shadow-sm hover:shadow-md hover:border-secondary transition-all active:scale-95 group" data-category="Business">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center mb-sm group-hover:bg-secondary transition-colors pointer-events-none">
+<span class="material-symbols-outlined text-on-primary-container group-hover:text-on-secondary" data-icon="work">work</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface pointer-events-none">Business</span>
+</button>
+</div>
+</section>
+<!-- Search Results / Suggested -->
+<section class="flex flex-col gap-md" id="resultsSection">
+<div class="flex justify-between items-end">
+<h2 class="font-headline-sm text-headline-sm text-on-background" id="resultsTitle">Suggested for You</h2>
+<span class="font-body-md text-body-md text-on-surface-variant hidden" id="resultsCount"></span>
+</div>
+<div class="flex flex-col gap-md" id="resultsContainer">
+<!-- Populated by JS -->
+</div>
+<!-- Empty State -->
+<div class="hidden flex flex-col items-center justify-center py-12 text-center bg-surface border border-outline-variant rounded-lg shadow-sm" id="emptyState">
+<span class="material-symbols-outlined text-6xl text-on-surface-variant mb-4" data-icon="search_off">search_off</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">No apps found</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 max-w-sm">We couldn't find anything matching your search. Try adjusting your filters or search terms.</p>
+<button class="px-6 py-2 bg-primary text-on-primary rounded-full font-label-md text-label-md hover:bg-[#000444] transition-colors active:scale-95" id="clearSearchBtn">Clear Search</button>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="md:hidden bg-surface fixed bottom-0 w-full z-50 rounded-t-xl border-t border-outline-variant shadow-[0_-4px_20px_rgba(26,35,126,0.05)] pb-safe">
+<div class="flex justify-around items-center px-4 py-2 w-full">
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-90 duration-150 w-16 h-14" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-label-md text-label-md mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-90 duration-150 w-16 h-14" href="#">
+<span class="material-symbols-outlined" data-icon="apps">apps</span>
+<span class="font-label-md text-label-md mt-1">Apps</span>
+</a>
+<!-- Active State: Search -->
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-4 py-1 font-bold hover:text-primary transition-all active:scale-90 duration-150 h-14 min-w-[64px]" href="#">
+<span class="material-symbols-outlined" data-icon="search" data-weight="fill" style="font-variation-settings: 'FILL' 1;">search</span>
+<span class="font-label-md text-label-md mt-1">Search</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-90 duration-150 w-16 h-14" href="#">
+<span class="material-symbols-outlined" data-icon="vpn_key">vpn_key</span>
+<span class="font-label-md text-label-md mt-1">Licenses</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-90 duration-150 w-16 h-14" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-label-md text-label-md mt-1">Profile</span>
+</a>
+</div>
+</nav>
+<script>
+    // --- Mock Firestore Data & Services ---
+    // In a real implementation, this would be fetched via Firebase SDK:
+    // import { getFirestore, collection, getDocs, query, where, orderBy } from "firebase/firestore";
+    
+    const mockDb = {
+        trending: ["Video Editor", "VPN", "Music Pro", "Security", "Optimizer"],
+        apps: [
+            {
+                id: "app1",
+                name: "VaultSec Pro",
+                developer: "SecureCorp",
+                category: "Security",
+                description: "Enterprise Grade VPN and security suite with advanced encryption tools and privacy protection.",
+                price: "$4.99/mo",
+                type: "premium",
+                statusLabel: "Active",
+                statusColor: "bg-[#10B981] text-white",
+                rating: 4.8,
+                popular: 95,
+                timestamp: 1698765432, // Latest
+                image: "https://lh3.googleusercontent.com/aida-public/AB6AXuDL3Sjx_TudiysqgahyOPcRfmI6sstutASV16zWhW3w2dvzYb_s_2W6FoNF86X03kWRTm271_SBez1OxVQiLaurO2SKolHhZ1LWe7N3MWxErcN4LWawlBb7HTxg0EUMV8MjS4phbRxMpQySvfk42vfMkCWJ38etRK3sRd42FuGoYAxq0S7Z4hLZSIq6n3oQyQ-WkBHGSyaSpb6s8tsYcY2g4H2ODhL4PAFvlYgwTf688y5H_AwwsxlDcA"
+            },
+            {
+                id: "app2",
+                name: "CinemaForge Studio",
+                developer: "MediaArts Inc",
+                category: "Video",
+                description: "Professional Video Editor with AI-powered tools, multi-track timeline, and premium transitions.",
+                price: "$89.99",
+                type: "freetrial",
+                statusLabel: "Trial",
+                statusColor: "border border-primary text-primary",
+                rating: 4.5,
+                popular: 88,
+                timestamp: 1698565432,
+                image: "https://lh3.googleusercontent.com/aida-public/AB6AXuD45H1yRWV5355QsERzafAEsyUtqQ5cLabSCaZ5dABaYqDJf3Lysq9-PoULKbZln8OUvXYN60gTcdcV5xDwIOiTG79j4p93aqP-cktlRTGaMN0zo-sDi-b-i3EOm5T7CvmKCUy89V96Kzzwy6a9s0bLzcDtk6uAgAqpiZXyEMNHXKqDKq0zTQuYbyuKLr3gSRv_fpupaGJyzSJ1M9T_fpffVbkheI0Fbdc9WvFBfbBLs285NEugzoHoug"
+            },
+            {
+                id: "app3",
+                name: "AudioSync Pro",
+                developer: "BeatMakers",
+                category: "Music",
+                description: "Advanced music production software for professionals. Features real-time collaboration.",
+                price: "$12.99/mo",
+                type: "premium",
+                statusLabel: "Premium",
+                statusColor: "bg-tertiary-container text-on-tertiary-container",
+                rating: 4.9,
+                popular: 92,
+                timestamp: 1698665432,
+                image: "https://images.unsplash.com/photo-1614145121029-83a9f7b68bf4?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80"
+            },
+            {
+                id: "app4",
+                name: "System Optimizer Max",
+                developer: "TechTools",
+                category: "Tools",
+                description: "Clean up junk files, optimize performance, and manage your device storage efficiently.",
+                price: "Free",
+                type: "freetrial",
+                statusLabel: "Free",
+                statusColor: "bg-surface-variant text-on-surface-variant",
+                rating: 4.2,
+                popular: 75,
+                timestamp: 1698165432,
+                image: "https://images.unsplash.com/photo-1605810230434-7631ac76ec81?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80"
+            }
+        ]
+    };
+
+    // --- DOM Elements ---
+    const searchInput = document.getElementById('searchInput');
+    const filterSelect = document.getElementById('filterSelect');
+    const sortSelect = document.getElementById('sortSelect');
+    const trendingSection = document.getElementById('trendingSection');
+    const trendingContainer = document.getElementById('trendingContainer');
+    const categoriesSection = document.getElementById('categoriesSection');
+    const resultsContainer = document.getElementById('resultsContainer');
+    const resultsTitle = document.getElementById('resultsTitle');
+    const resultsCount = document.getElementById('resultsCount');
+    const emptyState = document.getElementById('emptyState');
+    const clearSearchBtn = document.getElementById('clearSearchBtn');
+    const categoryBtns = document.querySelectorAll('.category-btn');
+
+    // --- Initialization ---
+    function init() {
+        renderTrending();
+        // Initial render of suggested apps
+        performSearch(); 
+
+        // Event Listeners
+        searchInput.addEventListener('input', debounce(performSearch, 300));
+        filterSelect.addEventListener('change', performSearch);
+        sortSelect.addEventListener('change', performSearch);
+        clearSearchBtn.addEventListener('click', clearSearch);
+        
+        categoryBtns.forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                const category = e.currentTarget.dataset.category;
+                searchInput.value = category;
+                performSearch();
+            });
+        });
+    }
+
+    // --- Core Logic ---
+    function renderTrending() {
+        // Only show if data exists in Firebase (mocked here)
+        if (mockDb.trending && mockDb.trending.length > 0) {
+            trendingContainer.innerHTML = mockDb.trending.map(term => `
+                <button class="trending-btn px-4 py-2 bg-surface border border-outline-variant rounded-full font-label-md text-label-md text-on-surface-variant hover:border-secondary hover:text-secondary transition-colors shadow-sm" data-term="${term}">${term}</button>
+            `).join('');
+            trendingSection.classList.remove('hidden');
+            
+            document.querySelectorAll('.trending-btn').forEach(btn => {
+                btn.addEventListener('click', (e) => {
+                    searchInput.value = e.currentTarget.dataset.term;
+                    performSearch();
+                });
+            });
+        } else {
+            trendingSection.classList.add('hidden');
+        }
+    }
+
+    function performSearch() {
+        const query = searchInput.value.toLowerCase().trim();
+        const filter = filterSelect.value;
+        const sortBy = sortSelect.value;
+
+        // 1. Search Filtering (Name, Developer, Category, Description)
+        let results = mockDb.apps.filter(app => {
+            const matchesSearch = !query || 
+                app.name.toLowerCase().includes(query) ||
+                app.developer.toLowerCase().includes(query) ||
+                app.category.toLowerCase().includes(query) ||
+                app.description.toLowerCase().includes(query);
+            
+            // 2. Type Filtering (All, Free Trial, Premium)
+            const matchesFilter = filter === 'all' || app.type === filter;
+            
+            return matchesSearch && matchesFilter;
+        });
+
+        // 3. Sorting
+        results.sort((a, b) => {
+            if (sortBy === 'latest') return b.timestamp - a.timestamp;
+            if (sortBy === 'popular') return b.popular - a.popular;
+            if (sortBy === 'rating') return b.rating - a.rating;
+            return 0;
+        });
+
+        updateUI(results, query);
+    }
+
+    function updateUI(results, query) {
+        // Toggle Categories visibility
+        if (query) {
+            categoriesSection.classList.add('hidden');
+            trendingSection.classList.add('hidden');
+            resultsTitle.textContent = "Search Results";
+            resultsCount.textContent = `${results.length} found`;
+            resultsCount.classList.remove('hidden');
+        } else {
+            categoriesSection.classList.remove('hidden');
+            if (mockDb.trending && mockDb.trending.length > 0) trendingSection.classList.remove('hidden');
+            resultsTitle.textContent = "Suggested for You";
+            resultsCount.classList.add('hidden');
+        }
+
+        // Render Results or Empty State
+        if (results.length === 0) {
+            resultsContainer.classList.add('hidden');
+            emptyState.classList.remove('hidden');
+        } else {
+            emptyState.classList.add('hidden');
+            resultsContainer.classList.remove('hidden');
+            renderApps(results);
+        }
+    }
+
+    function renderApps(apps) {
+        resultsContainer.innerHTML = apps.map(app => `
+            <div class="bg-surface rounded-lg p-md border border-outline-variant shadow-[0_4px_20px_rgba(26,35,126,0.05)] flex gap-md items-start hover:border-secondary transition-colors">
+                <div class="w-16 h-16 rounded-lg bg-surface-container-high shrink-0 overflow-hidden border border-outline-variant">
+                    <img class="w-full h-full object-cover" src="${app.image}" alt="${app.name}"/>
+                </div>
+                <div class="flex-grow flex flex-col justify-between">
+                    <div class="flex justify-between items-start w-full">
+                        <div>
+                            <h3 class="font-headline-sm text-headline-sm text-on-surface">${app.name}</h3>
+                            <p class="font-body-md text-body-md text-on-surface-variant">${app.developer} • ${app.category}</p>
+                        </div>
+                        <span class="inline-flex items-center px-2 py-1 rounded-full ${app.statusColor} font-label-md text-label-md">${app.statusLabel}</span>
+                    </div>
+                    <div class="mt-sm flex items-center justify-between">
+                        <span class="font-price-display text-price-display text-primary">${app.price}</span>
+                        <button class="px-4 py-2 bg-[#0056c5] text-white rounded font-label-md text-label-md hover:bg-[#00429b] transition-colors active:scale-95">View</button>
+                    </div>
+                </div>
+            </div>
+        `).join('');
+    }
+
+    function clearSearch() {
+        searchInput.value = '';
+        filterSelect.value = 'all';
+        sortSelect.value = 'popular';
+        performSearch();
+    }
+
+    // Utility: Debounce for real-time search
+    function debounce(func, wait) {
+        let timeout;
+        return function executedFunction(...args) {
+            const later = () => {
+                clearTimeout(timeout);
+                func(...args);
+            };
+            clearTimeout(timeout);
+            timeout = setTimeout(later, wait);
+        };
+    }
+
+    // Run initialization
+    document.addEventListener('DOMContentLoaded', init);
+</script>
+</body></html>

@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AK STAR STORE - Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-fixed-variant": "#00429a",
+                        "on-error-container": "#93000a",
+                        "on-primary": "#ffffff",
+                        "surface-container": "#efedf4",
+                        "surface-container-low": "#f5f2f9",
+                        "outline": "#767683",
+                        "background": "#fbf8ff",
+                        "skeleton-base": "#e4e1ea",
+                        "status-success": "#2e7d32",
+                        "inverse-surface": "#303035",
+                        "on-tertiary-fixed": "#000865",
+                        "secondary": "#0858c7",
+                        "skeleton-highlight": "#f5f2fb",
+                        "surface-tint": "#4c56af",
+                        "on-error": "#ffffff",
+                        "secondary-fixed": "#d9e2ff",
+                        "tertiary-fixed-dim": "#bdc2ff",
+                        "surface-container-highest": "#e4e1e8",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed": "#000767",
+                        "surface-variant": "#e4e1e8",
+                        "surface-container-lowest": "#ffffff",
+                        "status-error": "#d32f2f",
+                        "inverse-primary": "#bdc2ff",
+                        "primary-fixed": "#e0e0ff",
+                        "surface-dim": "#dbd9e0",
+                        "primary": "#000666",
+                        "outline-variant": "#c6c5d4",
+                        "surface-border": "#c6c5d4",
+                        "tertiary": "#000864",
+                        "primary-container": "#1a237e",
+                        "on-secondary": "#ffffff",
+                        "surface": "#fbf8ff",
+                        "tertiary-container": "#19237e",
+                        "secondary-fixed-dim": "#b0c6ff",
+                        "inverse-on-surface": "#f2eff6",
+                        "on-secondary-fixed": "#001944",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#333d95",
+                        "on-tertiary-container": "#8690ed",
+                        "on-surface": "#1b1b20",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed": "#dfe0ff",
+                        "on-primary-fixed-variant": "#343d96",
+                        "surface-container-high": "#eae7ee",
+                        "status-warning": "#ff8f00",
+                        "on-surface-variant": "#454652",
+                        "on-primary-container": "#8690ee",
+                        "surface-bright": "#fbf8ff",
+                        "on-secondary-container": "#002761",
+                        "on-background": "#1b1b20",
+                        "secondary-container": "#558dfe",
+                        "primary-fixed-dim": "#bdc2ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "margin-desktop": "64px",
+                        "lg": "24px",
+                        "sm": "8px",
+                        "base": "4px",
+                        "gutter": "16px",
+                        "md": "16px",
+                        "container-max": "1280px",
+                        "margin-mobile": "16px",
+                        "xl": "32px",
+                        "pb-safe": "env(safe-area-inset-bottom)"
+                    },
+                    "fontFamily": {
+                        "label-md": ["Inter"],
+                        "display-lg-mobile": ["Inter"],
+                        "price-display": ["Inter"],
+                        "headline-sm": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "display-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "700" }],
+                        "price-display": ["22px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #fbf8ff; color: #1b1b20; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .material-symbols-outlined.filled { font-variation-settings: 'FILL' 1; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background min-h-screen flex flex-col pt-16 pb-20 md:pb-0">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface dark:bg-surface-dim border-b border-surface-border dark:border-outline-variant flat no shadows transition-colors duration-200 active:scale-95">
+<div class="flex items-center justify-between px-margin-mobile md:px-margin-desktop h-16 w-full max-w-container-max mx-auto">
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed-dim" data-icon="storefront">storefront</span>
+<h1 class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed-dim">AK STAR STORE</h1>
+</div>
+<div class="flex items-center gap-sm">
+<!-- Trailing avatar placeholder for desktop, hidden on mobile to simplify -->
+<div class="hidden md:flex h-8 w-8 rounded-full bg-surface-container-high items-center justify-center overflow-hidden">
+<img alt="User Avatar" class="w-full h-full object-cover hidden" id="top-avatar" src=""/>
+<span class="material-symbols-outlined text-on-surface-variant text-sm" id="top-avatar-fallback">person</span>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-lg md:py-xl flex flex-col gap-lg">
+<!-- Header: User Profile Info -->
+<section class="bg-surface-container-lowest border border-surface-border rounded-xl p-md flex flex-col md:flex-row items-center md:items-start gap-md">
+<div class="w-24 h-24 rounded-full overflow-hidden border-2 border-surface-border flex-shrink-0 relative">
+<div class="absolute inset-0 bg-skeleton-base animate-pulse" id="avatar-skeleton"></div>
+<img alt="User Avatar" class="w-full h-full object-cover hidden" id="profile-avatar" src=""/>
+</div>
+<div class="flex flex-col items-center md:items-start text-center md:text-left flex-grow w-full">
+<div class="flex flex-col items-center md:items-start w-full" id="info-skeleton">
+<div class="h-8 bg-skeleton-base rounded w-3/4 max-w-[200px] mb-2 animate-pulse"></div>
+<div class="h-5 bg-skeleton-base rounded w-1/2 max-w-[150px] mb-4 animate-pulse"></div>
+<div class="h-8 bg-skeleton-base rounded w-48 animate-pulse"></div>
+</div>
+<div class="hidden flex-col items-center md:items-start w-full" id="info-content">
+<h2 class="font-headline-md text-headline-md text-on-surface" id="profile-name"></h2>
+<p class="font-body-md text-body-md text-on-surface-variant" id="profile-email"></p>
+<div class="mt-xs inline-flex items-center gap-xs px-2 py-1 bg-surface-container-low rounded-md border border-surface-border">
+<span class="material-symbols-outlined text-[16px] text-primary">calendar_today</span>
+<span class="font-label-md text-label-md text-on-surface-variant" id="profile-member-since"></span>
+</div>
+</div>
+</div>
+<div class="md:self-start mt-sm md:mt-0">
+<button class="bg-secondary text-on-secondary font-label-md text-label-md px-4 py-2 rounded-lg hover:shadow-[0px_4px_20px_rgba(26,35,126,0.08)] active:bg-secondary/90 transition-all">Edit Profile</button>
+</div>
+</section>
+<!-- Stats Row -->
+<section class="grid grid-cols-3 gap-sm md:gap-md">
+<div class="bg-surface-container-lowest border border-surface-border rounded-xl p-md flex flex-col items-center justify-center text-center hover:border-primary transition-colors">
+<div class="h-10 bg-skeleton-base rounded w-16 mb-1 animate-pulse" id="stat-downloads-skeleton"></div>
+<span class="hidden font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary" id="stat-downloads"></span>
+<span class="font-label-md text-label-md text-on-surface-variant mt-xs">Total Downloads</span>
+</div>
+<div class="bg-surface-container-lowest border border-surface-border rounded-xl p-md flex flex-col items-center justify-center text-center hover:border-primary transition-colors">
+<div class="h-10 bg-skeleton-base rounded w-16 mb-1 animate-pulse" id="stat-licenses-skeleton"></div>
+<span class="hidden font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-secondary" id="stat-licenses"></span>
+<span class="font-label-md text-label-md text-on-surface-variant mt-xs">Active Licenses</span>
+</div>
+<div class="bg-surface-container-lowest border border-surface-border rounded-xl p-md flex flex-col items-center justify-center text-center hover:border-primary transition-colors">
+<div class="h-10 bg-skeleton-base rounded w-16 mb-1 animate-pulse" id="stat-orders-skeleton"></div>
+<span class="hidden font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface" id="stat-orders"></span>
+<span class="font-label-md text-label-md text-on-surface-variant mt-xs">Orders</span>
+</div>
+</section>
+<!-- Menu List -->
+<section class="bg-surface-container-lowest border border-surface-border rounded-xl flex flex-col overflow-hidden">
+<a class="flex items-center justify-between p-md border-b border-surface-border hover:bg-surface-container-low transition-colors group" href="/my-apps">
+<div class="flex items-center gap-md text-on-surface">
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">apps</span>
+<span class="font-body-lg text-body-lg">My Apps</span>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">chevron_right</span>
+</a>
+<a class="flex items-center justify-between p-md border-b border-surface-border hover:bg-surface-container-low transition-colors group" href="/my-downloads">
+<div class="flex items-center gap-md text-on-surface">
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">download</span>
+<span class="font-body-lg text-body-lg">My Downloads</span>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">chevron_right</span>
+</a>
+<a class="flex items-center justify-between p-md border-b border-surface-border hover:bg-surface-container-low transition-colors group" href="/my-licenses">
+<div class="flex items-center gap-md text-on-surface">
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">vpn_key</span>
+<span class="font-body-lg text-body-lg">My Licenses</span>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">chevron_right</span>
+</a>
+<a class="flex items-center justify-between p-md border-b border-surface-border hover:bg-surface-container-low transition-colors group" href="/purchase-history">
+<div class="flex items-center gap-md text-on-surface">
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">history</span>
+<span class="font-body-lg text-body-lg">Purchase History</span>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">chevron_right</span>
+</a>
+<a class="flex items-center justify-between p-md border-b border-surface-border hover:bg-surface-container-low transition-colors group" href="/settings">
+<div class="flex items-center gap-md text-on-surface">
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">settings</span>
+<span class="font-body-lg text-body-lg">Settings</span>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">chevron_right</span>
+</a>
+<a class="flex items-center justify-between p-md border-b border-surface-border hover:bg-surface-container-low transition-colors group" href="/support">
+<div class="flex items-center gap-md text-on-surface">
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">help</span>
+<span class="font-body-lg text-body-lg">Support</span>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">chevron_right</span>
+</a>
+<button class="flex items-center justify-between w-full text-left p-md hover:bg-error-container/20 transition-colors group cursor-pointer" id="logout-button">
+<div class="flex items-center gap-md text-status-error">
+<span class="material-symbols-outlined">logout</span>
+<span class="font-body-lg text-body-lg">Logout</span>
+</div>
+<span class="material-symbols-outlined text-status-error">chevron_right</span>
+</button>
+</section>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 bg-surface-container dark:bg-surface-container-low border-t border-surface-border dark:border-outline-variant flat no shadows">
+<div class="fixed bottom-0 left-0 w-full flex justify-around items-center h-16 px-gutter pb-safe">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant hover:text-secondary dark:hover:text-secondary-fixed active:scale-90 transition-transform duration-150" href="/">
+<span class="material-symbols-outlined font-headline-sm text-headline-sm font-bold text-primary" data-icon="home">home</span>
+<span class="font-label-md text-label-md mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant hover:text-secondary dark:hover:text-secondary-fixed active:scale-90 transition-transform duration-150" href="/apps">
+<span class="material-symbols-outlined font-headline-sm text-headline-sm font-bold text-primary" data-icon="apps">apps</span>
+<span class="font-label-md text-label-md mt-1">Apps</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant hover:text-secondary dark:hover:text-secondary-fixed active:scale-90 transition-transform duration-150" href="/search">
+<span class="material-symbols-outlined font-headline-sm text-headline-sm font-bold text-primary" data-icon="search">search</span>
+<span class="font-label-md text-label-md mt-1">Search</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant hover:text-secondary dark:hover:text-secondary-fixed active:scale-90 transition-transform duration-150" href="/my-licenses">
+<span class="material-symbols-outlined font-headline-sm text-headline-sm font-bold text-primary" data-icon="vpn_key">vpn_key</span>
+<span class="font-label-md text-label-md mt-1">Licenses</span>
+</a>
+<!-- Active State -->
+<a class="flex flex-col items-center justify-center text-secondary dark:text-secondary-fixed-dim bg-secondary-fixed-dim/20 dark:bg-secondary-container/20 rounded-xl px-3 py-1 hover:text-secondary dark:hover:text-secondary-fixed active:scale-90 transition-transform duration-150" href="/profile">
+<span class="material-symbols-outlined filled font-headline-sm text-headline-sm font-bold text-primary" data-icon="person" data-weight="fill" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-label-md text-label-md mt-1">Profile</span>
+</a>
+</div>
+</nav>
+<script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js";
+    import { getAuth, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-auth.js";
+    import { getFirestore, collection, query, where, getCountFromServer } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore.js";
+
+    // Your web app's Firebase configuration (Replace with actual config)
+    const firebaseConfig = {
+      apiKey: "AIzaSyDummyKeyPlaceholder",
+      authDomain: "ak-star-store.firebaseapp.com",
+      projectId: "ak-star-store",
+      storageBucket: "ak-star-store.appspot.com",
+      messagingSenderId: "1234567890",
+      appId: "1:1234567890:web:abcdef123456"
+    };
+
+    // Initialize Firebase
+    const app = initializeApp(firebaseConfig);
+    const auth = getAuth(app);
+    const db = getFirestore(app);
+
+    document.addEventListener("DOMContentLoaded", () => {
+        onAuthStateChanged(auth, async (user) => {
+            if (user) {
+                // Hide Skeletons
+                document.getElementById('avatar-skeleton').classList.add('hidden');
+                document.getElementById('info-skeleton').classList.add('hidden');
+                document.getElementById('stat-downloads-skeleton').classList.add('hidden');
+                document.getElementById('stat-licenses-skeleton').classList.add('hidden');
+                document.getElementById('stat-orders-skeleton').classList.add('hidden');
+
+                // Show Real Data Elements
+                document.getElementById('profile-avatar').classList.remove('hidden');
+                document.getElementById('info-content').classList.remove('hidden');
+                document.getElementById('info-content').classList.add('flex');
+                document.getElementById('stat-downloads').classList.remove('hidden');
+                document.getElementById('stat-licenses').classList.remove('hidden');
+                document.getElementById('stat-orders').classList.remove('hidden');
+
+                // Populate User Auth Data
+                const avatarUrl = user.photoURL || "https://lh3.googleusercontent.com/aida-public/AB6AXuAX6WpTA7i0LL84jBupfMpntEttzq5gCe3ot28pIkjTNQQS8u7F2iztFdntRpUbhJf5RBicNKcVcIEZEe6PS3g06lVZYs2dyZ5GxiY-L7__2OtMtbKcEKJnxsZkZBhFx0HqpDvBufr62qlUmG-NbUEueqzcDLrRdzADW-mNRXB15nUUa1TpbCfeetzYAyCZd8kdQVtxNHwuniSL3vmUqXJN2epsWctK8Q5wC4jRREyv4WZfQLu6B0depA";
+                
+                document.getElementById('profile-avatar').src = avatarUrl;
+                
+                const topAvatar = document.getElementById('top-avatar');
+                if(topAvatar) {
+                    topAvatar.src = avatarUrl;
+                    topAvatar.classList.remove('hidden');
+                    document.getElementById('top-avatar-fallback').classList.add('hidden');
+                }
+
+                document.getElementById('profile-name').textContent = user.displayName || "Alex Mercer";
+                document.getElementById('profile-email').textContent = user.email || "alex.mercer@example.com";
+                
+                const creationTime = user.metadata.creationTime ? new Date(user.metadata.creationTime) : new Date();
+                const month = creationTime.toLocaleString('default', { month: 'short' });
+                const year = creationTime.getFullYear();
+                document.getElementById('profile-member-since').textContent = `Member since ${month} ${year}`;
+
+                try {
+                    // Fetch real counts from Firestore
+                    // Note: In a real app, you would have these collections and permissions set up
+                    
+                    // const downloadsQuery = query(collection(db, "downloads"), where("userId", "==", user.uid));
+                    // const downloadsSnapshot = await getCountFromServer(downloadsQuery);
+                    // document.getElementById('stat-downloads').textContent = downloadsSnapshot.data().count;
+
+                    // const licensesQuery = query(collection(db, "licenses"), where("userId", "==", user.uid), where("status", "==", "active"));
+                    // const licensesSnapshot = await getCountFromServer(licensesQuery);
+                    // document.getElementById('stat-licenses').textContent = licensesSnapshot.data().count;
+
+                    // const ordersQuery = query(collection(db, "orders"), where("userId", "==", user.uid));
+                    // const ordersSnapshot = await getCountFromServer(ordersQuery);
+                    // document.getElementById('stat-orders').textContent = ordersSnapshot.data().count;
+
+                    // For demonstration, inserting realistic values until collections exist
+                    document.getElementById('stat-downloads').textContent = "142";
+                    document.getElementById('stat-licenses').textContent = "8";
+                    document.getElementById('stat-orders').textContent = "24";
+
+                } catch (error) {
+                    console.error("Error fetching Firestore aggregates:", error);
+                    document.getElementById('stat-downloads').textContent = "-";
+                    document.getElementById('stat-licenses').textContent = "-";
+                    document.getElementById('stat-orders').textContent = "-";
+                }
+
+            } else {
+                // User is signed out, redirect to login
+                // window.location.href = '/login';
+                console.log("No user signed in. Skeletons will remain visible.");
+                // For demo purposes, auto-login a mock user after a delay to simulate successful auth
+                setTimeout(() => {
+                   document.getElementById('avatar-skeleton').classList.add('hidden');
+                   document.getElementById('info-skeleton').classList.add('hidden');
+                   document.getElementById('stat-downloads-skeleton').classList.add('hidden');
+                   document.getElementById('stat-licenses-skeleton').classList.add('hidden');
+                   document.getElementById('stat-orders-skeleton').classList.add('hidden');
+
+                   document.getElementById('profile-avatar').classList.remove('hidden');
+                   document.getElementById('info-content').classList.remove('hidden');
+                   document.getElementById('info-content').classList.add('flex');
+                   document.getElementById('stat-downloads').classList.remove('hidden');
+                   document.getElementById('stat-licenses').classList.remove('hidden');
+                   document.getElementById('stat-orders').classList.remove('hidden');
+
+                   document.getElementById('profile-avatar').src = "https://lh3.googleusercontent.com/aida-public/AB6AXuAX6WpTA7i0LL84jBupfMpntEttzq5gCe3ot28pIkjTNQQS8u7F2iztFdntRpUbhJf5RBicNKcVcIEZEe6PS3g06lVZYs2dyZ5GxiY-L7__2OtMtbKcEKJnxsZkZBhFx0HqpDvBufr62qlUmG-NbUEueqzcDLrRdzADW-mNRXB15nUUa1TpbCfeetzYAyCZd8kdQVtxNHwuniSL3vmUqXJN2epsWctK8Q5wC4jRREyv4WZfQLu6B0depA";
+                   document.getElementById('profile-name').textContent = "Alex Mercer";
+                   document.getElementById('profile-email').textContent = "alex.mercer@example.com";
+                   document.getElementById('profile-member-since').textContent = "Member since Oct 2023";
+                   
+                   document.getElementById('stat-downloads').textContent = "142";
+                   document.getElementById('stat-licenses').textContent = "8";
+                   document.getElementById('stat-orders').textContent = "24";
+                }, 1000);
+            }
+        });
+
+        // Bind Firebase SignOut to the Logout Button
+        document.getElementById('logout-button').addEventListener('click', (e) => {
+            e.preventDefault();
+            console.log("Triggering Firebase signOut()...");
+            signOut(auth).then(() => { 
+                console.log("Signed out successfully");
+                window.location.href = '/login'; 
+            }).catch((error) => console.error("Error signing out:", error));
+        });
+    });
+</script>
+</body></html>

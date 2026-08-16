@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Secure Download Portal</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline": "#767683",
+                        "inverse-on-surface": "#f2eff8",
+                        "tertiary": "#380b00",
+                        "tertiary-fixed-dim": "#ffb59d",
+                        "surface-variant": "#e4e1ea",
+                        "surface-container-highest": "#e4e1ea",
+                        "primary-container": "#1a237e",
+                        "secondary-container": "#0f6df3",
+                        "on-secondary": "#ffffff",
+                        "primary": "#000666",
+                        "inverse-surface": "#303036",
+                        "error-container": "#ffdad6",
+                        "on-error-container": "#93000a",
+                        "surface-dim": "#dbd9e1",
+                        "on-surface": "#1b1b21",
+                        "on-primary-container": "#8690ee",
+                        "primary-fixed-dim": "#bdc2ff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-error": "#ffffff",
+                        "on-primary-fixed-variant": "#343d96",
+                        "on-surface-variant": "#454652",
+                        "tertiary-container": "#5c1800",
+                        "on-secondary-container": "#fefcff",
+                        "secondary-fixed-dim": "#b0c6ff",
+                        "surface-container-high": "#eae7ef",
+                        "on-secondary-fixed": "#001945",
+                        "tertiary-fixed": "#ffdbd0",
+                        "error": "#ba1a1a",
+                        "outline-variant": "#c6c5d4",
+                        "on-tertiary-fixed-variant": "#7b2e12",
+                        "background": "#fbf8ff",
+                        "secondary": "#0056c5",
+                        "surface-container-low": "#f5f2fb",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed": "#d9e2ff",
+                        "surface-tint": "#4c56af",
+                        "surface-container": "#efecf5",
+                        "on-primary": "#ffffff",
+                        "on-background": "#1b1b21",
+                        "on-primary-fixed": "#000767",
+                        "on-secondary-fixed-variant": "#00429b",
+                        "inverse-primary": "#bdc2ff",
+                        "on-tertiary-fixed": "#390c00",
+                        "surface": "#fbf8ff",
+                        "on-tertiary-container": "#e17c5a",
+                        "primary-fixed": "#e0e0ff",
+                        "surface-bright": "#fbf8ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "base": "4px",
+                        "lg": "24px",
+                        "margin-mobile": "16px",
+                        "md": "16px",
+                        "sm": "8px",
+                        "margin-desktop": "64px",
+                        "gutter": "16px",
+                        "xl": "32px",
+                        "xs": "4px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Inter"],
+                        "price-display": ["Inter"],
+                        "label-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-sm": ["Inter"],
+                        "headline-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "price-display": ["22px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.filled {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-variant min-h-screen flex items-center justify-center p-4">
+<!-- Modal Overlay Background -->
+<div class="fixed inset-0 bg-on-background/40 backdrop-blur-sm z-40 transition-opacity duration-300"></div>
+<!-- Modal Container -->
+<div class="bg-surface w-full max-w-md rounded-xl shadow-[0px_8px_32px_rgba(26,35,126,0.12)] border border-outline-variant z-50 overflow-hidden transform transition-all">
+<!-- Header / Close Button -->
+<div class="flex justify-end p-sm">
+<button class="p-2 rounded-full text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+</button>
+</div>
+<div class="px-lg pb-lg">
+<!-- App Info Header -->
+<div class="flex items-center gap-md mb-lg">
+<div class="w-16 h-16 rounded-lg overflow-hidden flex-shrink-0 bg-surface-container-low border border-outline-variant flex items-center justify-center shadow-sm">
+<img class="w-full h-full object-cover" data-alt="A detailed digital illustration of a sleek, modern mobile application icon featuring a stylized blue shield motif on a crisp white background, representing security and premium software access in a high-tech corporate environment, designed with flat graphics and subtle gradients." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGrfHitVT0HLsbKI4yNbg2q-mOKd18oGTmRn0qWhP5IpZ-NrqH6JQaijBT7jrTDgjCKZeLt49RUD29TyguctWGLUKzApPrlNYahYyxdXOaJU1Jhl92Y_NABvuVDBqPpi2cbTuiouehjGgWRsMEGHPfMnlpHSwOUVXPTCtwD09kMPLZ8NDeZQPRsAsL6Syl1Ns-iij9fjzMIc-xaEhVt_MkbwMkbyZia9gqI3c1gw-RgeQLbwHX2AvDrw"/>
+</div>
+<div>
+<h1 class="font-headline-sm text-headline-sm text-on-surface mb-xs">Quantum VPN Pro</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Nexus Dynamics • Security</p>
+</div>
+</div>
+<!-- Version Info Grid -->
+<div class="grid grid-cols-2 gap-md mb-lg bg-surface-container-low p-md rounded-lg border border-surface-container-highest">
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant mb-xs">VERSION</p>
+<p class="font-body-lg text-body-lg text-on-surface font-semibold flex items-center gap-2">
+                        2.3.0
+                        <span class="bg-primary/10 text-primary px-2 py-0.5 rounded-full text-[10px] font-bold">LATEST</span>
+</p>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant mb-xs">FILE SIZE</p>
+<p class="font-body-lg text-body-lg text-on-surface font-semibold">45.2 MB</p>
+</div>
+</div>
+<!-- Access Status Card (ACTIVE) -->
+<div class="bg-emerald-50 border border-emerald-200 rounded-lg p-md mb-lg flex items-start gap-md">
+<span class="material-symbols-outlined filled text-emerald-600 mt-1" data-icon="check_circle">check_circle</span>
+<div>
+<h3 class="font-body-lg text-body-lg text-emerald-900 font-semibold mb-1">Access Verified</h3>
+<p class="font-body-md text-body-md text-emerald-700">Your license is valid until Oct 2024.</p>
+</div>
+</div>
+<!-- Access Status Card (EXPIRED - Hidden by default for this example, shown for structural purposes if logic were applied) -->
+<!--
+            <div class="bg-error-container border border-error rounded-lg p-md mb-lg flex items-start gap-md">
+                <span class="material-symbols-outlined filled text-error mt-1" data-icon="error">error</span>
+                <div class="flex-1">
+                    <h3 class="font-body-lg text-body-lg text-on-error-container font-semibold mb-1">Access Expired</h3>
+                    <p class="font-body-md text-body-md text-on-error-container/80 mb-sm">Your license has expired. Please renew to download.</p>
+                    <button class="bg-error text-on-error font-label-md text-label-md px-4 py-2 rounded-lg font-semibold hover:bg-error/90 transition-colors">
+                        Renew License
+                    </button>
+                </div>
+            </div>
+            -->
+<!-- Loading State (Hidden by default) -->
+<!--
+            <div class="flex flex-col items-center justify-center py-lg mb-lg hidden">
+                <span class="material-symbols-outlined text-primary animate-spin text-4xl mb-sm" data-icon="sync">sync</span>
+                <p class="font-body-md text-body-md text-on-surface-variant">Authorizing secure download...</p>
+            </div>
+            -->
+<!-- Actions -->
+<div class="space-y-sm mb-lg">
+<button class="w-full bg-secondary text-on-secondary font-headline-sm text-headline-sm font-semibold py-3 rounded-lg shadow-sm hover:bg-secondary/90 hover:shadow-md transition-all active:scale-[0.98] flex items-center justify-center gap-2">
+<span class="material-symbols-outlined" data-icon="download">download</span>
+                    DOWNLOAD APK
+                </button>
+<button class="w-full bg-transparent border border-outline-variant text-primary font-label-md text-label-md font-semibold py-3 rounded-lg hover:bg-surface-container transition-colors">
+                    View Version History
+                </button>
+</div>
+<!-- Security Footer -->
+<div class="flex items-center justify-center gap-2 text-on-surface-variant/80 border-t border-outline-variant/30 pt-md">
+<span class="material-symbols-outlined text-[16px]" data-icon="lock">lock</span>
+<p class="font-label-md text-[10px] text-center">Secure authorization provided by AK STAR Backend. Do not share download links.</p>
+</div>
+</div>
+</div>
+</body></html>

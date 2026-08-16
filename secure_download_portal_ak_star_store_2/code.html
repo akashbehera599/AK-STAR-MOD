@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Secure Download Portal - Quantum VPN Pro</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary": "#0056c5",
+                        "secondary-fixed": "#d9e2ff",
+                        "on-primary-fixed": "#000767",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed-variant": "#7b2e12",
+                        "on-tertiary-container": "#e17c5a",
+                        "surface-variant": "#e4e1ea",
+                        "on-error": "#ffffff",
+                        "background": "#fbf8ff",
+                        "on-background": "#1b1b21",
+                        "surface-container-lowest": "#ffffff",
+                        "primary": "#000666",
+                        "on-secondary-fixed-variant": "#00429b",
+                        "secondary-fixed-dim": "#b0c6ff",
+                        "error-container": "#ffdad6",
+                        "primary-fixed": "#e0e0ff",
+                        "on-primary": "#ffffff",
+                        "inverse-primary": "#bdc2ff",
+                        "on-error-container": "#93000a",
+                        "tertiary-container": "#5c1800",
+                        "surface-container-high": "#eae7ef",
+                        "primary-fixed-dim": "#bdc2ff",
+                        "surface-dim": "#dbd9e1",
+                        "on-secondary": "#ffffff",
+                        "tertiary": "#380b00",
+                        "on-primary-fixed-variant": "#343d96",
+                        "primary-container": "#1a237e",
+                        "outline-variant": "#c6c5d4",
+                        "on-secondary-fixed": "#001945",
+                        "outline": "#767683",
+                        "on-tertiary-fixed": "#390c00",
+                        "on-surface": "#1b1b21",
+                        "on-primary-container": "#8690ee",
+                        "inverse-surface": "#303036",
+                        "surface-container-highest": "#e4e1ea",
+                        "on-tertiary": "#ffffff",
+                        "surface-bright": "#fbf8ff",
+                        "inverse-on-surface": "#f2eff8",
+                        "on-surface-variant": "#454652",
+                        "surface": "#fbf8ff",
+                        "on-secondary-container": "#fefcff",
+                        "tertiary-fixed-dim": "#ffb59d",
+                        "surface-container": "#efecf5",
+                        "surface-container-low": "#f5f2fb",
+                        "secondary-container": "#0f6df3",
+                        "tertiary-fixed": "#ffdbd0",
+                        "surface-tint": "#4c56af"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "32px",
+                        "margin-desktop": "64px",
+                        "md": "16px",
+                        "base": "4px",
+                        "xs": "4px",
+                        "margin-mobile": "16px",
+                        "lg": "24px",
+                        "gutter": "16px",
+                        "sm": "8px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-sm": ["Inter"],
+                        "price-display": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "label-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "price-display": ["22px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md antialiased h-screen w-screen overflow-hidden flex items-center justify-center">
+<!-- Modal Overlay Backdrop -->
+<div class="fixed inset-0 bg-on-background/40 backdrop-blur-sm z-40 transition-opacity"></div>
+<!-- Modal Container -->
+<div class="relative z-50 w-full max-w-md mx-margin-mobile bg-surface rounded-xl shadow-[0px_4px_20px_rgba(26,35,126,0.1)] border border-outline-variant flex flex-col overflow-hidden animate-[fade-in-up_0.3s_ease-out]">
+<!-- Header Strip -->
+<div class="h-1 bg-secondary w-full"></div>
+<!-- Modal Content -->
+<div class="p-lg flex flex-col gap-lg">
+<!-- Close Button (UX Polish) -->
+<button class="absolute top-md right-md text-on-surface-variant hover:text-on-surface transition-colors">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+<!-- App Identity Section -->
+<div class="flex items-start gap-md">
+<div class="w-16 h-16 rounded-lg overflow-hidden flex-shrink-0 bg-surface-variant shadow-sm border border-outline-variant/50">
+<img class="w-full h-full object-cover" data-alt="A minimalist, high-tech app icon for a VPN service named 'Quantum VPN Pro'. The design features a glowing electric blue, stylized 'Q' integrated with a shield motif, set against a pristine white background. The style is modern corporate, emphasizing security and speed, with crisp vector edges and subtle tonal depth. High resolution, clean aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAiAhT5HudBU1P2cTEMxsLAjYpl0Ici_in4D-pNtvif_zjBTs9ekKQBpXdgmCZyDGT2akyLH3kQ1D3byWIjLNXLlStEKerefqf1b2IEikoihHPfNRDUmZ-GlvR2hTmaGJIovgh-cpiaeyAhUidNU4YD8f3LRDJX4hGwC5xyBhrqSKth858r1nEvimZCwhvWhpwWuaGcqK8T-HgnFpo8v86oN1dw8WFrVb3Xfwv5ziGeb0R0Hv0XULV2aA"/>
+</div>
+<div class="flex flex-col justify-center pt-xs">
+<h1 class="font-headline-sm text-headline-sm text-on-surface">Quantum VPN Pro</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Stellar Security Inc.</p>
+<span class="mt-xs inline-block bg-surface-container-high text-on-surface-variant font-label-md text-label-md px-2 py-0.5 rounded-full w-fit border border-outline-variant/30">
+                        Utilities / Security
+                    </span>
+</div>
+</div>
+<!-- Details Grid -->
+<div class="grid grid-cols-2 gap-md bg-surface-container-low p-md rounded-lg border border-outline-variant/50">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Version</span>
+<span class="font-body-lg text-body-lg text-on-surface font-semibold mt-xs">2.3.0 <span class="text-xs font-normal text-secondary ml-1">(Latest)</span></span>
+</div>
+<div class="flex flex-col border-l border-outline-variant/30 pl-md">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">File Size</span>
+<span class="font-body-lg text-body-lg text-on-surface font-semibold mt-xs">45.2 MB</span>
+</div>
+</div>
+<!-- Status Box -->
+<div class="flex items-start gap-sm bg-[#ecfdf5] border border-[#a7f3d0] p-md rounded-lg">
+<span class="material-symbols-outlined text-[#10b981] flex-shrink-0" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<p class="font-body-md text-body-md text-[#065f46]">
+<strong>Access Verified</strong> - Your license is valid until Oct 2024.
+                </p>
+</div>
+<!-- Actions Section -->
+<div class="flex flex-col gap-sm mt-sm">
+<button class="w-full bg-secondary text-on-secondary py-3 px-4 rounded-lg font-label-md text-label-md flex items-center justify-center gap-sm hover:opacity-90 transition-opacity shadow-sm focus:ring-2 focus:ring-secondary focus:ring-offset-2 focus:ring-offset-surface">
+<span class="material-symbols-outlined">download</span>
+                    DOWNLOAD APK
+                </button>
+<button class="w-full border border-outline text-primary py-3 px-4 rounded-lg font-label-md text-label-md flex items-center justify-center gap-sm hover:bg-surface-variant transition-colors focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-surface">
+<span class="material-symbols-outlined text-[18px]">history</span>
+                    View Version History
+                </button>
+</div>
+<!-- Footer Security Note -->
+<div class="flex items-center justify-center gap-xs mt-xs text-on-surface-variant border-t border-outline-variant/40 pt-md">
+<span class="material-symbols-outlined text-[14px]">lock</span>
+<p class="font-label-md text-label-md text-center text-[10px] leading-tight">
+                    Secure authorization provided by AK STAR Backend.<br/>Do not share download links.
+                </p>
+</div>
+</div>
+</div>
+<style>
+        @keyframes fade-in-up {
+            from {
+                opacity: 0;
+                transform: translateY(10px) scale(0.98);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+    </style>
+</body></html>

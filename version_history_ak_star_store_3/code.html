@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Version History - AK STAR STORE</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline": "#767683",
+                        "inverse-on-surface": "#f2eff8",
+                        "tertiary": "#380b00",
+                        "tertiary-fixed-dim": "#ffb59d",
+                        "surface-variant": "#e4e1ea",
+                        "surface-container-highest": "#e4e1ea",
+                        "primary-container": "#1a237e",
+                        "secondary-container": "#0f6df3",
+                        "on-secondary": "#ffffff",
+                        "primary": "#000666",
+                        "inverse-surface": "#303036",
+                        "error-container": "#ffdad6",
+                        "on-error-container": "#93000a",
+                        "surface-dim": "#dbd9e1",
+                        "on-surface": "#1b1b21",
+                        "on-primary-container": "#8690ee",
+                        "primary-fixed-dim": "#bdc2ff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-error": "#ffffff",
+                        "on-primary-fixed-variant": "#343d96",
+                        "on-surface-variant": "#454652",
+                        "tertiary-container": "#5c1800",
+                        "on-secondary-container": "#fefcff",
+                        "secondary-fixed-dim": "#b0c6ff",
+                        "surface-container-high": "#eae7ef",
+                        "on-secondary-fixed": "#001945",
+                        "tertiary-fixed": "#ffdbd0",
+                        "error": "#ba1a1a",
+                        "outline-variant": "#c6c5d4",
+                        "on-tertiary-fixed-variant": "#7b2e12",
+                        "background": "#fbf8ff",
+                        "secondary": "#0056c5",
+                        "surface-container-low": "#f5f2fb",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed": "#d9e2ff",
+                        "surface-tint": "#4c56af",
+                        "surface-container": "#efecf5",
+                        "on-primary": "#ffffff",
+                        "on-background": "#1b1b21",
+                        "on-primary-fixed": "#000767",
+                        "on-secondary-fixed-variant": "#00429b",
+                        "inverse-primary": "#bdc2ff",
+                        "on-tertiary-fixed": "#390c00",
+                        "surface": "#fbf8ff",
+                        "on-tertiary-container": "#e17c5a",
+                        "primary-fixed": "#e0e0ff",
+                        "surface-bright": "#fbf8ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "base": "4px",
+                        "lg": "24px",
+                        "margin-mobile": "16px",
+                        "md": "16px",
+                        "sm": "8px",
+                        "margin-desktop": "64px",
+                        "gutter": "16px",
+                        "xl": "32px",
+                        "xs": "4px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Inter"],
+                        "price-display": ["Inter"],
+                        "label-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-sm": ["Inter"],
+                        "headline-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "price-display": ["22px", {"lineHeight": "28px", "fontWeight": "700"}],
+                        "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md antialiased min-h-screen flex flex-col">
+<!-- Top App Bar (Customized for Sub-page context: Back Button + Title) -->
+<header class="bg-surface fixed top-0 w-full z-50 border-b border-surface-variant shadow-sm transition-colors duration-200 flex items-center px-margin-mobile h-16">
+<button class="mr-4 text-on-surface hover:bg-surface-container rounded-full p-2 transition-colors duration-200 flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-headline-md text-headline-md font-bold text-primary truncate flex-1">Version History</h1>
+<div class="w-10 h-10"></div> <!-- Spacer for balance -->
+</header>
+<!-- Main Content -->
+<main class="flex-1 mt-16 px-margin-mobile py-lg pb-[100px] max-w-screen-md mx-auto w-full">
+<!-- App Summary -->
+<section class="flex items-center gap-md mb-xl">
+<img class="w-16 h-16 rounded-xl object-cover shadow-sm bg-surface-container" data-alt="A sleek, modern app icon for a professional productivity tool. The icon features clean geometric lines forming a stylized 'N' in deep midnight blue against a pristine white background. A subtle, luminous electric blue glowing effect emanates from the center, suggesting advanced technology and high precision. The aesthetic is corporate, stable, and highly polished, suitable for a premium software marketplace." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsFDHAZQLNboh0P90y9gkrfTCm16yL3SUAa0kbUmmQtn3Qwuyno_yPFgbiSj-dBr6r6PeY-xuZTUSabumwl_J2YG03bylr7E3e9YegyQ7iXhZSve1swC2OqPxp6Xbs3zHLml-Z1H1sBEOnmkRG3OwGEUBS5s8aahiBs-KmV_aZG5rt3Xb4WanzFc5eGfYnr-Jc4Khpw2d-QZrNVXP3zIwaGnwJTZtzPm6IXwU2bsHG0KZlE3C-Xwqgbg"/>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Nexus Sync Pro</h2>
+<div class="flex items-center gap-sm mt-1">
+<span class="font-label-md text-label-md bg-primary-fixed text-on-primary-fixed px-2 py-1 rounded-full">v3.2.1 Current</span>
+<span class="font-body-md text-body-md text-on-surface-variant">by Akama Tech</span>
+</div>
+</div>
+</section>
+<!-- Timeline / Version List -->
+<div class="relative border-l-2 border-surface-variant ml-sm space-y-xl">
+<!-- Version Card: Latest -->
+<article class="relative pl-lg">
+<!-- Timeline Dot -->
+<div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-secondary border-2 border-background"></div>
+<div class="bg-surface-container-lowest border border-outline-variant shadow-sm rounded-lg p-md transition-shadow hover:shadow-md">
+<div class="flex justify-between items-start mb-sm">
+<div>
+<div class="flex items-center gap-sm">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Version 3.2.1</h3>
+<span class="font-label-md text-label-md bg-secondary text-on-secondary px-2 py-0.5 rounded-full uppercase tracking-wide">Latest</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Released Oct 24, 2023</p>
+</div>
+</div>
+<div class="mt-md">
+<h4 class="font-label-md text-label-md text-on-surface mb-2">What's New:</h4>
+<ul class="font-body-md text-body-md text-on-surface space-y-1 ml-4 list-disc marker:text-primary">
+<li>Resolved sync conflict errors occurring on low-bandwidth connections.</li>
+<li>Improved battery optimization for background tasks.</li>
+<li>Minor UI refinements to the dashboard typography.</li>
+</ul>
+</div>
+<div class="mt-lg pt-sm border-t border-surface-variant flex justify-end">
+<button class="font-label-md text-label-md px-4 py-2 border border-secondary text-secondary rounded hover:bg-surface-container transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]" data-icon="download">download</span>
+                            Download
+                        </button>
+</div>
+</div>
+</article>
+<!-- Version Card: Previous -->
+<article class="relative pl-lg">
+<div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-outline border-2 border-background"></div>
+<div class="bg-surface border border-surface-variant rounded-lg p-md">
+<div class="mb-sm">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Version 3.2.0</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Released Sep 12, 2023</p>
+</div>
+<div class="mt-md">
+<h4 class="font-label-md text-label-md text-on-surface mb-2">What's New:</h4>
+<ul class="font-body-md text-body-md text-on-surface space-y-1 ml-4 list-disc marker:text-outline-variant">
+<li>Major Performance Update: Rewritten core sync engine for 30% faster data transfer.</li>
+<li>Added Dark Mode support across all settings screens.</li>
+<li>New "Vault Lock" security feature introduced.</li>
+</ul>
+</div>
+<div class="mt-lg pt-sm border-t border-surface-variant flex justify-end">
+<button class="font-label-md text-label-md px-4 py-2 border border-outline text-on-surface-variant rounded hover:bg-surface-container transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]" data-icon="download">download</span>
+                            Download
+                        </button>
+</div>
+</div>
+</article>
+<!-- Version Card: Previous -->
+<article class="relative pl-lg">
+<div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-outline border-2 border-background"></div>
+<div class="bg-surface border border-surface-variant rounded-lg p-md">
+<div class="mb-sm">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Version 3.1.5</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Released Aug 05, 2023</p>
+</div>
+<div class="mt-md">
+<h4 class="font-label-md text-label-md text-on-surface mb-2">What's New:</h4>
+<ul class="font-body-md text-body-md text-on-surface space-y-1 ml-4 list-disc marker:text-outline-variant">
+<li>Hotfix: Addressed crash on startup affecting Android 12 users.</li>
+<li>Updated localization strings for Spanish and German.</li>
+</ul>
+</div>
+<div class="mt-lg pt-sm border-t border-surface-variant flex justify-end">
+<button class="font-label-md text-label-md px-4 py-2 border border-outline text-on-surface-variant rounded hover:bg-surface-container transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]" data-icon="download">download</span>
+                            Download
+                        </button>
+</div>
+</div>
+</article>
+</div>
+</main>
+<!-- Navigation Suppressed: This is a Task-Focused sub-page (Version History) with a Back button, 
+         implying a temporary departure from the main flow. 
+         Following "Shell Visibility & Relevance (THE FILTER)" rules. -->
+</body></html>

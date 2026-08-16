@@ -1,0 +1,239 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
+<title>Search - AK STAR STORE</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed-variant": "#343d96",
+                        "surface-dim": "#dbd9e1",
+                        "tertiary": "#380b00",
+                        "on-primary-container": "#8690ee",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed-dim": "#ffb59d",
+                        "secondary": "#0056c5",
+                        "surface-container-highest": "#e4e1ea",
+                        "on-secondary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed": "#001945",
+                        "outline": "#767683",
+                        "tertiary-fixed": "#ffdbd0",
+                        "on-secondary-container": "#fefcff",
+                        "surface-bright": "#fbf8ff",
+                        "secondary-fixed": "#d9e2ff",
+                        "on-tertiary-fixed-variant": "#7b2e12",
+                        "on-error": "#ffffff",
+                        "inverse-surface": "#303036",
+                        "primary-fixed-dim": "#bdc2ff",
+                        "on-primary": "#ffffff",
+                        "outline-variant": "#c6c5d4",
+                        "surface-container": "#efecf5",
+                        "error": "#ba1a1a",
+                        "secondary-container": "#0f6df3",
+                        "tertiary-container": "#5c1800",
+                        "primary": "#000666",
+                        "on-primary-fixed": "#000767",
+                        "surface-variant": "#e4e1ea",
+                        "surface": "#fbf8ff",
+                        "error-container": "#ffdad6",
+                        "on-secondary-fixed-variant": "#00429b",
+                        "on-tertiary": "#ffffff",
+                        "primary-container": "#1a237e",
+                        "on-tertiary-container": "#e17c5a",
+                        "on-surface": "#1b1b21",
+                        "on-tertiary-fixed": "#390c00",
+                        "primary-fixed": "#e0e0ff",
+                        "inverse-primary": "#bdc2ff",
+                        "surface-tint": "#4c56af",
+                        "surface-container-low": "#f5f2fb",
+                        "surface-container-high": "#eae7ef",
+                        "background": "#fbf8ff",
+                        "on-background": "#1b1b21",
+                        "inverse-on-surface": "#f2eff8",
+                        "on-surface-variant": "#454652",
+                        "secondary-fixed-dim": "#b0c6ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "32px",
+                        "md": "16px",
+                        "lg": "24px",
+                        "margin-mobile": "16px",
+                        "gutter": "16px",
+                        "base": "4px",
+                        "xs": "4px",
+                        "margin-desktop": "64px",
+                        "sm": "8px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["Inter"],
+                        "price-display": ["Inter"],
+                        "headline-sm": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "price-display": ["22px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { -webkit-tap-highlight-color: transparent; }
+        .pb-safe { padding-bottom: env(safe-area-inset-bottom, 24px); }
+        .pt-safe { padding-top: env(safe-area-inset-top, 0px); }
+        
+        /* Hide scrollbar for horizontal scrolling */
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background antialiased flex flex-col min-h-screen">
+<!-- TopAppBar (WEB: Visible, MOBILE: Hidden TopAppBar Content -> Usually merged or hidden in favor of App-like structure, but kept as required) -->
+<!-- On mobile, standard TopAppBar is often rendered at the very top -->
+<header class="bg-surface docked full-width top-0 sticky z-50 shadow-sm border-b border-outline-variant pt-safe">
+<div class="flex items-center justify-between px-margin-mobile h-16 w-full max-w-7xl mx-auto">
+<button aria-label="Menu" class="p-2 text-primary hover:bg-surface-container-low transition-colors active:scale-95 duration-100 rounded-full" onclick="window.location.href='/menu'">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="font-display-lg text-display-lg font-bold text-primary tracking-tight truncate px-4 cursor-pointer" onclick="window.location.href='/'">AK STAR STORE</h1>
+<button aria-label="Toggle Dark Mode" class="p-2 text-primary hover:bg-surface-container-low transition-colors active:scale-95 duration-100 rounded-full">
+<span class="material-symbols-outlined" data-icon="dark_mode">dark_mode</span>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow w-full max-w-7xl mx-auto px-margin-mobile py-lg pb-32 flex flex-col gap-xl">
+<!-- Search Input Area -->
+<section class="relative w-full">
+<div class="relative flex items-center w-full group">
+<span class="material-symbols-outlined absolute left-4 text-on-surface-variant z-10" data-icon="search">search</span>
+<div class="relative flex items-center w-full">
+  <input class="w-full h-14 pl-12 pr-12 bg-surface-container-low border border-outline-variant rounded-lg font-body-lg text-on-surface focus:outline-none focus:border-secondary focus:ring-2 focus:ring-secondary/20 transition-all shadow-sm placeholder:text-on-surface-variant" placeholder="Search apps, tools, and security..." type="text" id="main-search-input" autofocus="true" onkeydown="if(event.key === 'Enter') { window.location.href='/api/discovery/search?query=' + encodeURIComponent(this.value); }">
+  <button class="absolute right-4 text-on-surface-variant hover:text-primary transition-colors" aria-label="Clear search">
+    <span class="material-symbols-outlined">close</span>
+  </button>
+</div>
+</div>
+</section><section class="flex flex-col gap-sm">
+  <div class="flex items-center justify-between">
+    <div class="flex gap-sm overflow-x-auto no-scrollbar pb-2"><button class="flex items-center gap-1 px-3 py-1.5 bg-secondary-container text-on-secondary-container rounded-full font-label-md text-label-md whitespace-nowrap" onclick="window.location.href='/api/discovery/filter?type=category'"><span class="">Category: All</span><span class="material-symbols-outlined text-[16px]">expand_more</span></button><button class="flex items-center gap-1 px-3 py-1.5 bg-surface border border-outline-variant text-on-surface-variant rounded-full font-label-md text-label-md whitespace-nowrap hover:border-secondary transition-colors" onclick="window.location.href='/api/discovery/filter?type=access'"><span class="">Access: All</span><span class="material-symbols-outlined text-[16px]">expand_more</span></button><button class="flex items-center gap-1 px-3 py-1.5 bg-surface border border-outline-variant text-on-surface-variant rounded-full font-label-md text-label-md whitespace-nowrap hover:border-secondary transition-colors" onclick="window.location.href='/api/discovery/sort'"><span class="">Sort: Newest</span><span class="material-symbols-outlined text-[16px]">sort</span></button></div>
+    <button class="p-2 text-primary hover:bg-surface-container-low rounded-full shrink-0">
+      <span class="material-symbols-outlined">filter_list</span>
+    </button>
+  </div>
+</section>
+<!-- Trending Searches -->
+<section class="flex flex-col gap-sm">
+<h2 class="font-headline-sm text-headline-sm text-on-background">Trending Searches</h2>
+<div class="flex flex-wrap gap-sm"><button class="px-4 py-2 bg-surface border border-outline-variant rounded-full font-label-md text-label-md text-on-surface-variant hover:border-secondary hover:text-secondary transition-colors shadow-sm cursor-pointer" onclick="window.location.href='/api/discovery/search?query=Video+Editor'">Video Editor</button><button class="px-4 py-2 bg-surface border border-outline-variant rounded-full font-label-md text-label-md text-on-surface-variant hover:border-secondary hover:text-secondary transition-colors shadow-sm cursor-pointer" onclick="window.location.href='/api/discovery/search?query=VPN'">VPN</button><button class="px-4 py-2 bg-surface border border-outline-variant rounded-full font-label-md text-label-md text-on-surface-variant hover:border-secondary hover:text-secondary transition-colors shadow-sm cursor-pointer" onclick="window.location.href='/api/discovery/search?query=Music+Pro'">Music Pro</button><button class="px-4 py-2 bg-surface border border-outline-variant rounded-full font-label-md text-label-md text-on-surface-variant hover:border-secondary hover:text-secondary transition-colors shadow-sm cursor-pointer" onclick="window.location.href='/api/discovery/search?query=Security'">Security</button><button class="px-4 py-2 bg-surface border border-outline-variant rounded-full font-label-md text-label-md text-on-surface-variant hover:border-secondary hover:text-secondary transition-colors shadow-sm cursor-pointer" onclick="window.location.href='/api/discovery/search?query=Optimizer'">Optimizer</button></div>
+</section>
+<!-- Categories Grid -->
+<section class="flex flex-col gap-md">
+<div class="flex items-center justify-between">
+  <h2 class="font-headline-sm text-headline-sm text-on-background">Results</h2>
+  <span class="font-label-md text-label-md text-on-surface-variant">24 Apps Found</span>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-md">
+<!-- Category Card -->
+<button class="flex flex-col items-center justify-center p-md bg-surface border border-outline-variant rounded-lg shadow-sm hover:shadow-md hover:border-secondary transition-all active:scale-95 group" onclick="window.location.href='/production/app/music'">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center mb-sm group-hover:bg-secondary transition-colors">
+<span class="material-symbols-outlined text-on-primary-container group-hover:text-on-secondary" data-icon="music_note">music_note</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface">Music</span>
+</button>
+<button class="flex flex-col items-center justify-center p-md bg-surface border border-outline-variant rounded-lg shadow-sm hover:shadow-md hover:border-secondary transition-all active:scale-95 group" onclick="window.location.href='/production/app/video'">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center mb-sm group-hover:bg-secondary transition-colors">
+<span class="material-symbols-outlined text-on-primary-container group-hover:text-on-secondary" data-icon="movie">movie</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface">Video</span>
+</button>
+<button class="flex flex-col items-center justify-center p-md bg-surface border border-outline-variant rounded-lg shadow-sm hover:shadow-md hover:border-secondary transition-all active:scale-95 group" onclick="window.location.href='/production/app/tools'">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center mb-sm group-hover:bg-secondary transition-colors">
+<span class="material-symbols-outlined text-on-primary-container group-hover:text-on-secondary" data-icon="build">build</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface">Tools</span>
+</button>
+<button class="flex flex-col items-center justify-center p-md bg-surface border border-outline-variant rounded-lg shadow-sm hover:shadow-md hover:border-secondary transition-all active:scale-95 group" onclick="window.location.href='/search?category=security'">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center mb-sm group-hover:bg-secondary transition-colors">
+<span class="material-symbols-outlined text-on-primary-container group-hover:text-on-secondary" data-icon="security">security</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface">Security</span>
+</button>
+<button class="flex flex-col items-center justify-center p-md bg-surface border border-outline-variant rounded-lg shadow-sm hover:shadow-md hover:border-secondary transition-all active:scale-95 group" onclick="window.location.href='/search?category=games'">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center mb-sm group-hover:bg-secondary transition-colors">
+<span class="material-symbols-outlined text-on-primary-container group-hover:text-on-secondary" data-icon="sports_esports">sports_esports</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface">Games</span>
+</button>
+<button class="flex flex-col items-center justify-center p-md bg-surface border border-outline-variant rounded-lg shadow-sm hover:shadow-md hover:border-secondary transition-all active:scale-95 group" onclick="window.location.href='/search?category=business'">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center mb-sm group-hover:bg-secondary transition-colors">
+<span class="material-symbols-outlined text-on-primary-container group-hover:text-on-secondary" data-icon="work">work</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface">Business</span>
+</button>
+</div>
+</section>
+<!-- Suggested for You -->
+
+</main>
+<!-- BottomNavBar (MOBILE: Visible, WEB: Hidden on larger screens but required by prompt instructions to be present for mobile-first app design) -->
+<nav class="md:hidden bg-surface fixed bottom-0 w-full z-50 rounded-t-xl border-t border-outline-variant shadow-[0_-4px_20px_rgba(26,35,126,0.05)] pb-safe">
+<div class="flex justify-around items-center px-4 py-2 w-full"><a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-90 duration-150 w-16 h-14" href="/">
+  <span class="material-symbols-outlined" data-icon="home">home</span>
+  <span class="font-label-md text-label-md mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-90 duration-150 w-16 h-14" href="/apps">
+  <span class="material-symbols-outlined" data-icon="apps">apps</span>
+  <span class="font-label-md text-label-md mt-1">Apps</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-4 py-1 font-bold hover:text-primary transition-all active:scale-90 duration-150 h-14 min-w-[64px]" href="/search">
+  <span class="material-symbols-outlined" data-icon="search" data-weight="fill" style="font-variation-settings: 'FILL' 1;">search</span>
+  <span class="font-label-md text-label-md mt-1">Search</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-90 duration-150 w-16 h-14" href="/licenses">
+  <span class="material-symbols-outlined" data-icon="vpn_key">history</span>
+  <span class="font-label-md text-label-md mt-1">History</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-90 duration-150 w-16 h-14" href="/profile">
+  <span class="material-symbols-outlined" data-icon="person">account_circle</span>
+  <span class="font-label-md text-label-md mt-1">Account</span>
+</a></div>
+</nav>
+
+
+
+
+
+
+
+
+
+
+</body></html>

@@ -1,0 +1,290 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
+<title>AK STAR STORE - Profile</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-tint": "#4c56af",
+                        "primary": "#000666",
+                        "on-secondary-fixed-variant": "#00429b",
+                        "surface-container": "#efecf5",
+                        "primary-fixed": "#e0e0ff",
+                        "surface-container-highest": "#e4e1ea",
+                        "on-tertiary-fixed-variant": "#7b2e12",
+                        "on-primary": "#ffffff",
+                        "on-secondary-container": "#fefcff",
+                        "secondary-fixed": "#d9e2ff",
+                        "on-error-container": "#93000a",
+                        "surface-bright": "#fbf8ff",
+                        "on-error": "#ffffff",
+                        "inverse-primary": "#bdc2ff",
+                        "inverse-surface": "#303036",
+                        "error-container": "#ffdad6",
+                        "on-secondary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-secondary-fixed": "#001945",
+                        "on-tertiary-fixed": "#390c00",
+                        "on-background": "#1b1b21",
+                        "surface-container-high": "#eae7ef",
+                        "surface-container-low": "#f5f2fb",
+                        "surface-dim": "#dbd9e1",
+                        "surface-variant": "#e4e1ea",
+                        "tertiary": "#380b00",
+                        "tertiary-fixed-dim": "#ffb59d",
+                        "on-primary-container": "#8690ee",
+                        "secondary-fixed-dim": "#b0c6ff",
+                        "outline": "#767683",
+                        "on-surface-variant": "#454652",
+                        "secondary": "#0056c5",
+                        "inverse-on-surface": "#f2eff8",
+                        "primary-container": "#1a237e",
+                        "on-primary-fixed-variant": "#343d96",
+                        "on-tertiary-container": "#e17c5a",
+                        "outline-variant": "#c6c5d4",
+                        "tertiary-container": "#5c1800",
+                        "on-tertiary": "#ffffff",
+                        "primary-fixed-dim": "#bdc2ff",
+                        "on-primary-fixed": "#000767",
+                        "tertiary-fixed": "#ffdbd0",
+                        "surface-container-lowest": "#ffffff",
+                        "surface": "#fbf8ff",
+                        "background": "#fbf8ff",
+                        "secondary-container": "#0f6df3",
+                        "on-surface": "#1b1b21"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "sm": "8px",
+                        "md": "16px",
+                        "xl": "32px",
+                        "margin-mobile": "16px",
+                        "gutter": "16px",
+                        "base": "4px",
+                        "lg": "24px",
+                        "margin-desktop": "64px",
+                        "xs": "4px"
+                    },
+                    fontFamily: {
+                        "price-display": ["Inter"],
+                        "headline-sm": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "label-md": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "body-lg": ["Inter"]
+                    },
+                    fontSize: {
+                        "price-display": ["22px", { lineHeight: "28px", fontWeight: "700" }],
+                        "headline-sm": ["20px", { lineHeight: "28px", fontWeight: "600" }],
+                        "body-md": ["14px", { lineHeight: "20px", fontWeight: "400" }],
+                        "headline-md": ["24px", { lineHeight: "32px", letterSpacing: "-0.01em", fontWeight: "600" }],
+                        "label-md": ["12px", { lineHeight: "16px", letterSpacing: "0.05em", fontWeight: "600" }],
+                        "display-lg": ["32px", { lineHeight: "40px", letterSpacing: "-0.02em", fontWeight: "700" }],
+                        "body-lg": ["16px", { lineHeight: "24px", fontWeight: "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .pb-safe { padding-bottom: env(safe-area-inset-bottom); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface-dim docked full-width top-0 sticky z-50 shadow-sm border-b border-outline-variant dark:border-outline">
+<div class="flex items-center justify-between px-margin-mobile h-16 w-full max-w-7xl mx-auto">
+<button class="text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-low transition-colors active:scale-95 duration-100 p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="font-display-lg text-display-lg font-bold text-primary dark:text-primary-fixed-dim tracking-tight">AK STAR STORE</h1>
+<button class="text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-low transition-colors active:scale-95 duration-100 p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">dark_mode</span>
+</button>
+</div>
+</header>
+<main class="flex-grow w-full max-w-7xl mx-auto px-margin-mobile py-lg pb-32">
+<!-- User Profile Header -->
+<section class="bg-surface-container-lowest rounded-lg border border-outline-variant shadow-[0_4px_20px_rgba(26,35,126,0.05)] p-md mb-lg flex items-center gap-md">
+<div class="w-16 h-16 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-display-lg text-display-lg overflow-hidden shrink-0">
+<img class="w-full h-full object-cover hidden" data-alt="A clean, professional close-up portrait of a user avatar for a premium software marketplace. The style is modern corporate, well-lit, with a deep indigo background that matches the app's theme. The lighting is soft and flattering, creating a trustworthy and secure aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCilR-oy7Sl07rWa725F1YiKqM6hwLbAXBJT6RswLKkbsfJ9weZOfwJxiH6zZ8bdHJBS885arw3yjMFFSn3lubIxyFedHSiHrOFXSDfXyJl1ETdCBJZvf4_d-Cv6WGtiNvzGKXo2A4z0hh4uOyP7OMw3BmfLC4z4EJ7LEfgM9oQ5PDw9H7phe3LPK4iik1QNeAZYK2qhRPgD26MxucymyihjMOWPVwpwGC4B1y96_YEE6Lp_yWkS1tPjQ">
+<span class="font-bold">AC</span>
+</div>
+<div class="flex-grow">
+<h2 class="font-headline-md text-headline-md text-primary">Alex Carter</h2>
+<p class="text-on-surface-variant">alex.carter@example.com</p>
+<div class="inline-flex items-center gap-xs mt-2 bg-emerald-100 text-emerald-800 px-2 py-1 rounded-full font-label-md text-label-md border border-emerald-200">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">stars</span>
+                    Premium Member
+                </div>
+</div>
+</section>
+<!-- Main Dashboard Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-md mb-lg">
+<!-- My Apps -->
+<a class="group bg-surface-container-lowest rounded-lg border border-outline-variant shadow-[0_4px_20px_rgba(26,35,126,0.05)] p-md flex flex-col justify-between hover:border-secondary hover:shadow-md transition-all" href="/my-apps">
+<div class="flex justify-between items-start mb-sm">
+<div class="p-2 bg-surface-container rounded-full text-primary group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors">
+<span class="material-symbols-outlined">apps</span>
+</div>
+<span class="bg-secondary text-on-secondary px-2 py-0.5 rounded-full font-label-md text-label-md">2 Updates</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">My Apps</h3>
+<p class="text-on-surface-variant mt-xs">Manage installed software</p>
+</div>
+</a>
+<!-- My Licenses -->
+<a class="group bg-surface-container-lowest rounded-lg border border-outline-variant shadow-[0_4px_20px_rgba(26,35,126,0.05)] p-md flex flex-col justify-between hover:border-secondary hover:shadow-md transition-all" href="/licenses">
+<div class="flex justify-between items-start mb-sm">
+<div class="p-2 bg-surface-container rounded-full text-primary group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors">
+<span class="material-symbols-outlined">vpn_key</span>
+</div>
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 rounded-full font-label-md text-label-md">5 Active</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">My Licenses</h3>
+<p class="text-on-surface-variant mt-xs">View keys and renewals</p>
+</div>
+</a>
+<!-- Purchase History -->
+<a class="group bg-surface-container-lowest rounded-lg border border-outline-variant shadow-[0_4px_20px_rgba(26,35,126,0.05)] p-md flex flex-col justify-between hover:border-secondary hover:shadow-md transition-all" href="/orders">
+<div class="flex justify-between items-start mb-sm">
+<div class="p-2 bg-surface-container rounded-full text-primary group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors">
+<span class="material-symbols-outlined">receipt_long</span>
+</div>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Purchase History</h3>
+<p class="text-on-surface-variant mt-xs">Invoices and transactions</p>
+</div>
+</a>
+<!-- Download History -->
+<a class="group bg-surface-container-lowest rounded-lg border border-outline-variant shadow-[0_4px_20px_rgba(26,35,126,0.05)] p-md flex flex-col justify-between hover:border-secondary hover:shadow-md transition-all" href="/downloads">
+<div class="flex justify-between items-start mb-sm">
+<div class="p-2 bg-surface-container rounded-full text-primary group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors">
+<span class="material-symbols-outlined">download</span>
+</div>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Download History</h3>
+<p class="text-on-surface-variant mt-xs">Recent file downloads</p>
+</div>
+</a>
+<!-- My Wishlist -->
+<a class="group bg-surface-container-lowest rounded-lg border border-outline-variant shadow-[0_4px_20px_rgba(26,35,126,0.05)] p-md flex flex-col justify-between hover:border-secondary hover:shadow-md transition-all" href="/wishlist">
+<div class="flex justify-between items-start mb-sm">
+<div class="p-2 bg-surface-container rounded-full text-primary group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+</div>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">My Wishlist</h3>
+<p class="text-on-surface-variant mt-xs">Saved items for later</p>
+</div>
+</a>
+<!-- Notifications -->
+<a class="group bg-surface-container-lowest rounded-lg border border-outline-variant shadow-[0_4px_20px_rgba(26,35,126,0.05)] p-md flex flex-col justify-between hover:border-secondary hover:shadow-md transition-all" href="/notifications">
+<div class="flex justify-between items-start mb-sm">
+<div class="p-2 bg-surface-container rounded-full text-primary group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+</div>
+<span class="w-2 h-2 bg-secondary rounded-full"></span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Notifications</h3>
+<p class="text-on-surface-variant mt-xs">Alerts and messages</p>
+</div>
+</a>
+</div>
+<!-- Settings Section -->
+<section class="bg-surface-container-lowest rounded-lg border border-outline-variant shadow-[0_4px_20px_rgba(26,35,126,0.05)] mb-lg overflow-hidden">
+<h3 class="font-headline-sm text-headline-sm text-on-surface p-md border-b border-outline-variant bg-surface-container-low">Account Settings</h3>
+<ul class="divide-y divide-outline-variant">
+<li class="">
+<a class="flex items-center gap-md p-md hover:bg-surface-container-low transition-colors" href="/settings/profile">
+<span class="material-symbols-outlined text-on-surface-variant">person_outline</span>
+<div class="flex-grow">
+<span class="block text-on-surface">Profile Settings</span>
+</div>
+<span class="material-symbols-outlined text-outline">chevron_right</span>
+</a>
+</li>
+<li class="">
+<a class="flex items-center gap-md p-md hover:bg-surface-container-low transition-colors" href="/settings/notifications">
+<span class="material-symbols-outlined text-on-surface-variant">tune</span>
+<div class="flex-grow">
+<span class="block text-on-surface">Notification Preferences</span>
+</div>
+<span class="material-symbols-outlined text-outline">chevron_right</span>
+</a>
+</li>
+<li class="">
+<a class="flex items-center gap-md p-md hover:bg-surface-container-low transition-colors" href="/settings/security">
+<span class="material-symbols-outlined text-on-surface-variant">security</span>
+<div class="flex-grow">
+<span class="block text-on-surface">Security</span>
+</div>
+<span class="material-symbols-outlined text-outline">chevron_right</span>
+</a>
+</li>
+</ul>
+</section>
+<!-- Action Footer -->
+<div class="flex flex-col items-center gap-md mt-xl">
+<button class="w-full md:w-auto px-lg py-sm rounded-lg border border-outline text-error font-label-md text-label-md hover:bg-error-container hover:border-error transition-colors flex items-center justify-center gap-sm" onclick="window.location.href='/logout'">
+<span class="material-symbols-outlined text-[18px]">logout</span>
+                Logout
+            </button>
+<p class="text-outline font-label-md text-label-md">App Version v4.2.1</p>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 rounded-t-xl bg-surface dark:bg-surface-container-lowest border-t border-outline-variant dark:border-outline shadow-[0_-4px_20px_rgba(26,35,126,0.05)]">
+<div class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-2 pb-safe bg-surface">
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-md text-label-md">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined">apps</span>
+<span class="font-label-md text-label-md">Apps</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined">search</span>
+<span class="font-label-md text-label-md">Search</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined">vpn_key</span>
+<span class="font-label-md text-label-md">Licenses</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-4 py-1 font-bold active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-label-md text-label-md">Profile</span>
+</a>
+</div>
+</nav>
+
+
+</body></html>

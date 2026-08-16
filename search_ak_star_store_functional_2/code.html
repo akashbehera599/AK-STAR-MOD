@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AK STAR STORE - Search &amp; Discovery</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface": "#fbf8ff",
+                      "error-container": "#ffdad6",
+                      "surface-variant": "#e4e1ea",
+                      "surface-container-high": "#eae7ef",
+                      "primary-fixed": "#e0e0ff",
+                      "primary-fixed-dim": "#bdc2ff",
+                      "background": "#fbf8ff",
+                      "surface-container": "#efecf5",
+                      "on-error-container": "#93000a",
+                      "tertiary-fixed": "#ffdbd0",
+                      "on-tertiary": "#ffffff",
+                      "outline": "#767683",
+                      "tertiary-container": "#5c1800",
+                      "inverse-primary": "#bdc2ff",
+                      "on-primary-fixed-variant": "#343d96",
+                      "outline-variant": "#c6c5d4",
+                      "error": "#ba1a1a",
+                      "on-secondary": "#ffffff",
+                      "on-tertiary-fixed-variant": "#7b2e12",
+                      "inverse-surface": "#303036",
+                      "on-primary-container": "#8690ee",
+                      "primary-container": "#1a237e",
+                      "on-primary-fixed": "#000767",
+                      "primary": "#000666",
+                      "on-surface-variant": "#454652",
+                      "on-error": "#ffffff",
+                      "surface-container-lowest": "#ffffff",
+                      "tertiary": "#380b00",
+                      "surface-tint": "#4c56af",
+                      "secondary": "#0056c5",
+                      "secondary-fixed": "#d9e2ff",
+                      "secondary-fixed-dim": "#b0c6ff",
+                      "surface-dim": "#dbd9e1",
+                      "secondary-container": "#0f6df3",
+                      "on-background": "#1b1b21",
+                      "on-secondary-fixed-variant": "#00429b",
+                      "tertiary-fixed-dim": "#ffb59d",
+                      "surface-container-highest": "#e4e1ea",
+                      "on-secondary-container": "#fefcff",
+                      "on-primary": "#ffffff",
+                      "inverse-on-surface": "#f2eff8",
+                      "on-tertiary-fixed": "#390c00",
+                      "on-surface": "#1b1b21",
+                      "on-tertiary-container": "#e17c5a",
+                      "surface-container-low": "#f5f2fb",
+                      "on-secondary-fixed": "#001945",
+                      "surface-bright": "#fbf8ff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "md": "16px",
+                      "sm": "8px",
+                      "lg": "24px",
+                      "margin-mobile": "16px",
+                      "margin-desktop": "64px",
+                      "base": "4px",
+                      "xs": "4px",
+                      "xl": "32px",
+                      "gutter": "16px"
+              },
+              "fontFamily": {
+                      "headline-sm": ["Inter"],
+                      "label-md": ["Inter"],
+                      "body-lg": ["Inter"],
+                      "headline-md": ["Inter"],
+                      "price-display": ["Inter"],
+                      "body-md": ["Inter"],
+                      "display-lg": ["Inter"]
+              },
+              "fontSize": {
+                      "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                      "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                      "price-display": ["22px", {"lineHeight": "28px", "fontWeight": "700"}],
+                      "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                      "display-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+              }
+            },
+          }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: theme('colors.background'); color: theme('colors.on-background'); }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface pb-24 md:pb-0 pt-16">
+<!-- TopAppBar -->
+<header class="docked full-width top-0 sticky z-50 border-b border-outline-variant dark:border-outline shadow-sm bg-surface dark:bg-surface-dim flex items-center justify-between px-margin-mobile h-16 w-full max-w-7xl mx-auto">
+<div class="flex items-center gap-md text-primary dark:text-primary-fixed-dim">
+<button class="hover:bg-surface-container-low transition-colors active:scale-95 duration-100 p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<span class="font-display-lg text-display-lg font-bold tracking-tight">AK STAR STORE</span>
+</div>
+<button class="hover:bg-surface-container-low transition-colors active:scale-95 duration-100 text-primary dark:text-primary-fixed-dim p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">dark_mode</span>
+</button>
+</header>
+<main class="max-w-7xl mx-auto px-margin-mobile py-lg w-full flex flex-col gap-lg">
+<!-- Search Input -->
+<section class="w-full">
+<div class="relative w-full rounded-lg bg-surface-container-lowest border border-outline-variant shadow-[0_4px_20px_rgba(26,35,126,0.05)] flex items-center focus-within:border-secondary focus-within:ring-1 focus-within:ring-secondary transition-all">
+<span class="material-symbols-outlined text-outline ml-md">search</span>
+<input class="w-full bg-transparent border-none focus:ring-0 text-body-lg font-body-lg text-on-surface py-md px-sm placeholder:text-outline-variant outline-none" placeholder="SEARCH APPS..." type="text"/>
+<button class="mr-md p-sm rounded-full hover:bg-surface-container-low text-on-surface-variant flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+</section>
+<!-- Trending Searches -->
+<section class="w-full flex flex-col gap-sm">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Trending Searches</h2>
+<div class="flex gap-sm overflow-x-auto hide-scrollbar py-base">
+<button class="px-md py-sm rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface text-body-md font-body-md whitespace-nowrap hover:bg-surface-container-low transition-colors active:scale-95">Video Editor</button>
+<button class="px-md py-sm rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface text-body-md font-body-md whitespace-nowrap hover:bg-surface-container-low transition-colors active:scale-95">VPN</button>
+<button class="px-md py-sm rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface text-body-md font-body-md whitespace-nowrap hover:bg-surface-container-low transition-colors active:scale-95">Music Pro</button>
+<button class="px-md py-sm rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface text-body-md font-body-md whitespace-nowrap hover:bg-surface-container-low transition-colors active:scale-95">Antivirus</button>
+<button class="px-md py-sm rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface text-body-md font-body-md whitespace-nowrap hover:bg-surface-container-low transition-colors active:scale-95">Cloud Sync</button>
+</div>
+</section>
+<!-- Categories Grid -->
+<section class="w-full flex flex-col gap-md">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Categories</h2>
+<div class="grid grid-cols-3 md:grid-cols-6 gap-md">
+<button class="flex flex-col items-center gap-base p-md bg-surface-container-lowest border border-outline-variant rounded-xl shadow-[0_4px_20px_rgba(26,35,126,0.05)] hover:shadow-md hover:border-secondary transition-all active:scale-95">
+<span class="material-symbols-outlined text-[32px] text-primary" style="font-variation-settings: 'FILL' 1;">music_note</span>
+<span class="font-label-md text-label-md text-on-surface">Music</span>
+</button>
+<button class="flex flex-col items-center gap-base p-md bg-surface-container-lowest border border-outline-variant rounded-xl shadow-[0_4px_20px_rgba(26,35,126,0.05)] hover:shadow-md hover:border-secondary transition-all active:scale-95">
+<span class="material-symbols-outlined text-[32px] text-primary" style="font-variation-settings: 'FILL' 1;">movie</span>
+<span class="font-label-md text-label-md text-on-surface">Video</span>
+</button>
+<button class="flex flex-col items-center gap-base p-md bg-surface-container-lowest border border-outline-variant rounded-xl shadow-[0_4px_20px_rgba(26,35,126,0.05)] hover:shadow-md hover:border-secondary transition-all active:scale-95">
+<span class="material-symbols-outlined text-[32px] text-primary" style="font-variation-settings: 'FILL' 1;">build</span>
+<span class="font-label-md text-label-md text-on-surface">Tools</span>
+</button>
+<button class="flex flex-col items-center gap-base p-md bg-surface-container-lowest border border-outline-variant rounded-xl shadow-[0_4px_20px_rgba(26,35,126,0.05)] hover:shadow-md hover:border-secondary transition-all active:scale-95">
+<span class="material-symbols-outlined text-[32px] text-primary" style="font-variation-settings: 'FILL' 1;">security</span>
+<span class="font-label-md text-label-md text-on-surface">Security</span>
+</button>
+<button class="flex flex-col items-center gap-base p-md bg-surface-container-lowest border border-outline-variant rounded-xl shadow-[0_4px_20px_rgba(26,35,126,0.05)] hover:shadow-md hover:border-secondary transition-all active:scale-95">
+<span class="material-symbols-outlined text-[32px] text-primary" style="font-variation-settings: 'FILL' 1;">sports_esports</span>
+<span class="font-label-md text-label-md text-on-surface">Games</span>
+</button>
+<button class="flex flex-col items-center gap-base p-md bg-surface-container-lowest border border-outline-variant rounded-xl shadow-[0_4px_20px_rgba(26,35,126,0.05)] hover:shadow-md hover:border-secondary transition-all active:scale-95">
+<span class="material-symbols-outlined text-[32px] text-primary" style="font-variation-settings: 'FILL' 1;">business_center</span>
+<span class="font-label-md text-label-md text-on-surface">Business</span>
+</button>
+</div>
+</section>
+<!-- Suggested for You -->
+<section class="w-full flex flex-col gap-md">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Suggested for You</h2>
+<div class="flex flex-col gap-md">
+<!-- App Card 1 -->
+<div class="flex flex-row items-center gap-md p-md bg-surface-container-lowest border border-outline-variant rounded-xl shadow-[0_4px_20px_rgba(26,35,126,0.05)] hover:shadow-md hover:border-secondary transition-all group">
+<img class="w-[64px] h-[64px] rounded-lg object-cover bg-surface-variant flex-shrink-0" data-alt="A highly detailed 3D rendered app icon featuring a glowing blue shield with circuit board patterns on a sleek dark background. Bright studio lighting creates a premium, modern software aesthetic with sharp details." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAT0fA5zqEDiYkeTzpPW7mxkj3N_tIfAkUpojVj67l-mQLnAw0Z0XuFa472fumb6_jgHVE5axXFKcnvzHH-lqYC3vekpCRXROO_4pITop_9S0MPV3dtppFvAPqaN01KeO1oX5fs1T_KM5r_HovL1Qlw2WklVyLbBp7OPvwVpVWMIb6tI5udPky2WH2lT8co9Z043e3hfPOmLpuTumLuIRvlWLO0ldH3GuMA4f37hK0CSjIhaS-i_-FvEQ"/>
+<div class="flex-grow flex flex-col min-w-0">
+<div class="flex items-center gap-sm mb-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">VPN Pro Shield</h3>
+<span class="bg-[#10B981] text-white px-2 py-0.5 rounded-full font-label-md text-[10px] leading-tight uppercase tracking-wider">Active</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant truncate mb-sm">Secure and private internet access.</p>
+<span class="font-price-display text-price-display text-primary">$4.99/mo</span>
+</div>
+<button class="flex-shrink-0 bg-surface border border-primary text-primary hover:bg-primary-fixed transition-colors font-label-md text-label-md px-md py-sm rounded-lg active:scale-95">View</button>
+</div>
+<!-- App Card 2 -->
+<div class="flex flex-row items-center gap-md p-md bg-surface-container-lowest border border-outline-variant rounded-xl shadow-[0_4px_20px_rgba(26,35,126,0.05)] hover:shadow-md hover:border-secondary transition-all group">
+<img class="w-[64px] h-[64px] rounded-lg object-cover bg-surface-variant flex-shrink-0" data-alt="A highly detailed 3D rendered app icon showing a stylish magenta and orange gradient music note on a sleek black glossy background. High contrast lighting highlights the premium, creative software aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBO0_VHrLTavtBlVNDr_TZmTXu9EYZMVBJZ5_2HL2Qfbt9S8SLtywsfG-4ryTetC9-n4lhX63dhxiRStd9Rp4EVxHOyfLGKGyqGC2Se1kljMgLnXaavVNWDsboVrjqCwa6dl7-Spj8Iw1aUlGhtK6Cpfw5eJo4OchyD_2sc4kfvt_0m5vQrk10i5iWf9AfSyFYARPTqx2Onv7mh0ABxwGwref9LLEsdhYoEGHD8x_gSH085ob48qaktRg"/>
+<div class="flex-grow flex flex-col min-w-0">
+<div class="flex items-center gap-sm mb-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">Audio Studio Master</h3>
+<span class="border border-[#1A237E] text-[#1A237E] px-2 py-0.5 rounded-full font-label-md text-[10px] leading-tight uppercase tracking-wider bg-[#E0E0FF]">Trial</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant truncate mb-sm">Professional audio mixing &amp; editing.</p>
+<span class="font-price-display text-price-display text-primary">$29.99</span>
+</div>
+<button class="flex-shrink-0 bg-secondary text-on-secondary hover:bg-secondary-container transition-colors font-label-md text-label-md px-md py-sm rounded-lg active:scale-95 shadow-sm">Buy Now</button>
+</div>
+<!-- App Card 3 -->
+<div class="flex flex-row items-center gap-md p-md bg-surface-container-lowest border border-outline-variant rounded-xl shadow-[0_4px_20px_rgba(26,35,126,0.05)] hover:shadow-md hover:border-secondary transition-all group">
+<img class="w-[64px] h-[64px] rounded-lg object-cover bg-surface-variant flex-shrink-0" data-alt="A highly detailed 3D rendered app icon featuring a cinematic film reel in gold and dark silver tones. Soft volumetric lighting highlights the premium video editing software aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBA5z6tm88-4HgW3btNVE205FY9MuSjpSTu0i-T1hJ-M03hhQWZD-_qcgs8tXhFRgBMFyCa39JFWC1QM_JTRJ6fJhUIOMkVzyLV9KeptuFOudCdHebIRAKXsd8Iavi2zqcTYnvrsAEeosDFZTl8I4M_u6SX8J-8paefKdLQEiMv13ZNeYB8wdsjuiQblx6Hfjegx4Xp9Mguod6NzZFYbNBilc2v13iYrZT1BE32ihCugRylcA2hqEiElw"/>
+<div class="flex-grow flex flex-col min-w-0">
+<div class="flex items-center gap-sm mb-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">CineEdit Ultra</h3>
+<span class="bg-[#F59E0B] text-white px-2 py-0.5 rounded-full font-label-md text-[10px] leading-tight uppercase tracking-wider">Premium</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant truncate mb-sm">Advanced 4K video rendering tools.</p>
+<span class="font-price-display text-price-display text-primary">$89.00</span>
+</div>
+<button class="flex-shrink-0 bg-surface border border-primary text-primary hover:bg-primary-fixed transition-colors font-label-md text-label-md px-md py-sm rounded-lg active:scale-95">View</button>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-2 pb-safe bg-surface border-t border-outline-variant shadow-[0_-4px_20px_rgba(26,35,126,0.05)] z-50 rounded-t-xl">
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-90 duration-150">
+<span class="material-symbols-outlined text-[24px]">home</span>
+<span class="font-label-md text-[10px] mt-1">Home</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-90 duration-150">
+<span class="material-symbols-outlined text-[24px]">apps</span>
+<span class="font-label-md text-[10px] mt-1">Apps</span>
+</button>
+<button class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-4 py-1 font-bold active:scale-90 duration-150 transition-transform">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 1;">search</span>
+<span class="font-label-md text-[10px] mt-1">Search</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-90 duration-150">
+<span class="material-symbols-outlined text-[24px]">vpn_key</span>
+<span class="font-label-md text-[10px] mt-1">Licenses</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-90 duration-150">
+<span class="material-symbols-outlined text-[24px]">person</span>
+<span class="font-label-md text-[10px] mt-1">Profile</span>
+</button>
+</nav>
+<script>
+        // Simple script to handle input clear button focus styling
+        const inputField = document.querySelector('input[type="text"]');
+        const clearBtn = inputField.nextElementSibling;
+        clearBtn.addEventListener('click', () => {
+            inputField.value = '';
+            inputField.focus();
+        });
+    </script>
+</body></html>
