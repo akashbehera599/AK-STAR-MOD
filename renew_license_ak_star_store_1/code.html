@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Renew License - AK STAR STORE</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#390c00",
+                        "outline-variant": "#c6c5d4",
+                        "primary": "#000666",
+                        "on-primary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "tertiary": "#380b00",
+                        "on-tertiary-container": "#e17c5a",
+                        "surface-tint": "#4c56af",
+                        "on-surface-variant": "#454652",
+                        "surface-bright": "#fbf8ff",
+                        "on-background": "#1b1b21",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed": "#ffdbd0",
+                        "surface-dim": "#dbd9e1",
+                        "on-tertiary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "surface-container-low": "#f5f2fb",
+                        "on-tertiary-fixed-variant": "#7b2e12",
+                        "surface-container-highest": "#e4e1ea",
+                        "on-primary-fixed-variant": "#343d96",
+                        "primary-container": "#1a237e",
+                        "on-secondary-container": "#fefcff",
+                        "surface": "#fbf8ff",
+                        "on-primary-fixed": "#000767",
+                        "tertiary-fixed-dim": "#ffb59d",
+                        "background": "#fbf8ff",
+                        "inverse-primary": "#bdc2ff",
+                        "on-secondary": "#ffffff",
+                        "secondary-container": "#0f6df3",
+                        "on-primary-container": "#8690ee",
+                        "primary-fixed": "#e0e0ff",
+                        "inverse-surface": "#303036",
+                        "error-container": "#ffdad6",
+                        "surface-variant": "#e4e1ea",
+                        "on-secondary-fixed": "#001945",
+                        "on-surface": "#1b1b21",
+                        "inverse-on-surface": "#f2eff8",
+                        "secondary-fixed": "#d9e2ff",
+                        "primary-fixed-dim": "#bdc2ff",
+                        "surface-container-lowest": "#ffffff",
+                        "outline": "#767683",
+                        "on-secondary-fixed-variant": "#00429b",
+                        "surface-container": "#efecf5",
+                        "secondary": "#0056c5",
+                        "tertiary-container": "#5c1800",
+                        "secondary-fixed-dim": "#b0c6ff",
+                        "surface-container-high": "#eae7ef"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "sm": "8px",
+                        "base": "4px",
+                        "md": "16px",
+                        "xs": "4px",
+                        "lg": "24px",
+                        "xl": "32px",
+                        "gutter": "16px",
+                        "margin-desktop": "64px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Inter"],
+                        "headline-sm": ["Inter"],
+                        "price-display": ["Inter"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "label-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "price-display": ["22px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1;
+        }
+        
+        /* Custom radio input styles */
+        input[type="radio"] + div {
+            transition: all 0.2s ease-in-out;
+        }
+        input[type="radio"]:checked + div {
+            border-color: #0f6df3; /* secondary-container */
+            background-color: #f5f2fb; /* surface-container-low */
+            box-shadow: 0 4px 6px -1px rgba(0, 86, 197, 0.1), 0 2px 4px -1px rgba(0, 86, 197, 0.06);
+        }
+        input[type="radio"]:checked + div .radio-circle {
+            border-color: #0f6df3;
+        }
+        input[type="radio"]:checked + div .radio-circle::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 10px;
+            height: 10px;
+            background-color: #0f6df3;
+            border-radius: 50%;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-lg antialiased min-h-screen flex flex-col pt-16 pb-32">
+<!-- TopAppBar (Suppressed nav intent, but showing header context) -->
+<header class="fixed top-0 w-full z-50 bg-surface text-primary border-b border-outline-variant shadow-sm transition-colors duration-200 flex justify-between items-center px-margin-mobile h-16">
+<button class="flex items-center justify-center p-2 rounded-full hover:bg-surface-container transition-colors duration-200">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-headline-sm text-headline-sm font-bold text-primary">Renew License</h1>
+<div class="w-10"></div> <!-- Spacer for center alignment -->
+</header>
+<main class="flex-grow w-full max-w-2xl mx-auto px-margin-mobile py-lg">
+<!-- Context Card -->
+<section class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md mb-lg shadow-sm">
+<div class="flex items-start gap-md">
+<div class="bg-error-container text-on-error-container p-sm rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined fill" data-icon="error" data-weight="fill">error</span>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-xs">AK Tools Pro</h2>
+<p class="font-body-md text-body-md text-error flex items-center gap-xs">
+                        Status: Expired
+                    </p>
+<p class="font-body-md text-body-md text-on-surface-variant mt-sm">
+                        Select a renewal plan below to regain access to all premium features and future updates.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Form for Plans -->
+<form class="space-y-md" id="renewalForm">
+<!-- Plan 1: 7 Days -->
+<label class="block relative cursor-pointer group">
+<input class="sr-only" name="plan" required="" type="radio" value="7"/>
+<div class="border border-outline-variant rounded-xl p-md bg-surface-container-lowest hover:bg-surface-container-low hover:border-outline transition-all flex items-center gap-md relative overflow-hidden">
+<div class="radio-circle w-5 h-5 rounded-full border-2 border-outline relative flex-shrink-0"></div>
+<div class="flex-grow">
+<div class="flex justify-between items-center mb-xs">
+<span class="font-headline-sm text-headline-sm text-on-surface">7 Days</span>
+<span class="font-price-display text-price-display text-primary">₹49</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Short-term access. All pro features included.</p>
+</div>
+</div>
+</label>
+<!-- Plan 2: 30 Days -->
+<label class="block relative cursor-pointer group">
+<input class="sr-only" name="plan" type="radio" value="30"/>
+<div class="border border-outline-variant rounded-xl p-md bg-surface-container-lowest hover:bg-surface-container-low hover:border-outline transition-all flex items-center gap-md relative overflow-hidden">
+<div class="radio-circle w-5 h-5 rounded-full border-2 border-outline relative flex-shrink-0"></div>
+<div class="flex-grow">
+<div class="flex justify-between items-center mb-xs">
+<span class="font-headline-sm text-headline-sm text-on-surface">30 Days</span>
+<span class="font-price-display text-price-display text-primary">₹199</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Standard monthly renewal.</p>
+</div>
+</div>
+</label>
+<!-- Plan 3: 90 Days -->
+<label class="block relative cursor-pointer group">
+<input checked="" class="sr-only" name="plan" type="radio" value="90"/>
+<div class="border border-outline-variant rounded-xl p-md bg-surface-container-lowest hover:bg-surface-container-low hover:border-outline transition-all flex items-center gap-md relative overflow-hidden">
+<!-- Popular Badge -->
+<div class="absolute top-0 right-0 bg-secondary-container text-on-secondary-container font-label-md text-label-md px-2 py-1 rounded-bl-lg rounded-tr-xl">
+                        POPULAR
+                    </div>
+<div class="radio-circle w-5 h-5 rounded-full border-2 border-outline relative flex-shrink-0 mt-2"></div>
+<div class="flex-grow mt-2">
+<div class="flex justify-between items-center mb-xs">
+<span class="font-headline-sm text-headline-sm text-on-surface">90 Days</span>
+<span class="font-price-display text-price-display text-primary">₹499</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Quarterly access. Save 16% compared to monthly.</p>
+</div>
+</div>
+</label>
+<!-- Plan 4: 180 Days -->
+<label class="block relative cursor-pointer group">
+<input class="sr-only" name="plan" type="radio" value="180"/>
+<div class="border border-outline-variant rounded-xl p-md bg-surface-container-lowest hover:bg-surface-container-low hover:border-outline transition-all flex items-center gap-md relative overflow-hidden">
+<div class="radio-circle w-5 h-5 rounded-full border-2 border-outline relative flex-shrink-0"></div>
+<div class="flex-grow">
+<div class="flex justify-between items-center mb-xs">
+<span class="font-headline-sm text-headline-sm text-on-surface">180 Days</span>
+<span class="font-price-display text-price-display text-primary">₹899</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Half-year access. Save 24% compared to monthly.</p>
+</div>
+</div>
+</label>
+<!-- Plan 5: 365 Days -->
+<label class="block relative cursor-pointer group">
+<input class="sr-only" name="plan" type="radio" value="365"/>
+<div class="border border-outline-variant rounded-xl p-md bg-surface-container-lowest hover:bg-surface-container-low hover:border-outline transition-all flex items-center gap-md relative overflow-hidden">
+<div class="radio-circle w-5 h-5 rounded-full border-2 border-outline relative flex-shrink-0"></div>
+<div class="flex-grow">
+<div class="flex justify-between items-center mb-xs">
+<span class="font-headline-sm text-headline-sm text-on-surface">365 Days</span>
+<span class="font-price-display text-price-display text-primary">₹1499</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Annual access. Best value. Save 37%.</p>
+</div>
+</div>
+</label>
+</form>
+</main>
+<!-- Fixed Bottom Action Area -->
+<div class="fixed bottom-0 left-0 right-0 p-margin-mobile bg-surface-container-lowest border-t border-outline-variant shadow-[0_-4px_20px_rgba(26,35,126,0.05)] z-50 flex justify-center pb-safe">
+<div class="w-full max-w-2xl">
+<button class="w-full bg-secondary text-on-secondary font-headline-sm text-headline-sm py-sm px-lg rounded-full shadow-md hover:bg-on-secondary-fixed-variant active:scale-95 transition-all duration-200 flex items-center justify-center gap-sm h-14" form="renewalForm" type="submit">
+                Submit Renewal Request
+                <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+<script>
+        // Simple form submission handler to prevent actual navigation in this demo
+        document.getElementById('renewalForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const selectedPlan = document.querySelector('input[name="plan"]:checked').value;
+            console.log('Proceeding to checkout for plan:', selectedPlan, 'days');
+            // In a real app, this would redirect to checkout
+        });
+    </script>
+</body></html>

@@ -1,0 +1,230 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Pending Licenses - AK STAR STORE</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-container": "#fefcff",
+                        "primary-container": "#1a237e",
+                        "secondary-container": "#0f6df3",
+                        "primary-fixed-dim": "#bdc2ff",
+                        "secondary-fixed-dim": "#b0c6ff",
+                        "primary": "#000666",
+                        "on-tertiary": "#ffffff",
+                        "surface-variant": "#e4e1ea",
+                        "on-primary-container": "#8690ee",
+                        "surface-container-highest": "#e4e1ea",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed": "#e0e0ff",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-fixed": "#390c00",
+                        "on-secondary-fixed-variant": "#00429b",
+                        "surface-tint": "#4c56af",
+                        "on-tertiary-container": "#e17c5a",
+                        "on-primary-fixed-variant": "#343d96",
+                        "inverse-on-surface": "#f2eff8",
+                        "on-secondary-fixed": "#001945",
+                        "on-error": "#ffffff",
+                        "background": "#fbf8ff",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-surface": "#303036",
+                        "outline-variant": "#c6c5d4",
+                        "tertiary-container": "#5c1800",
+                        "tertiary-fixed-dim": "#ffb59d",
+                        "surface-bright": "#fbf8ff",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-fixed-variant": "#7b2e12",
+                        "tertiary-fixed": "#ffdbd0",
+                        "on-surface": "#1b1b21",
+                        "secondary-fixed": "#d9e2ff",
+                        "tertiary": "#380b00",
+                        "outline": "#767683",
+                        "surface": "#fbf8ff",
+                        "error": "#ba1a1a",
+                        "surface-dim": "#dbd9e1",
+                        "secondary": "#0056c5",
+                        "inverse-primary": "#bdc2ff",
+                        "on-primary-fixed": "#000767",
+                        "surface-container-low": "#f5f2fb",
+                        "on-background": "#1b1b21",
+                        "on-surface-variant": "#454652",
+                        "surface-container": "#efecf5",
+                        "surface-container-high": "#eae7ef",
+                        "on-primary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "32px",
+                        "gutter": "16px",
+                        "lg": "24px",
+                        "sm": "8px",
+                        "base": "4px",
+                        "margin-desktop": "64px",
+                        "margin-mobile": "16px",
+                        "md": "16px",
+                        "xs": "4px"
+                    },
+                    "fontFamily": {
+                        "headline-sm": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "price-display": ["Inter"],
+                        "label-md": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "price-display": ["22px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(251, 248, 255, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid #c6c5d4;
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 24px;
+        }
+        .status-badge-warning {
+            background-color: #ffdad6; /* Using error-container for warning visual weight in this context */
+            color: #93000a;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col pt-16 pb-20 md:pb-0">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 shadow-sm border-b border-outline-variant bg-surface flex justify-between items-center px-margin-mobile h-16 transition-colors duration-200">
+<div class="flex items-center gap-md">
+<button class="flex items-center justify-center p-sm rounded-full text-on-surface-variant hover:bg-surface-container">
+<span class="material-symbols-outlined">grid_view</span>
+</button>
+<h1 class="font-headline-md text-headline-md font-bold text-primary">AK STAR STORE</h1>
+</div>
+<div class="flex items-center">
+<button class="w-10 h-10 rounded-full overflow-hidden border border-outline-variant focus:outline-none focus:ring-2 focus:ring-primary-container">
+<img alt="User profile avatar" class="w-full h-full object-cover" data-alt="A clean, professional headshot of a software user in a well-lit, modern corporate environment. Light mode aesthetic with cool tones, conveying security and trust. High contrast, sharp focus, professional digital photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDci-fXNG146P7ACJiHvo6xdiHBGkPthuiJVbmMCCCiStQFX3XlYi3p7z0ZzpiwCZa_K3bJtWd3n8LQ1y6JSgD1AzmKXcWgJhAPMs8JiXSvzsWwrDPnELFadel7ZJ0cAaLwPqug3Xuwjw_xEh6NItMHzb1_j2Kp05ujKNLQpOlUeFKxwIxmb89W2DGhRlSIaIO0hORudAJDxztUjlih-6RhRktATX4VVdMdjAwurkJcupQj69eSs5d4UQ">
+</button>
+</div>
+</header>
+<!-- Main Canvas -->
+<main class="flex-grow flex flex-col md:max-w-7xl md:mx-auto w-full px-margin-mobile md:px-margin-desktop py-lg">
+<!-- Header Section -->
+<div class="mb-xl">
+<h2 class="font-display-lg text-display-lg text-primary mb-sm">My Licenses</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Manage your software assets and subscriptions.</p>
+</div>
+<!-- Tab Navigation (Mock for context) -->
+<div class="flex gap-lg border-b border-outline-variant mb-xl overflow-x-auto pb-sm">
+<a class="font-headline-sm text-headline-sm text-on-surface-variant pb-xs" href="#">ACTIVE</a>
+<a class="font-headline-sm text-headline-sm text-primary border-b-2 border-primary pb-xs" href="#">PENDING</a>
+<a class="font-headline-sm text-headline-sm text-on-surface-variant pb-xs" href="#">EXPIRED</a>
+</div>
+<!-- Informative Note -->
+{% assign pending_count = orders | where: 'orderStatus', 'PENDING' | size %}
+{% if pending_count &gt; 0 %}
+<div class="glass-card rounded-lg p-md mb-xl flex items-start gap-md border-l-4 border-l-secondary-container">
+<span class="material-symbols-outlined text-secondary-container mt-xs">info</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-xs">Verification in Progress</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Administrator is verifying your purchase. License key will be assigned shortly. Please allow up to 24 hours for manual review.</p>
+</div>
+</div>
+{% endif %}
+<!-- Bento Grid for Pending Licenses -->
+<div class="bento-grid">{% assign pending_orders = orders | where: 'orderStatus', 'PENDING' %}
+{% for order in pending_orders %}
+<article class="bg-surface-container-lowest rounded-xl p-md border border-outline-variant shadow-[0_4px_20px_rgba(26,35,126,0.05)] flex flex-col h-full relative overflow-hidden group hover:border-secondary-fixed-dim transition-colors">
+<div class="absolute top-0 right-0 w-24 h-24 bg-primary-container opacity-5 rounded-bl-full -z-10 group-hover:opacity-10 transition-opacity"></div>
+<header class="flex justify-between items-start mb-lg z-10">
+<div class="flex items-center gap-sm">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">
+{% if order.productType == 'Video' %}movie_edit{% elsif order.productType == 'Cloud' %}cloud_sync{% else %}security{% endif %}
+</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">{{order.productName}}</h3>
+<p class="font-label-md text-label-md text-on-surface-variant">{{order.planType | uppercase}}</p>
+</div>
+</div>
+<span class="status-badge-warning font-label-md text-label-md px-3 py-1 rounded-full uppercase tracking-wider flex items-center gap-xs">
+<span class="material-symbols-outlined text-[16px]">hourglass_empty</span>
+{{order.orderStatus}}
+</span>
+</header>
+<div class="grid grid-cols-2 gap-md mb-lg flex-grow z-10">
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant mb-xs">ORDER ID</p>
+<p class="font-body-md text-body-md font-semibold text-on-surface">#{{order.orderId}}</p>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant mb-xs">PURCHASE DATE</p>
+<p class="font-body-md text-body-md font-semibold text-on-surface">{{order.purchaseDate | date: '%b %d, %Y'}}</p>
+</div>
+</div>
+<footer class="mt-auto border-t border-outline-variant pt-md flex justify-between items-center z-10">
+<div class="font-price-display text-price-display text-primary">${{order.price}}</div>
+<button class="font-label-md text-label-md px-md py-sm rounded border border-outline text-on-surface-variant hover:bg-surface-container-low transition-colors">
+View Receipt
+</button>
+</footer>
+</article>
+{% endfor %}</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 bg-surface shadow-lg border-t border-outline-variant flex justify-around items-center h-20 px-xs pb-safe">
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-low scale-95 active:scale-90 transition-transform duration-150 p-2 rounded-lg w-16" href="#">
+<span class="material-symbols-outlined mb-1">home</span>
+<span class="font-label-md text-label-md">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-low scale-95 active:scale-90 transition-transform duration-150 p-2 rounded-lg w-16" href="#">
+<span class="material-symbols-outlined mb-1">apps</span>
+<span class="font-label-md text-label-md">Apps</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-low scale-95 active:scale-90 transition-transform duration-150 p-2 rounded-lg w-16" href="#">
+<span class="material-symbols-outlined mb-1">search</span>
+<span class="font-label-md text-label-md">Search</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-4 py-1 scale-95 active:scale-90 transition-transform duration-150 w-20" href="#">
+<span class="material-symbols-outlined mb-1">verified_user</span>
+<span class="font-label-md text-label-md">Licenses</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-low scale-95 active:scale-90 transition-transform duration-150 p-2 rounded-lg w-16" href="#">
+<span class="material-symbols-outlined mb-1">person</span>
+<span class="font-label-md text-label-md">Profile</span>
+</a>
+</nav>
+
+
+</body></html>

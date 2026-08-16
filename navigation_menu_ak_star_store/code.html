@@ -1,0 +1,251 @@
+<!DOCTYPE html><html lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>AK STAR STORE - Navigation Drawer</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#390c00",
+                        "surface": "#fbf8ff",
+                        "on-error-container": "#93000a",
+                        "on-primary": "#ffffff",
+                        "on-secondary-fixed-variant": "#00429b",
+                        "surface-tint": "#4c56af",
+                        "on-tertiary-container": "#e17c5a",
+                        "tertiary-container": "#5c1800",
+                        "secondary-fixed-dim": "#b0c6ff",
+                        "on-secondary-container": "#fefcff",
+                        "secondary": "#0056c5",
+                        "surface-container-highest": "#e4e1ea",
+                        "on-secondary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-error": "#ffffff",
+                        "on-primary-fixed": "#000767",
+                        "inverse-primary": "#bdc2ff",
+                        "primary": "#000666",
+                        "surface-container": "#efecf5",
+                        "on-primary-fixed-variant": "#343d96",
+                        "primary-fixed": "#e0e0ff",
+                        "surface-container-high": "#eae7ef",
+                        "secondary-container": "#0f6df3",
+                        "surface-variant": "#e4e1ea",
+                        "on-tertiary": "#ffffff",
+                        "background": "#fbf8ff",
+                        "tertiary-fixed-dim": "#ffb59d",
+                        "secondary-fixed": "#d9e2ff",
+                        "surface-container-low": "#f5f2fb",
+                        "surface-dim": "#dbd9e1",
+                        "on-surface": "#1b1b21",
+                        "outline": "#767683",
+                        "outline-variant": "#c6c5d4",
+                        "on-primary-container": "#8690ee",
+                        "surface-bright": "#fbf8ff",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed": "#ffdbd0",
+                        "primary-container": "#1a237e",
+                        "inverse-surface": "#303036",
+                        "on-surface-variant": "#454652",
+                        "tertiary": "#380b00",
+                        "inverse-on-surface": "#f2eff8",
+                        "error-container": "#ffdad6",
+                        "on-secondary-fixed": "#001945",
+                        "on-background": "#1b1b21",
+                        "primary-fixed-dim": "#bdc2ff",
+                        "on-tertiary-fixed-variant": "#7b2e12"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "margin-desktop": "64px",
+                        "lg": "24px",
+                        "gutter": "16px",
+                        "sm": "8px",
+                        "md": "16px",
+                        "base": "4px",
+                        "xl": "32px",
+                        "xs": "4px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "price-display": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-sm": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "label-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "price-display": ["22px", {"lineHeight": "28px", "fontWeight": "700"}],
+                        "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "display-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .drawer-enter {
+            transform: translateX(-100%);
+        }
+        .drawer-enter-active {
+            transform: translateX(0);
+            transition: transform 300ms cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .backdrop-enter {
+            opacity: 0;
+        }
+        .backdrop-enter-active {
+            opacity: 1;
+            transition: opacity 300ms linear;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased overflow-hidden font-body-md">
+<!-- Mock Background App Content (Dimmed) -->
+<div class="fixed inset-0 bg-surface-container flex flex-col items-center justify-center pointer-events-none filter blur-sm scale-95 transition-all duration-300">
+<!-- TopAppBar Mock -->
+<header class="w-full flex items-center justify-between px-margin-mobile h-16 border-b border-outline-variant bg-surface absolute top-0">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-2xl">menu</span>
+<a href="#" class="font-display-lg text-display-lg font-bold tracking-tight hover:opacity-80 transition-opacity">AK STAR STORE</a>
+</div>
+</header>
+<div class="text-on-surface-variant font-headline-md text-headline-md mt-20 opacity-50">Background Content</div>
+</div>
+<!-- Navigation Drawer Overlay -->
+<div aria-modal="true" class="fixed inset-0 z-50 flex" role="dialog">
+<!-- Backdrop -->
+<div aria-hidden="true" class="fixed inset-0 backdrop-blur-sm backdrop-enter-active transition-opacity bg-inverse-surface/60" onclick="closeDrawer()"></div>
+<!-- Drawer Content -->
+<div class="relative flex w-4/5 max-w-[320px] flex-col bg-surface shadow-2xl h-full drawer-enter-active rounded-r-xl overflow-hidden transform">
+<!-- Header: User Profile Summary -->
+<div class="p-lg bg-surface-container border-b border-outline-variant">
+<div class="flex items-center gap-md">
+<img alt="User Avatar" class="w-16 h-16 rounded-full border-2 border-primary object-cover" data-alt="A close-up portrait of a professional looking individual smiling warmly. The lighting is soft and natural, emphasizing a high-end corporate or premium service aesthetic. The background is slightly out of focus, featuring cool, professional tones of deep blue and crisp white." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQpRP9oWyvOFW9GBISGjWCoGru0Apgc9YHsAMB6Aw1rEgvE1MVMZtyLgtejYTzX2QbyyNaW1P365iEjdyY_tTvxOb7W38TGN2ukvxwVjFENm5EtLlukNGfypA3wTaVJuoSG_qH5EYHKoCJ7LTdAMIg3XVToYKBrX9emX8d2MMWqGAJwHdWNZz9ipkUJYdXongsqohcnyh-0H5LM2EBUcLQA7DqVIIWJJx0AyV02Ip8d7dVIRabdxZ4Kg">
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface truncate">Alex Carter</span>
+<div class="flex items-center gap-xs mt-xs">
+<span class="material-symbols-outlined text-sm text-[#0056c5]" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-label-md text-label-md text-secondary font-bold">Premium Member</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Scrollable Menu Content -->
+<div class="flex-1 overflow-y-auto py-md px-margin-mobile flex flex-col gap-lg">
+<!-- Primary Navigation -->
+<nav class="flex flex-col gap-xs">
+<a class="flex items-center gap-md p-sm rounded-lg bg-secondary-container text-on-secondary-container font-body-lg text-body-lg font-bold transition-colors" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="">Home</span>
+</a>
+<a class="flex items-center gap-md p-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-lg text-body-lg px-md" href="#">
+<span class="material-symbols-outlined">apps</span>
+<span class="">All Apps</span>
+</a>
+<a class="flex items-center gap-md p-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-lg text-body-lg group px-md" href="#">
+<span class="material-symbols-outlined">vpn_key</span>
+<span class="flex-1">My Licenses</span>
+<span class="bg-error text-on-error font-label-md text-label-md px-2 py-0.5 rounded-full">4</span>
+</a>
+<a class="flex items-center gap-md p-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-lg text-body-lg px-md" href="#">
+<span class="material-symbols-outlined">receipt_long</span>
+<span class="">Purchase History</span>
+</a>
+</nav>
+<hr class="border-outline-variant">
+<!-- Categories Section -->
+<section class="flex flex-col gap-sm">
+<h3 class="font-label-md text-label-md text-outline px-sm uppercase tracking-wider">Categories</h3>
+<div class="flex flex-col gap-xs">
+<a class="flex items-center gap-md p-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-colors font-body-md text-body-md" href="#">
+<span class="material-symbols-outlined text-xl">music_note</span>
+<span class="">Music</span>
+</a>
+<a class="flex items-center gap-md p-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-colors font-body-md text-body-md" href="#">
+<span class="material-symbols-outlined text-xl">videocam</span>
+<span class="">Video</span>
+</a>
+<a class="flex items-center gap-md p-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-colors font-body-md text-body-md" href="#">
+<span class="material-symbols-outlined text-xl">build</span>
+<span class="">Tools</span>
+</a>
+<a class="flex items-center gap-md p-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-colors font-body-md text-body-md" href="#">
+<span class="material-symbols-outlined text-xl">security</span>
+<span class="">Security</span>
+</a>
+<a class="flex items-center gap-md p-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-colors font-body-md text-body-md" href="#">
+<span class="material-symbols-outlined text-xl">sports_esports</span>
+<span class="">Games</span>
+</a>
+</div>
+</section>
+<hr class="border-outline-variant">
+<!-- Account & Settings -->
+<section class="flex flex-col gap-sm">
+<a class="flex items-center gap-md p-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-colors font-body-lg text-body-lg" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="">Settings</span>
+</a>
+<a class="flex items-center gap-md p-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-colors font-body-lg text-body-lg" href="#">
+<span class="material-symbols-outlined">help</span>
+<span class="">Support</span>
+</a>
+<!-- Dark Mode Toggle (Visual Only) -->
+<div class="flex items-center justify-between p-sm rounded-lg text-on-surface-variant font-body-lg text-body-lg mt-sm bg-surface-container-lowest border border-outline-variant/50">
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined">dark_mode</span>
+<span class="">Dark Mode</span>
+</div>
+<button aria-checked="false" class="bg-surface-variant w-11 h-6 rounded-full relative inline-flex items-center focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 transition-colors ease-in-out duration-200 cursor-pointer" role="switch" type="button">
+<span class="translate-x-1 inline-block w-4 h-4 transform bg-surface rounded-full transition ease-in-out duration-200 shadow-sm"></span>
+</button>
+</div>
+</section>
+</div>
+<!-- Footer -->
+<div class="p-md bg-surface-container-lowest border-t border-outline-variant flex flex-col gap-sm">
+<button class="flex items-center justify-center gap-md p-md w-full rounded-lg text-error hover:bg-error-container transition-all duration-200 font-body-lg text-body-lg font-bold border border-transparent hover:border-error/20">
+<span class="material-symbols-outlined">logout</span>
+<span class="">Logout</span>
+</button>
+<div class="text-center font-label-md text-label-md text-outline mt-sm">App Version v4.2.1</div>
+</div>
+</div>
+</div>
+<script>
+        // Simple mock interaction for the drawer close
+        function closeDrawer() {
+            const drawer = document.querySelector('.drawer-enter-active');
+            const backdrop = document.querySelector('.backdrop-enter-active');
+            if(drawer) drawer.style.transform = 'translateX(-100%)';
+            if(backdrop) backdrop.style.opacity = '0';
+            setTimeout(() => {
+                document.body.innerHTML = '<div class="h-[884px] w-full flex items-center justify-center text-outline" data-stitch-vh="h-[884px]===h-screen">Drawer Closed</div>';
+            }, 300);
+        }
+    </script>
+
+
+</body></html>

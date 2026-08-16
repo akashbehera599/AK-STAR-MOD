@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>AK STAR STORE - Notifications</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container": "#efecf5",
+                      "on-primary-fixed": "#000767",
+                      "surface-bright": "#fbf8ff",
+                      "surface": "#fbf8ff",
+                      "tertiary-container": "#5c1800",
+                      "on-secondary-fixed-variant": "#00429b",
+                      "on-surface-variant": "#454652",
+                      "on-background": "#1b1b21",
+                      "on-error-container": "#93000a",
+                      "surface-container-lowest": "#ffffff",
+                      "outline": "#767683",
+                      "inverse-on-surface": "#f2eff8",
+                      "on-secondary-fixed": "#001945",
+                      "on-error": "#ffffff",
+                      "on-secondary": "#ffffff",
+                      "background": "#fbf8ff",
+                      "primary-fixed": "#e0e0ff",
+                      "surface-variant": "#e4e1ea",
+                      "secondary": "#0056c5",
+                      "error": "#ba1a1a",
+                      "secondary-fixed-dim": "#b0c6ff",
+                      "on-primary": "#ffffff",
+                      "primary": "#000666",
+                      "error-container": "#ffdad6",
+                      "tertiary": "#380b00",
+                      "outline-variant": "#c6c5d4",
+                      "surface-container-low": "#f5f2fb",
+                      "inverse-primary": "#bdc2ff",
+                      "on-primary-container": "#8690ee",
+                      "on-secondary-container": "#fefcff",
+                      "surface-dim": "#dbd9e1",
+                      "secondary-fixed": "#d9e2ff",
+                      "secondary-container": "#0f6df3",
+                      "on-tertiary-fixed-variant": "#7b2e12",
+                      "on-tertiary-container": "#e17c5a",
+                      "primary-fixed-dim": "#bdc2ff",
+                      "on-primary-fixed-variant": "#343d96",
+                      "on-tertiary": "#ffffff",
+                      "surface-container-highest": "#e4e1ea",
+                      "surface-container-high": "#eae7ef",
+                      "inverse-surface": "#303036",
+                      "surface-tint": "#4c56af",
+                      "on-surface": "#1b1b21",
+                      "primary-container": "#1a237e",
+                      "on-tertiary-fixed": "#390c00",
+                      "tertiary-fixed": "#ffdbd0",
+                      "tertiary-fixed-dim": "#ffb59d"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin-mobile": "16px",
+                      "lg": "24px",
+                      "sm": "8px",
+                      "xs": "4px",
+                      "base": "4px",
+                      "gutter": "16px",
+                      "md": "16px",
+                      "xl": "32px",
+                      "margin-desktop": "64px"
+              },
+              "fontFamily": {
+                      "price-display": ["Inter"],
+                      "body-lg": ["Inter"],
+                      "display-lg": ["Inter"],
+                      "headline-sm": ["Inter"],
+                      "body-md": ["Inter"],
+                      "headline-md": ["Inter"],
+                      "label-md": ["Inter"]
+              },
+              "fontSize": {
+                      "price-display": ["22px", {"lineHeight": "28px", "fontWeight": "700"}],
+                      "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "display-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                      "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                      "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                      "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1;
+        }
+        
+        /* Subtle Entrance Animations */
+        .fade-in-up {
+            animation: fadeInUp 0.5s ease-out forwards;
+            opacity: 0;
+            transform: translateY(10px);
+        }
+        
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .delay-100 { animation-delay: 100ms; }
+        .delay-200 { animation-delay: 200ms; }
+        .delay-300 { animation-delay: 300ms; }
+        .delay-400 { animation-delay: 400ms; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased min-h-screen pb-24 md:pb-0 flex flex-col items-center">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface border-b border-outline-variant shadow-sm transition-colors duration-200">
+<div class="flex justify-between items-center px-margin-mobile h-16 max-w-[1280px] mx-auto w-full">
+<div class="flex items-center gap-4">
+<button aria-label="Go back" class="p-2 -ml-2 rounded-full text-on-surface hover:bg-surface-variant/50 transition-colors" onclick="history.back()">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-headline-md text-headline-md font-bold text-primary tracking-tight">Notifications</h1>
+</div>
+<button class="font-label-md text-label-md text-secondary hover:text-secondary-container transition-colors py-2 px-3 rounded-md hover:bg-secondary-container/10">
+                Mark all as read
+            </button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="w-full max-w-[800px] mt-16 px-margin-mobile py-lg flex-grow flex flex-col gap-md">
+<!-- Notification List -->
+<div class="flex flex-col gap-sm" id="notification-list">
+<!-- Item 1: Update Available (Unread) -->
+<div class="fade-in-up delay-100 relative bg-surface-container-lowest border border-outline-variant rounded-lg p-md shadow-[0_4px_20px_rgba(26,35,126,0.05)] hover:shadow-[0_8px_30px_rgba(26,35,126,0.08)] hover:border-secondary transition-all duration-300 group cursor-pointer overflow-hidden">
+<!-- Unread Indicator -->
+<div class="absolute top-md right-md w-2 h-2 rounded-full bg-secondary"></div>
+<div class="flex gap-md">
+<!-- Icon Container -->
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-primary-container/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined fill">system_update</span>
+</div>
+<!-- Content -->
+<div class="flex-grow flex flex-col gap-xs">
+<div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline gap-1">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Update Available</h2>
+<span class="font-label-md text-label-md text-on-surface-variant">2 hours ago</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-[90%]">
+                            AK Secure Shield Plus v2.2.4 is ready. This update includes critical security patches and performance improvements.
+                        </p>
+<!-- Action Area -->
+<div class="mt-sm flex justify-start">
+<a class="inline-flex items-center gap-2 px-4 py-2 rounded-md bg-surface border border-secondary text-secondary font-label-md text-label-md hover:bg-secondary hover:text-on-secondary transition-colors" href="/app">
+                                View Update
+                            </a>
+</div>
+</div>
+</div>
+</div>
+<!-- Item 2: Purchase Successful (Read) -->
+<div class="fade-in-up delay-200 relative bg-surface-container-lowest border border-outline-variant rounded-lg p-md shadow-[0_4px_20px_rgba(26,35,126,0.05)] hover:shadow-[0_8px_30px_rgba(26,35,126,0.08)] hover:border-secondary transition-all duration-300 group cursor-pointer overflow-hidden">
+<div class="flex gap-md opacity-80 group-hover:opacity-100 transition-opacity">
+<!-- Icon Container -->
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-emerald-100 flex items-center justify-center text-emerald-700">
+<span class="material-symbols-outlined fill">shopping_bag</span>
+</div>
+<!-- Content -->
+<div class="flex-grow flex flex-col gap-xs">
+<div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline gap-1">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Purchase Successful</h2>
+<span class="font-label-md text-label-md text-on-surface-variant">Yesterday</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            ProX VPN Premium (1 Year) subscription has been successfully activated. Thank you for your purchase.
+                        </p>
+<!-- Action Area -->
+<div class="mt-sm flex justify-start">
+<a class="inline-flex items-center gap-2 px-4 py-2 rounded-md bg-surface border border-outline text-on-surface-variant font-label-md text-label-md hover:border-on-surface hover:text-on-surface transition-colors" href="/account/orders">
+                                View Receipt
+                            </a>
+</div>
+</div>
+</div>
+</div>
+<!-- Item 3: License Expiring Soon (Unread, High Priority) -->
+<div class="fade-in-up delay-300 relative bg-surface-container-lowest border border-error-container rounded-lg p-md shadow-[0_4px_20px_rgba(26,35,126,0.05)] hover:shadow-[0_8px_30px_rgba(186,26,26,0.1)] hover:border-error transition-all duration-300 group cursor-pointer overflow-hidden">
+<!-- Unread Indicator - Warning color -->
+<div class="absolute top-md right-md w-2 h-2 rounded-full bg-error"></div>
+<!-- Highlight edge -->
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-error"></div>
+<div class="flex gap-md pl-1">
+<!-- Icon Container -->
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-error-container flex items-center justify-center text-error">
+<span class="material-symbols-outlined fill">vpn_key</span>
+</div>
+<!-- Content -->
+<div class="flex-grow flex flex-col gap-xs">
+<div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline gap-1">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">License Expiring Soon</h2>
+<span class="font-label-md text-label-md text-error">3 days ago</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            DataSync Enterprise license expires in 3 days. Renew now to maintain uninterrupted service and security.
+                        </p>
+<!-- Action Area -->
+<div class="mt-sm flex justify-start">
+<a class="inline-flex items-center gap-2 px-4 py-2 rounded-md bg-error text-on-error font-label-md text-label-md hover:bg-error/90 transition-colors shadow-sm" href="/account/licenses">
+                                Renew Now
+                            </a>
+</div>
+</div>
+</div>
+</div>
+<!-- Item 4: Trial Started (Read) -->
+<div class="fade-in-up delay-400 relative bg-surface-container-lowest border border-outline-variant rounded-lg p-md shadow-[0_4px_20px_rgba(26,35,126,0.05)] hover:shadow-[0_8px_30px_rgba(26,35,126,0.08)] hover:border-secondary transition-all duration-300 group cursor-pointer overflow-hidden">
+<div class="flex gap-md opacity-80 group-hover:opacity-100 transition-opacity">
+<!-- Icon Container -->
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant border border-outline-variant">
+<span class="material-symbols-outlined fill">play_circle</span>
+</div>
+<!-- Content -->
+<div class="flex-grow flex flex-col gap-xs">
+<div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline gap-1">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Trial Started</h2>
+<span class="font-label-md text-label-md text-on-surface-variant">Nov 12</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            7-Day trial for Audio Forge Studio is now active. Enjoy full premium features during this period.
+                        </p>
+<!-- Action Area -->
+<div class="mt-sm flex justify-start">
+<a class="inline-flex items-center gap-2 px-4 py-2 rounded-md bg-surface border border-outline text-on-surface-variant font-label-md text-label-md hover:border-on-surface hover:text-on-surface transition-colors" href="/app">
+                                Explore App
+                            </a>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Empty State (Hidden by default, used for demonstration) -->
+<div class="hidden flex-col items-center justify-center py-xl text-center fade-in-up" id="empty-state">
+<div class="w-24 h-24 mb-lg rounded-full bg-surface-variant flex items-center justify-center text-outline">
+<span class="material-symbols-outlined text-[48px]">notifications_paused</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">No notifications yet</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-sm mb-lg">
+                When you get updates about your apps, purchases, or licenses, they'll show up here.
+            </p>
+<a class="inline-flex items-center justify-center px-6 py-3 rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-primary/90 transition-colors shadow-md" href="/explore">
+                Browse Apps
+            </a>
+</div>
+</main>
+<!-- Suppressed Nav Shells as this is a task-focused secondary screen -->
+</body></html>

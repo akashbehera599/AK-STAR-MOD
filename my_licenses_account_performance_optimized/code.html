@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>AK STAR STORE - My Licenses</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error": "#ffffff",
+                        "surface-container-low": "#f5f2fb",
+                        "outline": "#767683",
+                        "tertiary-container": "#5c1800",
+                        "on-primary-fixed-variant": "#343d96",
+                        "tertiary": "#380b00",
+                        "secondary-container": "#0f6df3",
+                        "on-primary-fixed": "#000767",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-highest": "#e4e1ea",
+                        "outline-variant": "#c6c5d4",
+                        "secondary-fixed": "#d9e2ff",
+                        "error": "#ba1a1a",
+                        "background": "#fbf8ff",
+                        "surface-bright": "#fbf8ff",
+                        "surface-dim": "#dbd9e1",
+                        "on-tertiary-fixed": "#390c00",
+                        "error-container": "#ffdad6",
+                        "surface-container-high": "#eae7ef",
+                        "inverse-on-surface": "#f2eff8",
+                        "on-tertiary-fixed-variant": "#7b2e12",
+                        "secondary-fixed-dim": "#b0c6ff",
+                        "on-error-container": "#93000a",
+                        "inverse-surface": "#303036",
+                        "primary-fixed": "#e0e0ff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#1b1b21",
+                        "on-background": "#1b1b21",
+                        "primary-container": "#1a237e",
+                        "primary-fixed-dim": "#bdc2ff",
+                        "on-secondary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed-dim": "#ffb59d",
+                        "on-surface-variant": "#454652",
+                        "on-secondary-container": "#fefcff",
+                        "on-secondary-fixed": "#001945",
+                        "tertiary-fixed": "#ffdbd0",
+                        "surface-variant": "#e4e1ea",
+                        "inverse-primary": "#bdc2ff",
+                        "surface-container": "#efecf5",
+                        "surface": "#fbf8ff",
+                        "on-secondary-fixed-variant": "#00429b",
+                        "surface-tint": "#4c56af",
+                        "secondary": "#0056c5",
+                        "on-primary-container": "#8690ee",
+                        "on-tertiary-container": "#e17c5a",
+                        "primary": "#000666"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "sm": "8px",
+                        "base": "4px",
+                        "lg": "24px",
+                        "margin-mobile": "16px",
+                        "gutter": "16px",
+                        "xl": "32px",
+                        "xs": "4px",
+                        "md": "16px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "label-md": ["Inter"],
+                        "price-display": ["Inter"],
+                        "headline-sm": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "display-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "price-display": ["22px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .pb-safe { padding-bottom: env(safe-area-inset-bottom); }
+        .pt-safe { padding-top: env(safe-area-inset-top); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md min-h-screen flex flex-col pt-safe">
+<!-- TopAppBar -->
+<header class="docked full-width top-0 sticky z-50 bg-surface dark:bg-surface-dim border-b border-outline-variant dark:border-outline shadow-sm">
+<div class="flex items-center justify-between px-margin-mobile h-16 w-full max-w-7xl mx-auto">
+<button class="text-primary dark:text-primary-fixed-dim hover:bg-surface-container-low transition-colors active:scale-95 duration-100 p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="font-display-lg text-display-lg font-bold text-primary dark:text-primary-fixed-dim tracking-tight">AK STAR STORE</h1>
+<button class="text-primary dark:text-primary-fixed-dim hover:bg-surface-container-low transition-colors active:scale-95 duration-100 p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="dark_mode">dark_mode</span>
+</button>
+</div>
+</header>
+<main class="flex-grow flex flex-col w-full max-w-7xl mx-auto px-margin-mobile pb-32 pt-lg">
+<h2 class="font-headline-md text-headline-md mb-lg text-on-background">My Licenses</h2>
+<!-- Tabs -->
+<div class="flex space-x-sm mb-lg border-b border-outline-variant pb-xs">
+<button @click.prevent="currentTab = 'Active'" class="px-md py-sm font-label-md text-label-md text-secondary border-b-2 border-secondary">Active</button>
+<button @click.prevent="currentTab = 'Expired'" class="px-md py-sm font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors">Expired</button>
+<button @click.prevent="currentTab = 'Pending'" class="px-md py-sm font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors">Pending</button>
+</div>
+<!-- License Cards List -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-lg">
+<!-- Dynamic License Loop -->
+<template v-if="licenses &amp;&amp; licenses.length &gt; 0">
+<div :class="{ 'opacity-80': license.status === 'Expired' }" :key="license.id" class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md shadow-[0_4px_20px_rgba(26,35,126,0.05)] transition-all hover:shadow-md content-visibility-auto" v-for="license in licenses" v-memo="[license.status, license.remaining_days]">
+<div class="flex justify-between items-start mb-md">
+<div class="flex items-center gap-sm">
+<div class="w-10 h-10 bg-surface-variant rounded-lg flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined" loading="lazy" v-once="">{{ license.icon || 'vpn_key' }}</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface" v-once="">{{ license.name }}</h3>
+<p class="text-label-md text-on-surface-variant">{{ license.remaining_days }} days remaining</p>
+</div>
+</div>
+<span :class="{
+          'bg-error text-on-error': license.status === 'Expired',
+          'bg-secondary-container text-on-secondary-container': license.status === 'Pending',
+          'bg-primary text-on-primary': license.status === 'Active'
+        }" class="px-2 py-1 rounded-full font-label-md text-label-md uppercase" v-once="">{{ license.status }}</span>
+</div>
+<div class="mt-auto pt-md flex justify-between items-center border-t border-outline-variant">
+<div class="flex flex-col">
+<span class="text-label-md text-on-surface-variant" v-once="">Order #{{ license.order_id }}</span>
+<span class="text-label-md text-on-surface-variant" v-once="">Expires: {{ license.expiry_date }}</span>
+</div>
+<a :href="'/pricing?renew=' + license.id" class="bg-primary text-on-primary font-label-md text-label-md px-md py-sm rounded-lg hover:bg-primary-container transition-colors inline-block text-center" v-if="license.status === 'Expired' || license.remaining_days &lt; 7">Renew</a>
+<span class="text-label-md text-secondary" v-else-if="license.status === 'Pending'">Awaiting Payment</span>
+</div>
+</div>
+</template>
+<!-- Empty State -->
+<div class="col-span-full flex flex-col items-center justify-center py-32 text-center" v-else="">
+<div class="w-20 h-20 bg-surface-container-low rounded-full flex items-center justify-center mb-md">
+<span class="material-symbols-outlined text-display-lg text-outline-variant" loading="lazy">inventory_2</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">No licenses found</h3>
+<p class="text-on-surface-variant mt-1">You haven't purchased any software licenses yet.</p>
+<a class="mt-lg bg-primary text-on-primary px-lg py-2 rounded-lg font-label-md hover:bg-primary-container transition-colors" href="/apps">Browse Apps</a>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 rounded-t-xl border-t border-outline-variant dark:border-outline bg-surface dark:bg-surface-container-lowest shadow-[0_-4px_20px_rgba(26,35,126,0.05)] md:hidden">
+<div class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-2 pb-safe bg-surface">
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-label-md text-label-md mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="apps">apps</span>
+<span class="font-label-md text-label-md mt-1">Apps</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+<span class="font-label-md text-label-md mt-1">Search</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-4 py-1 font-bold active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="vpn_key" data-weight="fill" style="font-variation-settings: 'FILL' 1;">vpn_key</span>
+<span class="font-label-md text-label-md mt-1">Licenses</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-label-md text-label-md mt-1">Profile</span>
+</a><button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-error transition-all active:scale-90 duration-150" onclick="handleLogout()">
+<span class="material-symbols-outlined">logout</span>
+<span class="font-label-md text-label-md mt-1">Logout</span>
+</button>
+</div>
+</nav>
+</body></html>

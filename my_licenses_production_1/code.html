@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AK STAR STORE - My Licenses</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts: Inter -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config injected from design system -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary": "#ffffff",
+                    "primary-fixed": "#e0e0ff",
+                    "on-secondary-fixed-variant": "#00429b",
+                    "primary": "#000666",
+                    "surface-bright": "#fbf8ff",
+                    "on-secondary-fixed": "#001945",
+                    "surface-variant": "#e4e1ea",
+                    "error": "#ba1a1a",
+                    "inverse-surface": "#303036",
+                    "secondary-fixed-dim": "#b0c6ff",
+                    "on-primary-fixed": "#000767",
+                    "background": "#fbf8ff",
+                    "on-primary-fixed-variant": "#343d96",
+                    "surface-container-low": "#f5f2fb",
+                    "surface-container-highest": "#e4e1ea",
+                    "tertiary-container": "#5c1800",
+                    "surface-container-high": "#eae7ef",
+                    "surface-dim": "#dbd9e1",
+                    "on-error": "#ffffff",
+                    "inverse-on-surface": "#f2eff8",
+                    "primary-container": "#1a237e",
+                    "surface-tint": "#4c56af",
+                    "on-tertiary-fixed": "#390c00",
+                    "on-surface-variant": "#454652",
+                    "outline-variant": "#c6c5d4",
+                    "secondary-fixed": "#d9e2ff",
+                    "error-container": "#ffdad6",
+                    "on-tertiary": "#ffffff",
+                    "on-tertiary-fixed-variant": "#7b2e12",
+                    "primary-fixed-dim": "#bdc2ff",
+                    "inverse-primary": "#bdc2ff",
+                    "tertiary": "#380b00",
+                    "tertiary-fixed-dim": "#ffb59d",
+                    "tertiary-fixed": "#ffdbd0",
+                    "on-error-container": "#93000a",
+                    "surface-container": "#efecf5",
+                    "outline": "#767683",
+                    "on-background": "#1b1b21",
+                    "on-secondary-container": "#fefcff",
+                    "on-primary-container": "#8690ee",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-container": "#0f6df3",
+                    "surface": "#fbf8ff",
+                    "on-surface": "#1b1b21",
+                    "on-tertiary-container": "#e17c5a",
+                    "secondary": "#0056c5",
+                    "on-secondary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-mobile": "16px",
+                    "gutter": "16px",
+                    "margin-desktop": "64px",
+                    "md": "16px",
+                    "xl": "32px",
+                    "lg": "24px",
+                    "base": "4px",
+                    "sm": "8px",
+                    "xs": "4px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Inter"],
+                    "headline-sm": ["Inter"],
+                    "label-md": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "display-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "price-display": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "display-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "price-display": ["22px", {"lineHeight": "28px", "fontWeight": "700"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        /* Hide scrollbar for cleaner look */
+        ::-webkit-scrollbar { width: 0px; background: transparent; }
+        
+        /* Tab transition utilities */
+        .tab-content { display: none; opacity: 0; transition: opacity 0.3s ease; }
+        .tab-content.active { display: block; opacity: 1; }
+        
+        /* Subtle glow for active badge */
+        .badge-active-glow { box-shadow: 0 0 12px rgba(26, 35, 126, 0.4); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background antialiased min-h-screen flex flex-col font-body-md">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface-container-highest fixed top-0 w-full z-50 border-b border-outline-variant dark:border-outline shadow-sm transition-colors duration-200">
+<div class="flex justify-between items-center px-margin-mobile h-16 max-w-7xl mx-auto">
+<div class="flex items-center gap-md">
+<button class="text-primary dark:text-primary-fixed-dim hover:bg-surface-variant/50 dark:hover:bg-surface-variant/20 p-2 rounded-full transition-colors duration-200 flex items-center justify-center">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">menu</span>
+</button>
+<h1 class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed-dim tracking-tight">AK STAR STORE</h1>
+</div>
+<div class="flex items-center">
+<button class="hover:bg-surface-variant/50 dark:hover:bg-surface-variant/20 p-2 rounded-full transition-colors duration-200 flex items-center justify-center overflow-hidden w-10 h-10">
+<img alt="User profile avatar" class="w-full h-full object-cover rounded-full" data-alt="A clean, modern user avatar portrait of a professional individual against a bright, minimalist studio background. High-key lighting, corporate tech aesthetic, wearing subtle dark blue clothing to match the indigo theme." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYsDivj7INh8OIuLPLrq_6R0tio6tpCVyyGX1ARzDR3aFFtzn7HDV2NpWWoHrLRjAqT_cGcjfU00NxGiXU4xxHJCSPYXMoKY_AgLc3hVvsIB1Zf69dT7Q91jjMAC0bdHeWGDOwkcJkXJ9Ta3tW9QtOZvt0mZ5QX7kr06vQPIq7tW18Rv7NMjUp_AjFO-lMgEzUnpXRuGP_nO4K9nhX7xz05ClmVvrtm7RQZMWejXJ8rsweSyW1NPy7rw"/>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-[88px] pb-[100px] px-margin-mobile md:px-margin-desktop max-w-7xl mx-auto w-full">
+<!-- Page Header -->
+<div class="mb-lg">
+<h2 class="font-display-lg text-display-lg text-on-surface mb-sm">My Licenses</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Manage your active subscriptions and digital vault assets.</p>
+</div>
+<!-- Tab Navigation -->
+<div class="flex border-b border-outline-variant mb-xl">
+<button class="tab-btn flex-1 pb-sm border-b-2 border-primary text-primary font-label-md text-label-md transition-colors" data-target="tab-active">Active</button>
+<button class="tab-btn flex-1 pb-sm border-b-2 border-transparent text-on-surface-variant hover:text-primary font-label-md text-label-md transition-colors" data-target="tab-expired">Expired</button>
+<button class="tab-btn flex-1 pb-sm border-b-2 border-transparent text-on-surface-variant hover:text-primary font-label-md text-label-md transition-colors" data-target="tab-pending">Pending</button>
+</div>
+<!-- Tab Contents -->
+<div class="relative min-h-[400px]">
+<!-- ACTIVE TAB -->
+<div class="tab-content active" id="tab-active">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-lg">
+<!-- Card 1: Pro Video Editor X -->
+<div class="bg-surface rounded-xl border border-outline-variant p-md shadow-sm hover:shadow-md hover:border-secondary transition-all duration-300 flex flex-col group">
+<div class="flex justify-between items-start mb-md">
+<div class="flex items-center gap-md">
+<div class="w-14 h-14 rounded-lg bg-surface-container-low border border-surface-dim flex items-center justify-center overflow-hidden shrink-0">
+<img class="w-10 h-10 object-contain" data-alt="Minimalist app icon design for a professional video editing software. Abstract geometric shapes, sharp edges, sleek gradient of deep indigo and electric blue on a crisp white background. Modern, corporate aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuBIlxKSmJiLs6o7fcFLOGRG8tQjVPKigqpayI1PjABjCV4nwAmTXphTeA9LOCFRed2ieBesZ5ISa3qJMkGpD8uNzQ-X1SNwlV3b_34GLaB56QfhmIQqQyDQH-wInQGJmgxVbjid8uZGKbC2XqAzF6Ez6m_9Rnp24Ty47D-vuXsTN3_YG-zR281QF08p9aNRyZXFRGpipx6OVtygoHQEmvQEDmhYuiW2qxK6gsD1FUX5E_5-RvmWFe3A"/>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Pro Video Editor X</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Professional Suite Plan</p>
+</div>
+</div>
+</div>
+<div class="mt-auto">
+<!-- Data Grid -->
+<div class="grid grid-cols-2 gap-sm mb-md bg-surface-container-lowest p-sm rounded-lg border border-surface-dim">
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mb-1">Status</p>
+<div class="inline-flex items-center px-2 py-1 rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md badge-active-glow">
+<span class="w-2 h-2 rounded-full bg-primary mr-2"></span> Active
+                                    </div>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mb-1">Version</p>
+<p class="font-body-md text-body-md text-on-surface font-semibold">2024.1.4</p>
+</div>
+</div>
+<!-- Progress Indicator -->
+<div class="mb-lg">
+<div class="flex justify-between font-label-md text-label-md mb-2">
+<span class="text-on-surface-variant">License Duration</span>
+<span class="text-primary font-bold">360 Days Remaining</span>
+</div>
+<div class="w-full h-2 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full transition-all duration-1000 ease-out" style="width: 98%;"></div>
+</div>
+</div>
+<!-- Action -->
+<button class="w-full py-3 bg-secondary text-on-secondary rounded-lg font-label-md text-label-md hover:bg-on-secondary-fixed-variant transition-colors flex justify-center items-center gap-2 shadow-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">download</span>
+                                Download APK
+                            </button>
+</div>
+</div>
+<!-- Card 2: VaultSec Pro -->
+<div class="bg-surface rounded-xl border border-outline-variant p-md shadow-sm hover:shadow-md hover:border-secondary transition-all duration-300 flex flex-col group">
+<div class="flex justify-between items-start mb-md">
+<div class="flex items-center gap-md">
+<div class="w-14 h-14 rounded-lg bg-surface-container-low border border-surface-dim flex items-center justify-center overflow-hidden shrink-0">
+<img class="w-10 h-10 object-contain" data-alt="High-end app icon for a digital security vault application. Features a sleek, modern shield or lock emblem in dark indigo and bright cyan, isolated on a clean white background. Technical, secure, and premium visual style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpMIp_aIjdFki-61eHl-4F8LyPp1Weo7PloxMqQ1xALWEZnmG-Qxf_N5b28lsEn-gx7rAJihtzB9yc9Mm1tCmKBBSdvLj1od-fI8jQI8BfP_UJQtBNbA9hUDkTzP3s75mHYv4IAryx9GX5jaR203hdhBrnkhREbbyNvvDQqYnrPOHjbo_aGC9TZ1Nl13DbQ6pSPBsMecK9eF7thLnC4m_frbjX3-hSUoBTPA4JKkWlgGx_hehSWtYqsQ"/>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">VaultSec Pro</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Enterprise Shield</p>
+</div>
+</div>
+</div>
+<div class="mt-auto">
+<!-- Data Grid -->
+<div class="grid grid-cols-2 gap-sm mb-md bg-surface-container-lowest p-sm rounded-lg border border-surface-dim">
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mb-1">Status</p>
+<div class="inline-flex items-center px-2 py-1 rounded-full bg-tertiary-container text-on-tertiary-container font-label-md text-label-md">
+<span class="w-2 h-2 rounded-full bg-tertiary mr-2 animate-pulse"></span> Expiring Soon
+                                    </div>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mb-1">Version</p>
+<p class="font-body-md text-body-md text-on-surface font-semibold">v8.2.0</p>
+</div>
+</div>
+<!-- Progress Indicator -->
+<div class="mb-lg">
+<div class="flex justify-between font-label-md text-label-md mb-2">
+<span class="text-on-surface-variant">License Duration</span>
+<span class="text-tertiary font-bold">25 Days Remaining</span>
+</div>
+<div class="w-full h-2 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-tertiary rounded-full transition-all duration-1000 ease-out" style="width: 7%;"></div>
+</div>
+</div>
+<!-- Action -->
+<button class="w-full py-3 bg-secondary text-on-secondary rounded-lg font-label-md text-label-md hover:bg-on-secondary-fixed-variant transition-colors flex justify-center items-center gap-2 shadow-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">download</span>
+                                Download APK
+                            </button>
+</div>
+</div>
+</div>
+</div>
+<!-- EXPIRED TAB -->
+<div class="tab-content" id="tab-expired">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-lg">
+<!-- Card 3: AK Tools Pro -->
+<div class="bg-surface-container-low rounded-xl border border-outline-variant p-md shadow-sm opacity-90 flex flex-col">
+<div class="flex justify-between items-start mb-md">
+<div class="flex items-center gap-md">
+<div class="w-14 h-14 rounded-lg bg-surface-variant border border-outline flex items-center justify-center overflow-hidden shrink-0 grayscale">
+<img class="w-10 h-10 object-contain" data-alt="Minimalist utility app icon design for developer tools. Features a stylized gear or wrench in muted, desaturated tones of grey and dark blue on a flat background. Represents an inactive or expired software state." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbeHn0mXjyYjf2errTK3TU6s3o5_YzJgjZetsSi6lW-xQGEt8-Tz8kBqfWmCgn-ZFR0XG846MWQ2nhbKSlRANRjt4skB52B-vG4bpGGKNbZvDo3EuEPrcZNdsTJv2TmtWLnl6AKaJccpfpGwVqVxhFtQcxz5Bh3z7nvqdSLBrDl-w9XGL0waRtGJfFpm6OlpyzhJY8DeO992444WrcemZP1WVQUG74U9GIfAl4UPFgaV78AHowga14JQ"/>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">AK Tools Pro</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Developer Toolkit</p>
+</div>
+</div>
+</div>
+<div class="mt-auto">
+<!-- Data Grid -->
+<div class="grid grid-cols-2 gap-sm mb-md bg-surface-container-lowest p-sm rounded-lg border border-surface-dim opacity-75">
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mb-1">Status</p>
+<div class="inline-flex items-center px-2 py-1 rounded-full bg-error-container text-on-error-container font-label-md text-label-md">
+<span class="material-symbols-outlined text-[14px] mr-1">block</span> Expired
+                                    </div>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mb-1">Version</p>
+<p class="font-body-md text-body-md text-on-surface font-semibold">1.0.5</p>
+</div>
+</div>
+<!-- Expiry Messaging (Server calculated representation) -->
+<div class="mb-lg p-sm bg-surface-container rounded-lg border-l-4 border-error">
+<p class="font-body-md text-body-md text-on-surface">
+                                    License expired on <strong class="font-semibold text-error">Oct 12, 2023</strong>. Access to premium tools is currently restricted.
+                                </p>
+</div>
+<!-- Action -->
+<button class="w-full py-3 bg-primary text-on-primary rounded-lg font-label-md text-label-md hover:bg-primary/90 transition-colors flex justify-center items-center gap-2 shadow-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">autorenew</span>
+                                Renew License
+                            </button>
+</div>
+</div>
+</div>
+</div>
+<!-- PENDING TAB -->
+<div class="tab-content" id="tab-pending">
+<div class="flex flex-col items-center justify-center py-xl text-center">
+<div class="w-24 h-24 mb-md rounded-full bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-4xl text-outline" style="font-variation-settings: 'FILL' 0;">pending_actions</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">No Pending Licenses</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-sm">Any licenses awaiting payment confirmation or approval will appear here.</p>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Primary Nav) -->
+<nav class="bg-surface dark:bg-surface-container-highest fixed bottom-0 w-full z-50 shadow-lg transition-colors duration-200 md:hidden pb-safe px-base h-20 border-t border-outline-variant dark:border-outline">
+<div class="flex justify-around items-center h-full">
+<!-- Home -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim active:scale-95 transition-transform duration-100 flex-1 h-full">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 0;">home</span>
+<span class="font-label-md text-label-md">Home</span>
+</button>
+<!-- Apps -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim active:scale-95 transition-transform duration-100 flex-1 h-full">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 0;">apps</span>
+<span class="font-label-md text-label-md">Apps</span>
+</button>
+<!-- Search -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim active:scale-95 transition-transform duration-100 flex-1 h-full">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 0;">search</span>
+<span class="font-label-md text-label-md">Search</span>
+</button>
+<!-- Licenses (ACTIVE STATE) -->
+<button class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container dark:bg-secondary-container dark:text-on-secondary-container rounded-full px-4 py-1 active:scale-95 transition-transform duration-100">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-label-md text-label-md">Licenses</span>
+</button>
+<!-- Profile -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim active:scale-95 transition-transform duration-100 flex-1 h-full">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 0;">person</span>
+<span class="font-label-md text-label-md">Profile</span>
+</button>
+</div>
+</nav>
+<!-- Desktop Navigation Cluster (replaces bottom bar on md+ screens logically, though kept hidden here to focus on canvas per generic instructions, but included as side-nav layout is often preferred. Using BottomNav specifically per JSON mandate for this component type). -->
+<script>
+        // Simple Vanilla JS Tab Logic
+        document.addEventListener('DOMContentLoaded', () => {
+            const tabBtns = document.querySelectorAll('.tab-btn');
+            const tabContents = document.querySelectorAll('.tab-content');
+
+            tabBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // Reset all
+                    tabBtns.forEach(b => {
+                        b.classList.remove('border-primary', 'text-primary');
+                        b.classList.add('border-transparent', 'text-on-surface-variant');
+                    });
+                    tabContents.forEach(c => {
+                        c.classList.remove('active');
+                    });
+
+                    // Set active
+                    btn.classList.add('border-primary', 'text-primary');
+                    btn.classList.remove('border-transparent', 'text-on-surface-variant');
+                    
+                    const targetId = btn.getAttribute('data-target');
+                    document.getElementById(targetId).classList.add('active');
+                });
+            });
+        });
+    </script>
+</body></html>

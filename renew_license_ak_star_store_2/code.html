@@ -1,0 +1,367 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Renew License - AK STAR STORE</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+        .material-symbols-outlined {
+            font-family: 'Material Symbols Outlined';
+            font-weight: normal;
+            font-style: normal;
+            font-size: 24px;
+            line-height: 1;
+            letter-spacing: normal;
+            text-transform: none;
+            display: inline-block;
+            white-space: nowrap;
+            word-wrap: normal;
+            direction: ltr;
+            -webkit-font-feature-settings: 'liga';
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        /* Utility for safe area padding on iOS */
+        .pb-safe {
+            padding-bottom: env(safe-area-inset-bottom, 16px);
+        }
+
+        /* Custom scrollbar for clean look */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background-color: #c6c5d4; /* outline-variant */
+            border-radius: 10px;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container-lowest": "#ffffff",
+                      "primary-fixed-dim": "#bdc2ff",
+                      "inverse-on-surface": "#f2eff8",
+                      "on-primary-fixed-variant": "#343d96",
+                      "inverse-surface": "#303036",
+                      "on-tertiary-container": "#e17c5a",
+                      "on-secondary-fixed-variant": "#00429b",
+                      "error": "#ba1a1a",
+                      "on-primary": "#ffffff",
+                      "surface-dim": "#dbd9e1",
+                      "tertiary-fixed-dim": "#ffb59d",
+                      "primary-container": "#1a237e",
+                      "inverse-primary": "#bdc2ff",
+                      "primary": "#000666",
+                      "on-background": "#1b1b21",
+                      "on-tertiary-fixed": "#390c00",
+                      "surface-container-low": "#f5f2fb",
+                      "on-surface": "#1b1b21",
+                      "on-primary-fixed": "#000767",
+                      "on-primary-container": "#8690ee",
+                      "surface-bright": "#fbf8ff",
+                      "error-container": "#ffdad6",
+                      "on-tertiary-fixed-variant": "#7b2e12",
+                      "background": "#fbf8ff",
+                      "secondary": "#0056c5",
+                      "outline": "#767683",
+                      "secondary-container": "#0f6df3",
+                      "outline-variant": "#c6c5d4",
+                      "on-tertiary": "#ffffff",
+                      "surface": "#fbf8ff",
+                      "primary-fixed": "#e0e0ff",
+                      "surface-container": "#efecf5",
+                      "tertiary-container": "#5c1800",
+                      "tertiary": "#380b00",
+                      "surface-variant": "#e4e1ea",
+                      "on-secondary": "#ffffff",
+                      "secondary-fixed": "#d9e2ff",
+                      "surface-container-highest": "#e4e1ea",
+                      "on-surface-variant": "#454652",
+                      "on-error-container": "#93000a",
+                      "on-secondary-container": "#fefcff",
+                      "on-secondary-fixed": "#001945",
+                      "surface-container-high": "#eae7ef",
+                      "on-error": "#ffffff",
+                      "surface-tint": "#4c56af",
+                      "secondary-fixed-dim": "#b0c6ff",
+                      "tertiary-fixed": "#ffdbd0"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "xs": "4px",
+                      "md": "16px",
+                      "lg": "24px",
+                      "margin-desktop": "64px",
+                      "sm": "8px",
+                      "xl": "32px",
+                      "gutter": "16px",
+                      "margin-mobile": "16px",
+                      "base": "4px"
+              },
+              "fontFamily": {
+                      "body-lg": ["Inter"],
+                      "display-lg": ["Inter"],
+                      "label-md": ["Inter"],
+                      "headline-md": ["Inter"],
+                      "headline-sm": ["Inter"],
+                      "price-display": ["Inter"],
+                      "body-md": ["Inter"]
+              },
+              "fontSize": {
+                      "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "display-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                      "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                      "price-display": ["22px", {"lineHeight": "28px", "fontWeight": "700"}],
+                      "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-lg flex flex-col min-h-screen">
+<!-- Header (Transactional Context - No Shared Nav Shell) -->
+<header class="sticky top-0 z-50 bg-surface-container-lowest border-b border-outline-variant shadow-sm h-16 flex items-center px-margin-mobile">
+<div class="max-w-3xl w-full mx-auto flex items-center">
+<button aria-label="Go back" class="w-10 h-10 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-container-low transition-colors mr-2 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-headline-sm text-headline-sm text-primary font-bold tracking-tight">Renew License</h1>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 w-full max-w-3xl mx-auto px-margin-mobile py-lg pb-48">
+<!-- Target App Info Card -->
+<section class="mb-xl">
+<div class="bg-surface-container-lowest rounded-xl p-md border border-outline-variant shadow-[0_4px_20px_rgba(26,35,126,0.05)] flex items-start gap-md">
+<div class="w-16 h-16 rounded-lg bg-surface-variant flex-shrink-0 overflow-hidden border border-outline-variant">
+<img alt="App Icon" class="w-full h-full object-cover" data-alt="A sleek, modern 3D icon of a glowing blue wrench and gear symbol representing professional software tools, set against a dark metallic background. The lighting is sharp, emphasizing the premium quality of the digital asset." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIrKJNSi9fw8zfxsdIAW5ZJD-n_UwEPJdwEkjg3R9grdUZTxFaIEpJJGB68ZwSsrWM-B_aXm5Mm_p399UZYJqXBdy-uKaw5wSqMoXzCGep6EtPoeA16_81KjsrsnP1g4tVTKYAZ0UnYfxk-6AQRf1Y4zIx9TRjmOOLgYhq-5txgQFG0lexF8AAft5YGxuakwPqCD3Gp6iccUfMcqF1wuL01Dm0KvRP__OODnZXsufL8OFFybUGNXpaGw">
+</div>
+<div class="flex-1">
+<h2 class="font-headline-sm text-headline-sm text-primary tracking-tight">Premium Software License</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Official Marketplace License Renewal</p>
+<div class="mt-xs">
+<span class="inline-flex items-center gap-1 bg-error-container text-on-error-container font-label-md text-label-md px-2.5 py-1 rounded-full uppercase">
+<span class="material-symbols-outlined text-[14px]">error</span>
+                            EXPIRED
+                        </span>
+</div>
+</div>
+</div>
+</section>
+<!-- Renewal Plans Grid -->
+<section>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-md">Choose Your New Plan</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-md" id="plan-container">
+<!-- Plan Card: 7 Days -->
+<div class="plan-card relative bg-surface-container-lowest rounded-xl p-md border-2 border-outline-variant cursor-pointer transition-all duration-200 hover:shadow-md hover:border-primary-fixed-dim" data-plan="7">
+<div class="flex justify-between items-start mb-2">
+<h4 class="font-headline-md text-headline-md text-primary">7 Days</h4>
+<div class="radio-indicator w-6 h-6 rounded-full border-2 border-outline-variant flex items-center justify-center transition-colors">
+<div class="inner-dot w-3 h-3 rounded-full bg-primary opacity-0 transition-opacity"></div>
+</div>
+</div>
+<div class="font-price-display text-price-display text-on-surface">₹99</div>
+<hr class="my-4 border-outline-variant">
+<ul class="space-y-2">
+<li class="flex items-start gap-2 font-body-md text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary text-[20px]">check_circle</span>
+<span class="">Short-term access</span>
+</li>
+<li class="flex items-start gap-2 font-body-md text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary text-[20px]">check_circle</span>
+<span class="">Standard features</span>
+</li>
+</ul>
+</div>
+<!-- Plan Card: 30 Days (Popular) -->
+<div class="plan-card relative bg-surface-container-lowest rounded-xl p-md border-2 border-outline-variant cursor-pointer transition-all duration-200 hover:shadow-md hover:border-primary-fixed-dim" data-plan="30">
+<div class="absolute -top-3 right-4 bg-tertiary text-on-tertiary font-label-md text-label-md px-3 py-1 rounded-full shadow-sm z-10 uppercase tracking-wider">
+                        Popular
+                    </div>
+<div class="flex justify-between items-start mb-2">
+<h4 class="font-headline-md text-headline-md text-primary">30 Days</h4>
+<div class="radio-indicator w-6 h-6 rounded-full border-2 border-outline-variant flex items-center justify-center transition-colors">
+<div class="inner-dot w-3 h-3 rounded-full bg-primary opacity-0 transition-opacity"></div>
+</div>
+</div>
+<div class="font-price-display text-price-display text-on-surface">₹299</div>
+<hr class="my-4 border-outline-variant">
+<ul class="space-y-2">
+<li class="flex items-start gap-2 font-body-md text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary text-[20px]">check_circle</span>
+<span class="">Monthly renewal</span>
+</li>
+<li class="flex items-start gap-2 font-body-md text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary text-[20px]">check_circle</span>
+<span class="">All Premium Features</span>
+</li>
+</ul>
+</div>
+<!-- Plan Card: 90 Days -->
+<div class="plan-card relative bg-surface-container-lowest rounded-xl p-md border-2 border-outline-variant cursor-pointer transition-all duration-200 hover:shadow-md hover:border-primary-fixed-dim" data-plan="90">
+<div class="flex justify-between items-start mb-2">
+<h4 class="font-headline-md text-headline-md text-primary">90 Days</h4>
+<div class="radio-indicator w-6 h-6 rounded-full border-2 border-outline-variant flex items-center justify-center transition-colors">
+<div class="inner-dot w-3 h-3 rounded-full bg-primary opacity-0 transition-opacity"></div>
+</div>
+</div>
+<div class="font-price-display text-price-display text-on-surface">₹799</div>
+<hr class="my-4 border-outline-variant">
+<ul class="space-y-2">
+<li class="flex items-start gap-2 font-body-md text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary text-[20px]">check_circle</span>
+<span class="">Quarterly convenience</span>
+</li>
+<li class="flex items-start gap-2 font-body-md text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary text-[20px]">check_circle</span>
+<span class="">Priority Support</span>
+</li>
+</ul>
+</div>
+<!-- Plan Card: 180 Days -->
+<div class="plan-card relative bg-surface-container-lowest rounded-xl p-md border-2 border-outline-variant cursor-pointer transition-all duration-200 hover:shadow-md hover:border-primary-fixed-dim" data-plan="180">
+<div class="flex justify-between items-start mb-2">
+<h4 class="font-headline-md text-headline-md text-primary">180 Days</h4>
+<div class="radio-indicator w-6 h-6 rounded-full border-2 border-outline-variant flex items-center justify-center transition-colors">
+<div class="inner-dot w-3 h-3 rounded-full bg-primary opacity-0 transition-opacity"></div>
+</div>
+</div>
+<div class="font-price-display text-price-display text-on-surface">₹1,499</div>
+<hr class="my-4 border-outline-variant">
+<ul class="space-y-2">
+<li class="flex items-start gap-2 font-body-md text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary text-[20px]">check_circle</span>
+<span class="">Bi-annual savings</span>
+</li>
+<li class="flex items-start gap-2 font-body-md text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary text-[20px]">check_circle</span>
+<span class="">Early Access to Betas</span>
+</li>
+</ul>
+</div>
+<!-- Plan Card: 365 Days (Best Value) -->
+<div class="plan-card relative bg-surface-container-lowest rounded-xl p-md border-2 border-outline-variant cursor-pointer transition-all duration-200 hover:shadow-md hover:border-primary-fixed-dim md:col-span-2" data-plan="365">
+<div class="absolute -top-3 right-4 bg-primary text-on-primary font-label-md text-label-md px-3 py-1 rounded-full shadow-sm z-10 uppercase tracking-wider">
+                        Best Value
+                    </div>
+<div class="flex justify-between items-start mb-2">
+<h4 class="font-headline-md text-headline-md text-primary">365 Days</h4>
+<div class="radio-indicator w-6 h-6 rounded-full border-2 border-outline-variant flex items-center justify-center transition-colors">
+<div class="inner-dot w-3 h-3 rounded-full bg-primary opacity-0 transition-opacity"></div>
+</div>
+</div>
+<div class="font-price-display text-price-display text-on-surface">₹2,499</div>
+<hr class="my-4 border-outline-variant">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-2">
+<ul class="space-y-2">
+<li class="flex items-start gap-2 font-body-md text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary text-[20px]">check_circle</span>
+<span class="">Maximum savings</span>
+</li>
+<li class="flex items-start gap-2 font-body-md text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary text-[20px]">check_circle</span>
+<span class="">All Premium Features</span>
+</li>
+</ul>
+<ul class="space-y-2">
+<li class="flex items-start gap-2 font-body-md text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary text-[20px]">check_circle</span>
+<span class="">VIP Priority Support</span>
+</li>
+<li class="flex items-start gap-2 font-body-md text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary text-[20px]">check_circle</span>
+<span class="">Free Major Updates</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Sticky Footer Action -->
+<footer class="fixed bottom-0 w-full bg-surface-container-lowest border-t border-outline-variant shadow-[0_-4px_20px_rgba(26,35,126,0.05)] z-40 px-margin-mobile pt-md pb-safe">
+<div class="max-w-3xl mx-auto flex flex-col items-center">
+<p class="font-body-md text-body-md text-on-surface-variant text-center mb-md max-w-md">
+<span class="material-symbols-outlined inline-block align-middle text-[18px] mr-1">info</span>
+                Your previous license key will be replaced with a new one upon verification.
+            </p>
+<button class="w-full bg-secondary text-on-secondary font-label-md text-label-md py-4 px-lg rounded-xl shadow-sm hover:bg-secondary-container hover:text-on-secondary-container active:scale-95 transition-all duration-150 flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed uppercase tracking-wider" disabled="" id="submitBtn" data-action="create-order">
+<span class="">Submit Renewal Request</span>
+<span class="material-symbols-outlined">send</span>
+</button>
+</div>
+</footer>
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const cards = document.querySelectorAll('.plan-card');
+            const submitBtn = document.getElementById('submitBtn');
+            let selectedPlan = null;
+
+            cards.forEach(card => {
+                card.addEventListener('click', () => {
+                    // Reset all cards
+                    cards.forEach(c => {
+                        c.classList.remove('border-primary', 'bg-primary-fixed', 'shadow-md');
+                        c.classList.add('border-outline-variant', 'bg-surface-container-lowest');
+                        const indicator = c.querySelector('.radio-indicator');
+                        indicator.classList.remove('border-primary');
+                        indicator.classList.add('border-outline-variant');
+                        const dot = c.querySelector('.inner-dot');
+                        dot.classList.remove('opacity-100');
+                        dot.classList.add('opacity-0');
+                    });
+
+                    // Set active state on clicked card
+                    card.classList.remove('border-outline-variant', 'bg-surface-container-lowest');
+                    card.classList.add('border-primary', 'bg-primary-fixed', 'shadow-md');
+                    
+                    const indicator = card.querySelector('.radio-indicator');
+                    indicator.classList.remove('border-outline-variant');
+                    indicator.classList.add('border-primary');
+                    
+                    const dot = card.querySelector('.inner-dot');
+                    dot.classList.remove('opacity-0');
+                    dot.classList.add('opacity-100');
+
+                    selectedPlan = card.getAttribute('data-plan');
+                    
+                    // Enable submit button
+                    submitBtn.removeAttribute('disabled');
+                    
+                    // Micro-interaction: quick bounce on the button to draw attention
+                    submitBtn.classList.add('scale-105');
+                    setTimeout(() => {
+                        submitBtn.classList.remove('scale-105');
+                    }, 150);
+                });
+            });
+            
+            // Optionally auto-select a popular tier on load for better UX
+            // const popularCard = document.querySelector('[data-plan="30"]');
+            // if(popularCard) popularCard.click();
+        });
+    </script>
+
+
+</body></html>

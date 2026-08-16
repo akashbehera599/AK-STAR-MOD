@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Purchase History - AK STAR STORE</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-primary": "#ffffff",
+                      "primary-fixed": "#e0e0ff",
+                      "on-secondary-fixed-variant": "#00429b",
+                      "primary": "#000666",
+                      "surface-bright": "#fbf8ff",
+                      "on-secondary-fixed": "#001945",
+                      "surface-variant": "#e4e1ea",
+                      "error": "#ba1a1a",
+                      "inverse-surface": "#303036",
+                      "secondary-fixed-dim": "#b0c6ff",
+                      "on-primary-fixed": "#000767",
+                      "background": "#fbf8ff",
+                      "on-primary-fixed-variant": "#343d96",
+                      "surface-container-low": "#f5f2fb",
+                      "surface-container-highest": "#e4e1ea",
+                      "tertiary-container": "#5c1800",
+                      "surface-container-high": "#eae7ef",
+                      "surface-dim": "#dbd9e1",
+                      "on-error": "#ffffff",
+                      "inverse-on-surface": "#f2eff8",
+                      "primary-container": "#1a237e",
+                      "surface-tint": "#4c56af",
+                      "on-tertiary-fixed": "#390c00",
+                      "on-surface-variant": "#454652",
+                      "outline-variant": "#c6c5d4",
+                      "secondary-fixed": "#d9e2ff",
+                      "error-container": "#ffdad6",
+                      "on-tertiary": "#ffffff",
+                      "on-tertiary-fixed-variant": "#7b2e12",
+                      "primary-fixed-dim": "#bdc2ff",
+                      "inverse-primary": "#bdc2ff",
+                      "tertiary": "#380b00",
+                      "tertiary-fixed-dim": "#ffb59d",
+                      "tertiary-fixed": "#ffdbd0",
+                      "on-error-container": "#93000a",
+                      "surface-container": "#efecf5",
+                      "outline": "#767683",
+                      "on-background": "#1b1b21",
+                      "on-secondary-container": "#fefcff",
+                      "on-primary-container": "#8690ee",
+                      "surface-container-lowest": "#ffffff",
+                      "secondary-container": "#0f6df3",
+                      "surface": "#fbf8ff",
+                      "on-surface": "#1b1b21",
+                      "on-tertiary-container": "#e17c5a",
+                      "secondary": "#0056c5",
+                      "on-secondary": "#ffffff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin-mobile": "16px",
+                      "gutter": "16px",
+                      "margin-desktop": "64px",
+                      "md": "16px",
+                      "xl": "32px",
+                      "lg": "24px",
+                      "base": "4px",
+                      "sm": "8px",
+                      "xs": "4px"
+              },
+              "fontFamily": {
+                      "headline-md": ["Inter"],
+                      "headline-sm": ["Inter"],
+                      "label-md": ["Inter"],
+                      "body-lg": ["Inter"],
+                      "display-lg": ["Inter"],
+                      "body-md": ["Inter"],
+                      "price-display": ["Inter"]
+              },
+              "fontSize": {
+                      "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                      "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                      "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "display-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                      "price-display": ["22px", {"lineHeight": "28px", "fontWeight": "700"}]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.filled {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #fbf8ff; /* background */
+            color: #1b1b21; /* on-background */
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="antialiased pb-24">
+<!-- TopAppBar -->
+<header class="bg-surface text-primary font-headline-md text-headline-md fixed top-0 w-full z-50 border-b border-outline-variant shadow-sm transition-colors duration-200">
+<div class="flex justify-between items-center px-margin-mobile h-16">
+<button class="text-on-surface-variant hover:bg-surface-variant/50 p-2 rounded-full flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<div class="font-headline-md text-headline-md font-bold text-primary">AK STAR STORE</div>
+<div class="w-8 h-8 rounded-full overflow-hidden border border-outline-variant">
+<img alt="User profile avatar" class="w-full h-full object-cover" data-alt="A small circular avatar of a professional user in a corporate setting, clean and modern. The avatar shows a confident person against a light blue, subtle gradient background, maintaining a premium software marketplace aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuChc-0WcGLDr55qvrB87UyBRVLi0KegYOYKahCcKvynJBZmw-TRni_9NWtE7PtINQDwXCBLJxnT9MX2flbW6cV47T_s5imoUr0z-6-85VOKpSzF3I-tZVtPZHH3GU6sIF5lYxVNfU2z1ampuCCGmRZSWhyeKIXJm9B_Qj-SgPofF2btuefZ-gFcaTIiY9zLP7Mm7gw_21G6RleAtdja94hopTf0BxyE1JazcQwJ31GxURcSQfMKbm-U8A"/>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="pt-20 px-margin-mobile max-w-7xl mx-auto space-y-lg">
+<!-- Page Title -->
+<div class="py-md">
+<h1 class="font-headline-sm text-headline-sm text-on-surface">Purchase History</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-sm">Review your past transactions and app licenses.</p>
+</div>
+<!-- Summary Card -->
+<section class="bg-primary-container rounded-xl p-lg shadow-sm relative overflow-hidden">
+<!-- Decorative element -->
+<div class="absolute -right-8 -top-8 w-32 h-32 bg-primary opacity-20 rounded-full blur-2xl"></div>
+<div class="relative z-10">
+<h2 class="font-label-md text-label-md text-on-primary-container uppercase tracking-wider mb-sm">Lifetime Spent</h2>
+<div class="flex items-baseline gap-2">
+<span class="font-display-lg text-display-lg text-on-primary">₹ 42,500</span>
+<span class="font-body-md text-body-md text-on-primary-container">INR</span>
+</div>
+<div class="mt-md flex items-center gap-xs text-on-primary-container">
+<span class="material-symbols-outlined text-[16px]" data-icon="verified">verified</span>
+<span class="font-body-md text-body-md">Premium Member</span>
+</div>
+</div>
+</section>
+<!-- Filters (Simulated) -->
+<div class="flex gap-sm overflow-x-auto pb-sm scrollbar-hide">
+<button class="px-4 py-2 rounded-full bg-primary text-on-primary font-label-md text-label-md whitespace-nowrap">All Orders</button>
+<button class="px-4 py-2 rounded-full border border-outline-variant text-on-surface-variant hover:bg-surface-variant font-label-md text-label-md whitespace-nowrap">Paid</button>
+<button class="px-4 py-2 rounded-full border border-outline-variant text-on-surface-variant hover:bg-surface-variant font-label-md text-label-md whitespace-nowrap">Pending</button>
+<button class="px-4 py-2 rounded-full border border-outline-variant text-on-surface-variant hover:bg-surface-variant font-label-md text-label-md whitespace-nowrap">Failed</button>
+</div>
+<!-- Orders List -->
+<section class="space-y-md">
+<!-- Order Item 1: PAID -->
+<div class="bg-surface rounded-lg p-md border border-outline-variant shadow-sm hover:shadow-md transition-shadow">
+<div class="flex justify-between items-start mb-md">
+<div class="flex items-center gap-sm">
+<div class="w-12 h-12 rounded bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined filled" data-icon="terminal">terminal</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">DevVault Pro</h3>
+<p class="font-label-md text-label-md text-on-surface-variant">#AK-8821 • Oct 24, 2023</p>
+</div>
+</div>
+<div class="text-right">
+<div class="font-price-display text-price-display text-on-surface">₹ 4,999</div>
+</div>
+</div>
+<div class="flex justify-between items-center border-t border-surface-variant pt-sm">
+<span class="px-3 py-1 rounded-full bg-[#10b981]/10 text-[#059669] border border-[#10b981]/20 font-label-md text-label-md flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" data-icon="check_circle">check_circle</span> PAID
+                    </span>
+<button class="font-label-md text-label-md text-secondary hover:text-primary transition-colors flex items-center gap-1">
+                        Receipt <span class="material-symbols-outlined text-[16px]" data-icon="download">download</span>
+</button>
+</div>
+</div>
+<!-- Order Item 2: PENDING -->
+<div class="bg-surface rounded-lg p-md border border-outline-variant shadow-sm hover:shadow-md transition-shadow">
+<div class="flex justify-between items-start mb-md">
+<div class="flex items-center gap-sm">
+<div class="w-12 h-12 rounded bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined filled" data-icon="database">database</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">DataSync Enterprise</h3>
+<p class="font-label-md text-label-md text-on-surface-variant">#AK-8820 • Oct 22, 2023</p>
+</div>
+</div>
+<div class="text-right">
+<div class="font-price-display text-price-display text-on-surface">₹ 12,500</div>
+</div>
+</div>
+<div class="flex justify-between items-center border-t border-surface-variant pt-sm">
+<span class="px-3 py-1 rounded-full bg-[#f59e0b]/10 text-[#d97706] border border-[#f59e0b]/20 font-label-md text-label-md flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" data-icon="schedule">schedule</span> PENDING
+                    </span>
+<button class="font-label-md text-label-md text-secondary hover:text-primary transition-colors flex items-center gap-1">
+                        Pay Now <span class="material-symbols-outlined text-[16px]" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Order Item 3: FAILED -->
+<div class="bg-surface rounded-lg p-md border border-outline-variant shadow-sm hover:shadow-md transition-shadow">
+<div class="flex justify-between items-start mb-md">
+<div class="flex items-center gap-sm">
+<div class="w-12 h-12 rounded bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined filled" data-icon="security">security</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">ShieldX VPN</h3>
+<p class="font-label-md text-label-md text-on-surface-variant">#AK-8819 • Oct 15, 2023</p>
+</div>
+</div>
+<div class="text-right">
+<div class="font-price-display text-price-display text-on-surface">₹ 1,999</div>
+</div>
+</div>
+<div class="flex justify-between items-center border-t border-surface-variant pt-sm">
+<span class="px-3 py-1 rounded-full bg-error-container text-on-error-container border border-error/20 font-label-md text-label-md flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" data-icon="error">error</span> FAILED
+                    </span>
+<button class="font-label-md text-label-md text-secondary hover:text-primary transition-colors flex items-center gap-1">
+                        Retry <span class="material-symbols-outlined text-[16px]" data-icon="refresh">refresh</span>
+</button>
+</div>
+</div>
+<!-- Order Item 4: PAID -->
+<div class="bg-surface rounded-lg p-md border border-outline-variant shadow-sm hover:shadow-md transition-shadow">
+<div class="flex justify-between items-start mb-md">
+<div class="flex items-center gap-sm">
+<div class="w-12 h-12 rounded bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined filled" data-icon="brush">brush</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">UI Toolkit Max</h3>
+<p class="font-label-md text-label-md text-on-surface-variant">#AK-8750 • Sep 05, 2023</p>
+</div>
+</div>
+<div class="text-right">
+<div class="font-price-display text-price-display text-on-surface">₹ 3,499</div>
+</div>
+</div>
+<div class="flex justify-between items-center border-t border-surface-variant pt-sm">
+<span class="px-3 py-1 rounded-full bg-[#10b981]/10 text-[#059669] border border-[#10b981]/20 font-label-md text-label-md flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" data-icon="check_circle">check_circle</span> PAID
+                    </span>
+<button class="font-label-md text-label-md text-secondary hover:text-primary transition-colors flex items-center gap-1">
+                        Receipt <span class="material-symbols-outlined text-[16px]" data-icon="download">download</span>
+</button>
+</div>
+</div>
+</section>
+<div class="py-md text-center">
+<button class="px-6 py-2 rounded-full border border-outline-variant text-on-surface hover:bg-surface-variant font-label-md text-label-md transition-colors">Load More</button>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="bg-surface text-primary font-label-md text-label-md fixed bottom-0 w-full z-50 border-t border-outline-variant shadow-lg md:hidden">
+<div class="flex justify-around items-center h-20 pb-safe px-base">
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary active:scale-95 transition-transform duration-100 p-2" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="home">home</span>
+<span>Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary active:scale-95 transition-transform duration-100 p-2" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="apps">apps</span>
+<span>Apps</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary active:scale-95 transition-transform duration-100 p-2" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="search">search</span>
+<span>Search</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary active:scale-95 transition-transform duration-100 p-2" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="verified">verified</span>
+<span>Licenses</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-4 py-1 active:scale-95 transition-transform duration-100" href="#">
+<span class="material-symbols-outlined mb-1 filled" data-icon="person">person</span>
+<span>Profile</span>
+</a>
+</div>
+</nav>
+</body></html>

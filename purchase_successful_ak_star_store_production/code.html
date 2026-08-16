@@ -1,0 +1,320 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Purchase Confirmation - AK STAR STORE</title>
+<!-- Fonts & Icons -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "on-tertiary": "#ffffff",
+                "secondary-fixed-dim": "#b0c6ff",
+                "surface": "#fbf8ff",
+                "inverse-primary": "#bdc2ff",
+                "on-tertiary-container": "#e17c5a",
+                "on-secondary-fixed": "#001945",
+                "tertiary-fixed": "#ffdbd0",
+                "on-primary-fixed": "#000767",
+                "primary-container": "#1a237e",
+                "tertiary-fixed-dim": "#ffb59d",
+                "surface-container-highest": "#e4e1ea",
+                "on-tertiary-fixed": "#390c00",
+                "error-container": "#ffdad6",
+                "on-primary-fixed-variant": "#343d96",
+                "surface-container": "#efecf5",
+                "tertiary-container": "#5c1800",
+                "background": "#fbf8ff",
+                "surface-container-low": "#f5f2fb",
+                "surface-container-lowest": "#ffffff",
+                "outline": "#767683",
+                "on-secondary-fixed-variant": "#00429b",
+                "surface-bright": "#fbf8ff",
+                "secondary-fixed": "#d9e2ff",
+                "secondary-container": "#0f6df3",
+                "on-primary-container": "#8690ee",
+                "secondary": "#0056c5",
+                "on-surface-variant": "#454652",
+                "on-background": "#1b1b21",
+                "on-tertiary-fixed-variant": "#7b2e12",
+                "error": "#ba1a1a",
+                "surface-variant": "#e4e1ea",
+                "on-secondary": "#ffffff",
+                "inverse-on-surface": "#f2eff8",
+                "on-error-container": "#93000a",
+                "primary": "#000666",
+                "surface-container-high": "#eae7ef",
+                "on-primary": "#ffffff",
+                "surface-dim": "#dbd9e1",
+                "primary-fixed": "#e0e0ff",
+                "on-error": "#ffffff",
+                "on-surface": "#1b1b21",
+                "tertiary": "#380b00",
+                "primary-fixed-dim": "#bdc2ff",
+                "inverse-surface": "#303036",
+                "surface-tint": "#4c56af",
+                "on-secondary-container": "#fefcff",
+                "outline-variant": "#c6c5d4"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+        },
+        "spacing": {
+                "base": "4px",
+                "margin-mobile": "16px",
+                "sm": "8px",
+                "md": "16px",
+                "xl": "32px",
+                "margin-desktop": "64px",
+                "xs": "4px",
+                "lg": "24px",
+                "gutter": "16px"
+        },
+        "fontFamily": {
+                "price-display": [
+                        "Inter"
+                ],
+                "body-md": [
+                        "Inter"
+                ],
+                "display-lg": [
+                        "Inter"
+                ],
+                "body-lg": [
+                        "Inter"
+                ],
+                "headline-sm": [
+                        "Inter"
+                ],
+                "headline-md": [
+                        "Inter"
+                ],
+                "label-md": [
+                        "Inter"
+                ]
+        },
+        "fontSize": {
+                "price-display": [
+                        "22px",
+                        {
+                                "lineHeight": "28px",
+                                "fontWeight": "700"
+                        }
+                ],
+                "body-md": [
+                        "14px",
+                        {
+                                "lineHeight": "20px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "display-lg": [
+                        "32px",
+                        {
+                                "lineHeight": "40px",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "700"
+                        }
+                ],
+                "body-lg": [
+                        "16px",
+                        {
+                                "lineHeight": "24px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "headline-sm": [
+                        "20px",
+                        {
+                                "lineHeight": "28px",
+                                "fontWeight": "600"
+                        }
+                ],
+                "headline-md": [
+                        "24px",
+                        {
+                                "lineHeight": "32px",
+                                "letterSpacing": "-0.01em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "label-md": [
+                        "12px",
+                        {
+                                "lineHeight": "16px",
+                                "letterSpacing": "0.05em",
+                                "fontWeight": "600"
+                        }
+                ]
+        }
+},
+    },
+  }
+</script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .icon-fill {
+            font-variation-settings: 'FILL' 1;
+        }
+        
+        @keyframes popIn {
+            0% { transform: scale(0.8); opacity: 0; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+        
+        .success-verifying {
+            display: none;
+        }
+        .success-verified {
+            display: flex;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background min-h-screen antialiased flex flex-col font-body-md selection:bg-secondary-fixed selection:text-on-secondary-fixed">
+<!-- TopAppBar Shared Component -->
+<header class="fixed top-0 w-full z-50 bg-surface border-b border-outline-variant transition-colors duration-200">
+<div class="flex items-center justify-between px-margin-mobile md:px-margin-desktop h-16 w-full max-w-[1280px] mx-auto">
+<a href="/" class="p-2 -ml-2 rounded-full hover:bg-surface-container-high transition-colors text-primary active:scale-95 flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl">storefront</span>
+</a>
+<h1 class="font-headline-md text-headline-md font-bold text-primary absolute left-1/2 transform -translate-x-1/2 tracking-tight">
+                AK STAR STORE
+            </h1>
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary border border-outline-variant/50 overflow-hidden shadow-sm">
+<span class="material-symbols-outlined text-xl">person</span>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 pt-24 pb-safe px-margin-mobile md:px-margin-desktop max-w-[1280px] mx-auto w-full flex flex-col items-center justify-center pb-20">
+<div class="w-full max-w-md flex flex-col items-center space-y-lg">
+<!-- Success Visual -->
+<div class="flex flex-col items-center space-y-sm text-center animate-[popIn_0.5s_ease-out]">
+<div class="w-20 h-20 rounded-full bg-[#10b981]/10 flex items-center justify-center mb-2">
+<span class="material-symbols-outlined icon-fill text-[48px]" style="color: #10b981;">check_circle</span>
+</div>
+<h2 class="font-display-lg text-display-lg text-primary tracking-tight">Payment Successful</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Your transaction has been securely processed.</p>
+</div>
+<!-- Order Details Card -->
+<div class="w-full bg-surface-container rounded-xl p-md border border-outline-variant/30 flex flex-col space-y-sm shadow-[0_4px_20px_rgba(26,35,126,0.05)]">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2 border-b border-outline-variant/50 pb-2">Order Summary</h3>
+<div class="flex justify-between items-center py-1">
+<span class="font-body-md text-body-md text-on-surface-variant">Order ID</span>
+<span class="font-body-md text-body-md font-semibold text-on-surface">AKS-20231024-8891</span>
+</div>
+<div class="flex justify-between items-center py-1">
+<span class="font-body-md text-body-md text-on-surface-variant">Date</span>
+<span class="font-body-md text-body-md font-semibold text-on-surface">Oct 24, 2023</span>
+</div>
+<div class="flex justify-between items-center py-1 mt-2 pt-2 border-t border-outline-variant/30">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Total Paid</span>
+<span class="font-price-display text-price-display text-primary">$49.99</span>
+</div>
+</div>
+<!-- License Activation Section -->
+<div class="w-full bg-surface-bright rounded-xl p-md border border-secondary/20 shadow-[0_4px_20px_rgba(41,121,255,0.08)] relative overflow-hidden">
+<!-- Decorative glow -->
+<div class="absolute top-0 right-0 w-32 h-32 bg-secondary/10 rounded-full blur-2xl -mr-16 -mt-16 pointer-events-none"></div>
+<div class="flex items-center justify-between mb-md">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary">vpn_key</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">License Activation</h3>
+</div>
+<span class="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-semibold bg-[#10b981]/10 text-[#10b981] border border-[#10b981]/20">
+                    Active
+                </span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-3">Your unique activation key has been generated.</p>
+<div class="bg-inverse-surface rounded-lg p-3 flex justify-between items-center group transition-all hover:ring-2 hover:ring-secondary/50">
+<code class="font-body-lg text-body-lg text-inverse-on-surface font-bold tracking-widest select-all" id="activation-key">AKSTAR-A7X9-B4M2-V8Q1</code>
+<button aria-label="Copy Key" class="p-2 rounded-md hover:bg-surface-variant/20 text-inverse-on-surface transition-colors active:scale-95 flex items-center justify-center relative" onclick="copyKey()">
+<span class="material-symbols-outlined text-sm" id="copy-icon">content_copy</span>
+<span class="absolute -top-8 bg-surface text-on-surface text-xs py-1 px-2 rounded opacity-0 transition-opacity whitespace-nowrap pointer-events-none shadow-sm font-label-md" id="copy-tooltip">Copied!</span>
+</button>
+</div>
+</div>
+<!-- Next Steps Actions -->
+<div class="w-full flex flex-col space-y-3 pt-4">
+<button class="w-full bg-primary text-on-primary py-3 px-6 rounded-full font-label-md text-label-md flex items-center justify-center gap-2 hover:bg-primary-container transition-colors active:scale-[0.98] shadow-sm">
+<span class="material-symbols-outlined text-lg">download</span>
+                    Download App
+                </button>
+<a href="/my-licenses" class="w-full bg-transparent border border-primary text-primary py-3 px-6 rounded-full font-label-md text-label-md flex items-center justify-center gap-2 hover:bg-primary/5 transition-colors active:scale-[0.98]">
+<span class="material-symbols-outlined text-lg">list_alt</span>
+View All Licenses
+</a>
+</div>
+</div>
+</main>
+<script>
+        function copyKey() {
+            const keyText = document.getElementById('activation-key').innerText;
+            navigator.clipboard.writeText(keyText).then(() => {
+                const icon = document.getElementById('copy-icon');
+                const tooltip = document.getElementById('copy-tooltip');
+                
+                icon.innerText = 'check';
+                tooltip.style.opacity = '1';
+                
+                setTimeout(() => {
+                    icon.innerText = 'content_copy';
+                    tooltip.style.opacity = '0';
+                }, 2000);
+            });
+        }
+        
+        // Zero-trust simulation
+        /*
+        document.addEventListener('DOMContentLoaded', () => {
+            // Verify payment with backend before showing success state
+            fetch('/api/verify-payment', { method: 'POST', body: JSON.stringify({ orderId: 'AKS-20231024-8891' }) })
+                .then(response => response.json())
+                .then(data => {
+                    if(data.verified) {
+                        // Show success content
+                    }
+                });
+        });
+        */
+    </script>
+
+
+<nav class="fixed bottom-0 w-full bg-surface border-t border-outline-variant pb-safe z-50">
+<div class="flex justify-around items-center h-16 max-w-md mx-auto">
+<a href="/" class="flex flex-col items-center gap-1 text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">home</span>
+<span class="text-xs font-label-md">Home</span>
+</a>
+<a href="/shop" class="flex flex-col items-center gap-1 text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="text-xs font-label-md">Shop</span>
+</a>
+<a href="/my-licenses" class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined icon-fill">vpn_key</span>
+<span class="text-xs font-label-md">Licenses</span>
+</a>
+<a href="/profile" class="flex flex-col items-center gap-1 text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">person</span>
+<span class="text-xs font-label-md">Profile</span>
+</a>
+</div>
+</nav></body></html>

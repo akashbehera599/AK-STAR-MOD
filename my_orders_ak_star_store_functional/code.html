@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AK STAR STORE - My Orders</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error-container": "#93000a",
+                        "on-secondary-container": "#fefcff",
+                        "inverse-on-surface": "#f2eff8",
+                        "on-secondary": "#ffffff",
+                        "surface-variant": "#e4e1ea",
+                        "on-surface-variant": "#454652",
+                        "on-primary-fixed": "#000767",
+                        "primary-fixed": "#e0e0ff",
+                        "tertiary-fixed": "#ffdbd0",
+                        "surface-container-high": "#eae7ef",
+                        "surface-container-highest": "#e4e1ea",
+                        "surface-tint": "#4c56af",
+                        "on-primary-container": "#8690ee",
+                        "on-tertiary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "on-primary-fixed-variant": "#343d96",
+                        "primary-fixed-dim": "#bdc2ff",
+                        "inverse-surface": "#303036",
+                        "on-background": "#1b1b21",
+                        "primary": "#000666",
+                        "surface-bright": "#fbf8ff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#1b1b21",
+                        "outline-variant": "#c6c5d4",
+                        "error": "#ba1a1a",
+                        "secondary-fixed-dim": "#b0c6ff",
+                        "tertiary": "#380b00",
+                        "on-secondary-fixed": "#001945",
+                        "on-secondary-fixed-variant": "#00429b",
+                        "outline": "#767683",
+                        "tertiary-fixed-dim": "#ffb59d",
+                        "inverse-primary": "#bdc2ff",
+                        "primary-container": "#1a237e",
+                        "surface-dim": "#dbd9e1",
+                        "surface-container-low": "#f5f2fb",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed": "#390c00",
+                        "surface-container": "#efecf5",
+                        "error-container": "#ffdad6",
+                        "surface": "#fbf8ff",
+                        "secondary": "#0056c5",
+                        "secondary-container": "#0f6df3",
+                        "secondary-fixed": "#d9e2ff",
+                        "background": "#fbf8ff",
+                        "on-tertiary-fixed-variant": "#7b2e12",
+                        "tertiary-container": "#5c1800",
+                        "on-tertiary-container": "#e17c5a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "32px",
+                        "margin-mobile": "16px",
+                        "sm": "8px",
+                        "md": "16px",
+                        "base": "4px",
+                        "margin-desktop": "64px",
+                        "gutter": "16px",
+                        "xs": "4px",
+                        "lg": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-sm": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "label-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "price-display": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "price-display": ["22px", { "lineHeight": "28px", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        .pb-safe {
+            padding-bottom: env(safe-area-inset-bottom, 20px);
+        }
+        /* Custom scrollbar for horizontal scrolling tabs */
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col font-body-md">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface-dim docked full-width top-0 sticky z-50 shadow-sm border-b border-outline-variant dark:border-outline">
+<div class="flex items-center justify-between px-margin-mobile h-16 w-full max-w-7xl mx-auto">
+<button class="text-primary dark:text-primary-fixed-dim hover:bg-surface-container-low transition-colors active:scale-95 duration-100 p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="font-display-lg text-display-lg font-bold text-primary dark:text-primary-fixed-dim tracking-tight">AK STAR STORE</h1>
+<button class="text-primary dark:text-primary-fixed-dim hover:bg-surface-container-low transition-colors active:scale-95 duration-100 p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="dark_mode">dark_mode</span>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow w-full max-w-7xl mx-auto px-margin-mobile py-lg pb-32">
+<div class="flex items-center justify-between mb-lg">
+<h2 class="font-headline-md text-headline-md text-on-background">My Orders</h2>
+</div>
+<!-- Filter Tabs -->
+<div class="flex gap-sm overflow-x-auto hide-scrollbar mb-lg pb-2">
+<button class="px-md py-sm rounded-full bg-primary text-on-primary font-label-md text-label-md whitespace-nowrap active:scale-95 transition-transform">Active Orders</button>
+<button class="px-md py-sm rounded-full border border-outline text-on-surface-variant font-label-md text-label-md whitespace-nowrap active:scale-95 transition-transform hover:bg-surface-container-low">Pending</button>
+<button class="px-md py-sm rounded-full border border-outline text-on-surface-variant font-label-md text-label-md whitespace-nowrap active:scale-95 transition-transform hover:bg-surface-container-low">Completed</button>
+</div>
+<!-- Orders Grid (Bento style on desktop) -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-md">
+<!-- Order Card 1: Active -->
+<div class="bg-surface-container-lowest rounded-xl p-md border border-outline-variant shadow-[0_4px_20px_rgba(26,35,126,0.05)] hover:border-secondary hover:shadow-[0_8px_30px_rgba(26,35,126,0.1)] transition-all flex flex-col gap-md relative overflow-hidden group">
+<!-- Status Accent Line -->
+<div class="absolute top-0 left-0 w-full h-1 bg-green-500"></div>
+<div class="flex justify-between items-start">
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant mb-xs">#AK-2026-000001</p>
+<h3 class="font-headline-sm text-headline-sm text-on-background">Pro Video Editor</h3>
+</div>
+<span class="bg-green-100 text-green-800 font-label-md text-label-md px-2 py-1 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">check_circle</span> APPROVED
+                    </span>
+</div>
+<div class="grid grid-cols-2 gap-sm bg-surface-container-low p-sm rounded-lg">
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant">Plan</p>
+<p class="font-body-md text-body-md font-semibold">1 Year Premium</p>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant">Date</p>
+<p class="font-body-md text-body-md font-semibold">Oct 24, 2023</p>
+</div>
+</div>
+<div class="flex justify-between items-end mt-auto pt-2">
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant mb-1">Status</p>
+<p class="font-body-md text-body-md font-semibold text-primary">PAID</p>
+</div>
+<div class="text-right">
+<p class="font-label-md text-label-md text-on-surface-variant mb-1">Total</p>
+<p class="font-price-display text-price-display text-primary">₹ 1,499</p>
+</div>
+</div>
+<button class="w-full mt-2 py-2 border border-outline text-on-surface-variant font-label-md text-label-md rounded-lg hover:bg-surface-container-low hover:text-primary transition-colors active:scale-[0.98]">
+                    View Details
+                </button>
+</div>
+<!-- Order Card 2: Pending -->
+<div class="bg-surface-container-lowest rounded-xl p-md border border-outline-variant shadow-[0_4px_20px_rgba(26,35,126,0.05)] hover:border-secondary hover:shadow-[0_8px_30px_rgba(26,35,126,0.1)] transition-all flex flex-col gap-md relative overflow-hidden group">
+<div class="absolute top-0 left-0 w-full h-1 bg-amber-500"></div>
+<div class="flex justify-between items-start">
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant mb-xs">#AK-2026-000002</p>
+<h3 class="font-headline-sm text-headline-sm text-on-background">Cloud Sync Pro</h3>
+</div>
+<span class="bg-amber-100 text-amber-800 font-label-md text-label-md px-2 py-1 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">pending</span> PENDING
+                    </span>
+</div>
+<div class="grid grid-cols-2 gap-sm bg-surface-container-low p-sm rounded-lg">
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant">Plan</p>
+<p class="font-body-md text-body-md font-semibold">Lifetime Access</p>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant">Date</p>
+<p class="font-body-md text-body-md font-semibold">Oct 26, 2023</p>
+</div>
+</div>
+<div class="flex justify-between items-end mt-auto pt-2">
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant mb-1">Status</p>
+<p class="font-body-md text-body-md font-semibold text-amber-600">PENDING</p>
+</div>
+<div class="text-right">
+<p class="font-label-md text-label-md text-on-surface-variant mb-1">Total</p>
+<p class="font-price-display text-price-display text-primary">₹ 4,999</p>
+</div>
+</div>
+<button class="w-full mt-2 py-2 border border-outline text-on-surface-variant font-label-md text-label-md rounded-lg hover:bg-surface-container-low hover:text-primary transition-colors active:scale-[0.98]">
+                    View Details
+                </button>
+</div>
+<!-- Empty State Example (Hidden by default, shown via JS if empty) -->
+<div class="hidden col-span-full flex-col items-center justify-center py-xl text-center bg-surface-container-low rounded-xl border border-dashed border-outline-variant" id="empty-state">
+<span class="material-symbols-outlined text-4xl text-outline mb-sm" style="font-variation-settings: 'FILL' 0;">inbox</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-xs">No orders yet.</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md max-w-xs">Looks like you haven't made any purchases. Explore our store to find premium apps.</p>
+<button class="bg-secondary-container text-on-secondary-container font-label-md text-label-md px-lg py-sm rounded-lg active:scale-95 transition-transform hover:bg-secondary hover:text-on-secondary">
+                    Browse Apps
+                </button>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 rounded-t-xl border-t border-outline-variant dark:border-outline bg-surface dark:bg-surface-container-lowest shadow-[0_-4px_20px_rgba(26,35,126,0.05)] md:hidden">
+<div class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-2 pb-safe bg-surface">
+<!-- Home -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 duration-150 p-2" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="home">home</span>
+<span class="font-label-md text-label-md">Home</span>
+</a>
+<!-- Apps -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 duration-150 p-2" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="apps">apps</span>
+<span class="font-label-md text-label-md">Apps</span>
+</a>
+<!-- Search -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 duration-150 p-2" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="search">search</span>
+<span class="font-label-md text-label-md">Search</span>
+</a>
+<!-- Licenses -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 duration-150 p-2" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="vpn_key">vpn_key</span>
+<span class="font-label-md text-label-md">Licenses</span>
+</a>
+<!-- Profile (Active Semantic Match for 'My Orders') -->
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-4 py-1 font-bold active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="person" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-label-md text-label-md">Profile</span>
+</a>
+</div>
+</nav>
+<!-- Desktop Navigation Cluster (Visible only on md+) -->
+<nav class="hidden md:flex fixed top-0 right-0 h-16 items-center px-margin-desktop z-50 pointer-events-none w-full max-w-7xl mx-auto justify-end">
+<div class="pointer-events-auto flex items-center gap-md mr-12 bg-surface/80 backdrop-blur-md px-4 py-2 rounded-full border border-outline-variant shadow-sm">
+<a class="text-on-surface-variant font-label-md text-label-md hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-on-surface-variant font-label-md text-label-md hover:text-primary transition-colors" href="#">Apps</a>
+<a class="text-on-surface-variant font-label-md text-label-md hover:text-primary transition-colors" href="#">Search</a>
+<a class="text-on-surface-variant font-label-md text-label-md hover:text-primary transition-colors" href="#">Licenses</a>
+<a class="text-secondary font-label-md text-label-md font-bold underline underline-offset-4 decoration-2" href="#">Profile</a>
+</div>
+</nav>
+<script>
+        // Simple filter interaction logic
+        document.addEventListener('DOMContentLoaded', () => {
+            const filterButtons = document.querySelectorAll('.overflow-x-auto button');
+            
+            filterButtons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // Reset all
+                    filterButtons.forEach(b => {
+                        b.className = 'px-md py-sm rounded-full border border-outline text-on-surface-variant font-label-md text-label-md whitespace-nowrap active:scale-95 transition-transform hover:bg-surface-container-low';
+                    });
+                    // Set active
+                    btn.className = 'px-md py-sm rounded-full bg-primary text-on-primary font-label-md text-label-md whitespace-nowrap active:scale-95 transition-transform';
+                    
+                    // In a real app, this would trigger a Firebase query re-fetch
+                    console.log(`Filtering by: ${btn.textContent}`);
+                });
+            });
+        });
+    </script>
+</body></html>

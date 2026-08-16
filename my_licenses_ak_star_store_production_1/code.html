@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>My Licenses - AK STAR STORE</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Theme Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error-container": "#ffdad6",
+                        "surface-variant": "#e4e1ea",
+                        "tertiary-fixed": "#ffdbd0",
+                        "secondary-container": "#0f6df3",
+                        "tertiary": "#380b00",
+                        "surface-container-high": "#eae7ef",
+                        "inverse-primary": "#bdc2ff",
+                        "on-secondary": "#ffffff",
+                        "surface-container": "#efecf5",
+                        "secondary": "#0056c5",
+                        "surface-bright": "#fbf8ff",
+                        "surface-dim": "#dbd9e1",
+                        "on-secondary-container": "#fefcff",
+                        "on-surface": "#1b1b21",
+                        "outline": "#767683",
+                        "surface": "#fbf8ff",
+                        "on-background": "#1b1b21",
+                        "background": "#fbf8ff",
+                        "primary": "#000666",
+                        "on-tertiary-fixed-variant": "#7b2e12",
+                        "inverse-surface": "#303036",
+                        "on-secondary-fixed": "#001945",
+                        "on-secondary-fixed-variant": "#00429b",
+                        "on-primary": "#ffffff",
+                        "primary-fixed": "#e0e0ff",
+                        "secondary-fixed": "#d9e2ff",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-highest": "#e4e1ea",
+                        "primary-fixed-dim": "#bdc2ff",
+                        "surface-tint": "#4c56af",
+                        "error": "#ba1a1a",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-container": "#e17c5a",
+                        "tertiary-fixed-dim": "#ffb59d",
+                        "on-tertiary-fixed": "#390c00",
+                        "on-surface-variant": "#454652",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-low": "#f5f2fb",
+                        "on-error": "#ffffff",
+                        "on-primary-container": "#8690ee",
+                        "inverse-on-surface": "#f2eff8",
+                        "primary-container": "#1a237e",
+                        "on-primary-fixed-variant": "#343d96",
+                        "secondary-fixed-dim": "#b0c6ff",
+                        "on-primary-fixed": "#000767",
+                        "outline-variant": "#c6c5d4",
+                        "tertiary-container": "#5c1800"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "32px",
+                        "gutter": "16px",
+                        "base": "4px",
+                        "sm": "8px",
+                        "xs": "4px",
+                        "margin-mobile": "16px",
+                        "md": "16px",
+                        "margin-desktop": "64px",
+                        "lg": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-sm": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "label-md": ["Inter"],
+                        "price-display": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "price-display": ["22px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Mobile safe area padding for bottom nav */
+        .pb-safe { padding-bottom: env(safe-area-inset-bottom, 16px); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased font-body-md min-h-screen flex flex-col pb-24">
+<!-- Shared Component: TopAppBar -->
+<header class="bg-surface dark:bg-surface-dim text-primary dark:text-primary-fixed-dim font-headline-md text-headline-md docked full-width top-0 sticky z-50 border-b border-outline-variant dark:border-outline shadow-sm flex items-center justify-between px-margin-mobile h-16 w-full max-w-7xl mx-auto hover:bg-surface-container-low transition-colors active:scale-95 duration-100">
+<button class="p-2 -ml-2 rounded-full hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<span class="font-display-lg text-display-lg font-bold text-primary dark:text-primary-fixed-dim tracking-tight">AK STAR STORE</span>
+<button class="p-2 -mr-2 rounded-full hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined">dark_mode</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 w-full max-w-md mx-auto pt-6 px-margin-mobile">
+<div class="mb-6">
+<h1 class="font-display-lg text-display-lg text-on-surface mb-1">My Licenses</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Manage your digital vault and active subscriptions.</p>
+</div>
+<!-- Segmented Control (Tabs) -->
+<div class="flex p-1 bg-surface-container-high rounded-lg mb-8 shadow-inner">
+<button class="flex-1 py-2 text-center rounded-md font-label-md text-label-md bg-surface-container-lowest text-primary shadow-sm transition-all">Active</button>
+<button class="flex-1 py-2 text-center rounded-md font-label-md text-label-md text-on-surface-variant hover:text-primary transition-all">Expired</button>
+<button class="flex-1 py-2 text-center rounded-md font-label-md text-label-md text-on-surface-variant hover:text-primary transition-all">Pending</button>
+</div>
+<!-- License List Container (Data Binding Placeholder) -->
+<div class="flex flex-col gap-4" data-schema="{{DATA:DOCUMENT:DOCUMENT_74}}">
+<!-- Card 1: Active License -->
+<article class="bg-surface-container-lowest rounded-xl border border-outline-variant p-4 shadow-[0_4px_20px_rgba(26,35,126,0.05)] hover:shadow-md hover:border-secondary transition-all">
+<header class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-lg bg-surface-container-low overflow-hidden flex items-center justify-center border border-surface-variant">
+<img class="w-full h-full object-cover" data-alt="A clean, minimalist 3D app icon design representing a secure network utility. Deep midnight blues and pristine whites with an electric blue accent. High resolution, modern corporate aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdGRcWQTn6wZnjjLJFqK7bu2Sqe8-9bDi0s3T2Xskcl8mNLUiMi-cUUY5CZGYPaffZm5a0-Mzm5U1UgsOpFiJnOKwqj9SbX6BFy1yjlJtskA_sNrjIl4TUiU8TVs3ta4quShUAl8MWxypKUYG7YhGDPBh7w9-vWlXM6ifevQdCcHIYEB2KgOyilYtcOF449VtpkjF-i_bGEVDY4MoeSjsu4yG2DvKpE1-9PdLlRI1F7knxPwqryqIPOA"/>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface leading-tight">NetShield Pro</h2>
+<p class="font-label-md text-label-md text-on-surface-variant">v2.4.1</p>
+</div>
+</div>
+<span class="bg-secondary-container text-on-secondary-container font-label-md text-label-md px-3 py-1 rounded-full uppercase tracking-wider">Active</span>
+</header>
+<div class="grid grid-cols-2 gap-y-3 mb-5">
+<div>
+<p class="font-label-md text-label-md text-outline mb-1 uppercase">Plan</p>
+<p class="font-body-md text-body-md text-on-surface font-medium">1 Year Premium</p>
+</div>
+<div>
+<p class="font-label-md text-label-md text-outline mb-1 uppercase">Expiry</p>
+<p class="font-body-md text-body-md text-on-surface font-medium">Oct 24, 2024</p>
+</div>
+</div>
+<button class="w-full bg-secondary text-on-secondary font-label-md text-label-md py-3 rounded-lg flex items-center justify-center gap-2 hover:bg-primary transition-colors active:scale-95">
+<span class="material-symbols-outlined text-[18px]">download</span>
+                    Download APK
+                </button>
+</article>
+<!-- Card 2: Expired License -->
+<article class="bg-surface-container-low opacity-75 rounded-xl border border-outline-variant p-4 shadow-[0_4px_20px_rgba(26,35,126,0.02)]">
+<header class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-lg bg-surface-variant overflow-hidden flex items-center justify-center grayscale">
+<img class="w-full h-full object-cover" data-alt="A clean, minimalist 3D app icon design for a data recovery tool. Muted dark tones with a subtle amber warning accent. High resolution, modern corporate aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAAqBWNs043DWmEpTcN86NdB-DtFvYeYpNdmee6UU2yIv1M249H6atzCMZhRAmLCrq-QqlHnX8U3rhKP30JZL9dbPk-kkfhbKJvyABtZwAz1RKy80Cm5p0k09zfYPSkb6AOb_6rzoodV7xd75veurF3cTYIxJQ4rdSLZjAhz_Tc-QPdQaonCyaqiNBHpdTQ0Q7ZN03ZEY2wUUKe_SDOPHEFRMTPE3JiVFqHuAkHbN0BqrD98xS8V9-ag"/>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface leading-tight text-on-surface-variant">DataRescue X</h2>
+<p class="font-label-md text-label-md text-on-surface-variant">v1.0.5</p>
+</div>
+</div>
+<span class="bg-error-container text-on-error-container font-label-md text-label-md px-3 py-1 rounded-full uppercase tracking-wider">Expired</span>
+</header>
+<div class="grid grid-cols-2 gap-y-3 mb-5">
+<div>
+<p class="font-label-md text-label-md text-outline mb-1 uppercase">Plan</p>
+<p class="font-body-md text-body-md text-on-surface-variant font-medium">6 Months Basic</p>
+</div>
+<div>
+<p class="font-label-md text-label-md text-outline mb-1 uppercase">Expiry</p>
+<p class="font-body-md text-body-md text-on-surface-variant font-medium">Jan 12, 2024</p>
+</div>
+</div>
+<button class="w-full border-2 border-primary text-primary font-label-md text-label-md py-2.5 rounded-lg flex items-center justify-center gap-2 hover:bg-primary-fixed transition-colors active:scale-95">
+<span class="material-symbols-outlined text-[18px]">autorenew</span>
+                    Renew License
+                </button>
+</article>
+<!-- Card 3: Pending License -->
+<article class="bg-surface-container-lowest rounded-xl border-2 border-primary-fixed border-dashed p-4 shadow-[0_4px_20px_rgba(26,35,126,0.05)]">
+<header class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-lg bg-surface-container-low overflow-hidden flex items-center justify-center border border-surface-variant">
+<img class="w-full h-full object-cover opacity-80" data-alt="A clean, minimalist 3D app icon design for an analytics dashboard. Deep midnight blues and crisp whites. High resolution, modern corporate aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLZSYb_FrKugjmuK7pqWaTaijBKH_M1Zd-Qaci-k1sOZzlfDL82d0iXLj1Xs3rYI9DIoJpjJmA1j_1vnQsw1s-lBXJEnBvD1ZxizrrLqiqDX3g9zvT5zfQtqSQVnVFwDLn1NojDP9n8t5BdNt3Gfp3KQS7PSRnvMM4VmYsSc1aaJBRBBDmTqAvfPedCN-jaPgekXDx6zvku9hJerRKw6B1J_IciPXBBFyGKYWbPxP4tqOBc4LK6Y-jaw"/>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface leading-tight">Analytics Pro</h2>
+<p class="font-label-md text-label-md text-on-surface-variant">v3.0.0</p>
+</div>
+</div>
+<span class="border border-primary text-primary font-label-md text-label-md px-3 py-1 rounded-full uppercase tracking-wider">Pending</span>
+</header>
+<div class="grid grid-cols-2 gap-y-3 mb-5">
+<div>
+<p class="font-label-md text-label-md text-outline mb-1 uppercase">Plan</p>
+<p class="font-body-md text-body-md text-on-surface font-medium">Lifetime</p>
+</div>
+<div>
+<p class="font-label-md text-label-md text-outline mb-1 uppercase">Status</p>
+<p class="font-body-md text-body-md text-on-surface font-medium">Awaiting Payment</p>
+</div>
+</div>
+<div class="w-full bg-surface-container-highest text-on-surface-variant font-label-md text-label-md py-3 rounded-lg flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[18px] animate-spin">hourglass_empty</span>
+                    Processing
+                </div>
+</article>
+</div>
+</main>
+<!-- Shared Component: BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-2 pb-safe bg-surface dark:bg-surface-container-lowest border-t border-outline-variant dark:border-outline shadow-[0_-4px_20px_rgba(26,35,126,0.05)] z-50 md:hidden">
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 duration-150 group">
+<span class="material-symbols-outlined mb-1 group-hover:bg-surface-container-highest rounded-full px-4 py-1 transition-colors">home</span>
+<span class="font-label-md text-label-md">Home</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 duration-150 group">
+<span class="material-symbols-outlined mb-1 group-hover:bg-surface-container-highest rounded-full px-4 py-1 transition-colors">apps</span>
+<span class="font-label-md text-label-md">Apps</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 duration-150 group">
+<span class="material-symbols-outlined mb-1 group-hover:bg-surface-container-highest rounded-full px-4 py-1 transition-colors">search</span>
+<span class="font-label-md text-label-md">Search</span>
+</button>
+<!-- Active Tab: Licenses -->
+<button class="flex flex-col items-center justify-center text-primary dark:text-primary-fixed-dim transition-all active:scale-90 duration-150 group">
+<div class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-4 py-1 font-bold mb-1 shadow-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">vpn_key</span>
+</div>
+<span class="font-label-md text-label-md font-bold">Licenses</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 duration-150 group">
+<span class="material-symbols-outlined mb-1 group-hover:bg-surface-container-highest rounded-full px-4 py-1 transition-colors">person</span>
+<span class="font-label-md text-label-md">Profile</span>
+</button>
+</nav>
+</body></html>
