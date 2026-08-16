@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AK STAR STORE - App Details</title>
+<!-- Fonts & Icons -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error": "#ffffff",
+                        "surface-container-low": "#f5f2fb",
+                        "outline": "#767683",
+                        "tertiary-container": "#5c1800",
+                        "on-primary-fixed-variant": "#343d96",
+                        "tertiary": "#380b00",
+                        "secondary-container": "#0f6df3",
+                        "on-primary-fixed": "#000767",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-highest": "#e4e1ea",
+                        "outline-variant": "#c6c5d4",
+                        "secondary-fixed": "#d9e2ff",
+                        "error": "#ba1a1a",
+                        "background": "#fbf8ff",
+                        "surface-bright": "#fbf8ff",
+                        "surface-dim": "#dbd9e1",
+                        "on-tertiary-fixed": "#390c00",
+                        "error-container": "#ffdad6",
+                        "surface-container-high": "#eae7ef",
+                        "inverse-on-surface": "#f2eff8",
+                        "on-tertiary-fixed-variant": "#7b2e12",
+                        "secondary-fixed-dim": "#b0c6ff",
+                        "on-error-container": "#93000a",
+                        "inverse-surface": "#303036",
+                        "primary-fixed": "#e0e0ff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#1b1b21",
+                        "on-background": "#1b1b21",
+                        "primary-container": "#1a237e",
+                        "primary-fixed-dim": "#bdc2ff",
+                        "on-secondary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed-dim": "#ffb59d",
+                        "on-surface-variant": "#454652",
+                        "on-secondary-container": "#fefcff",
+                        "on-secondary-fixed": "#001945",
+                        "tertiary-fixed": "#ffdbd0",
+                        "surface-variant": "#e4e1ea",
+                        "inverse-primary": "#bdc2ff",
+                        "surface-container": "#efecf5",
+                        "surface": "#fbf8ff",
+                        "on-secondary-fixed-variant": "#00429b",
+                        "surface-tint": "#4c56af",
+                        "secondary": "#0056c5",
+                        "on-primary-container": "#8690ee",
+                        "on-tertiary-container": "#e17c5a",
+                        "primary": "#000666"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "sm": "8px",
+                        "base": "4px",
+                        "lg": "24px",
+                        "margin-mobile": "16px",
+                        "gutter": "16px",
+                        "xl": "32px",
+                        "xs": "4px",
+                        "md": "16px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "label-md": ["Inter"],
+                        "price-display": ["Inter"],
+                        "headline-sm": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "display-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "price-display": ["22px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .icon-fill {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        @keyframes pulse-opacity {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+        .animate-pulse-op {
+            animation: pulse-opacity 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased min-h-screen flex flex-col selection:bg-secondary-fixed selection:text-on-secondary-fixed">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface-dim top-0 sticky z-50 shadow-sm border-b border-outline-variant dark:border-outline flex items-center justify-between px-margin-mobile h-16 w-full max-w-7xl mx-auto transition-colors">
+<button class="text-primary dark:text-primary-fixed-dim hover:bg-surface-container-low transition-colors active:scale-95 duration-100 p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="font-display-lg text-display-lg font-bold text-primary dark:text-primary-fixed-dim tracking-tight">
+            AK STAR STORE
+        </h1>
+<button class="text-primary dark:text-primary-fixed-dim hover:bg-surface-container-low transition-colors active:scale-95 duration-100 p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">dark_mode</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow w-full max-w-7xl mx-auto px-margin-mobile pt-lg pb-[100px] flex flex-col gap-lg">
+<!-- App Identity Header -->
+<section class="flex items-start gap-md bg-surface-container-lowest p-md rounded-xl border border-outline-variant shadow-[0_4px_20px_rgba(26,35,126,0.05)]">
+<div class="flex-shrink-0 relative">
+<img class="w-24 h-24 rounded-xl object-cover border border-outline-variant/50 shadow-sm" data-alt="A highly polished, sleek application icon design for a professional video editing software named AK Video Pro. The icon features a modern, abstract geometric play button intersecting with a stylized film strip. The aesthetic is 'Digital Vault', utilizing deep midnight blue and bright electric blue glowing accents against a pristine, high-contrast dark background. The design exudes stability, security, and premium functionality, perfect for a discerning technical audience." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdPszomNEryUK1kXohPM5hnkTzYZgovJcW1enC4GINR3phF7b0Fpfvveo6sgRNmhukMVUhrcTmsfp7ggiRCyplRgx_eUFTVxtkT2pBfjsYrQvOu-wo-Cf31ylnJf7gcKT5pX_8MV9GTDhE5r4BUK9PCTsHdjaiCYYGajNkj2TJAJhYO6l9_q2_dS6UKlFRikotHdTHhlHlm9TJJ_ESWF_y-K0D-gFfyEvbhtRFYjqJ7bBP8CLX4c17TA"/>
+</div>
+<div class="flex flex-col flex-grow justify-center min-h-[96px] py-1">
+<div class="flex justify-between items-start w-full">
+<h2 class="font-headline-md text-headline-md text-on-surface font-bold truncate pr-2">AK Video Pro</h2>
+<!-- PREMIUM Badge -->
+<span class="inline-flex items-center px-2 py-1 rounded-full bg-secondary text-on-secondary font-label-md text-label-md uppercase tracking-wider flex-shrink-0 shadow-sm" id="app-access-badge">
+                        PREMIUM
+                    </span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-xs">Developer Studio</p>
+<div class="flex items-center gap-xs mt-sm">
+<span class="material-symbols-outlined icon-fill text-secondary text-[18px]">star</span>
+<span class="font-label-md text-label-md text-on-surface">4.7</span>
+<span class="font-body-md text-body-md text-outline ml-1">(12.4k reviews)</span>
+</div>
+</div>
+</section>
+<!-- Active License Info (Hidden by default, shown if user has access) -->
+<section class="hidden flex-col gap-sm" id="active-license-section">
+<h3 class="font-label-md text-label-md text-outline uppercase tracking-wider pl-1 mb-xs">YOUR LICENSE</h3>
+<div class="bg-surface-container-lowest p-md rounded-xl border border-outline-variant shadow-sm flex flex-col gap-3">
+<div class="flex justify-between items-center">
+<span class="font-body-md text-on-surface-variant">Status</span>
+<span class="font-label-md text-secondary uppercase bg-secondary/10 px-2 py-1 rounded-md" id="license-status">ACTIVE</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-body-md text-on-surface-variant">Expires</span>
+<span class="font-body-md text-on-surface font-medium" id="license-expiry">Oct 24, 2024</span>
+</div>
+<div class="flex justify-between items-center border-t border-outline-variant/50 pt-3 mt-1">
+<span class="font-body-md text-on-surface-variant">Key</span>
+<div class="flex items-center gap-2">
+<span class="font-mono text-sm text-on-surface bg-surface-container px-2 py-1 rounded tracking-widest" id="license-key">••••-••••-••••</span>
+<button class="text-secondary hover:bg-secondary/10 p-1 rounded transition-colors" id="btn-toggle-key" title="Show/Hide">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+<button class="text-secondary hover:bg-secondary/10 p-1 rounded transition-colors" id="btn-copy-key" title="Copy">
+<span class="material-symbols-outlined text-[18px]">content_copy</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- License Selection Area -->
+<section class="flex flex-col gap-sm" id="purchase-section">
+<h3 class="font-label-md text-label-md text-outline uppercase tracking-wider pl-1 mb-xs">CHOOSE YOUR LICENSE</h3>
+<div class="flex flex-col gap-sm">
+<!-- 30 Days Option -->
+<label class="group relative flex items-center justify-between p-md rounded-xl bg-surface-container-lowest border border-outline-variant cursor-pointer transition-all hover:border-secondary hover:shadow-[0_4px_12px_rgba(0,86,197,0.1)] overflow-hidden">
+<input class="peer sr-only" name="license_duration" type="radio" value="30"/>
+<div class="absolute inset-0 bg-secondary/5 opacity-0 peer-checked:opacity-100 transition-opacity"></div>
+<div class="absolute inset-0 border-2 border-transparent peer-checked:border-secondary rounded-xl transition-colors pointer-events-none"></div>
+<div class="flex flex-col z-10">
+<span class="font-headline-sm text-headline-sm text-on-surface">30 Days</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Short-term access</span>
+</div>
+<div class="flex items-center gap-md z-10">
+<span class="font-price-display text-price-display text-primary">₹199</span>
+<div class="w-6 h-6 rounded-full border-2 border-outline-variant flex items-center justify-center peer-checked:border-secondary peer-checked:bg-secondary transition-colors">
+<span class="material-symbols-outlined text-on-secondary text-[16px] opacity-0 peer-checked:opacity-100 scale-50 peer-checked:scale-100 transition-all">check</span>
+</div>
+</div>
+</label>
+<!-- 90 Days Option -->
+<label class="group relative flex items-center justify-between p-md rounded-xl bg-surface-container-lowest border border-outline-variant cursor-pointer transition-all hover:border-secondary hover:shadow-[0_4px_12px_rgba(0,86,197,0.1)] overflow-hidden">
+<input checked="" class="peer sr-only" name="license_duration" type="radio" value="90"/>
+<div class="absolute inset-0 bg-secondary/5 opacity-0 peer-checked:opacity-100 transition-opacity"></div>
+<div class="absolute inset-0 border-2 border-transparent peer-checked:border-secondary rounded-xl transition-colors pointer-events-none"></div>
+<div class="flex flex-col z-10">
+<span class="font-headline-sm text-headline-sm text-on-surface">90 Days</span>
+<span class="font-body-md text-body-md text-secondary font-medium">Most Popular</span>
+</div>
+<div class="flex items-center gap-md z-10">
+<span class="font-price-display text-price-display text-primary">₹499</span>
+<div class="w-6 h-6 rounded-full border-2 border-outline-variant flex items-center justify-center peer-checked:border-secondary peer-checked:bg-secondary transition-colors">
+<span class="material-symbols-outlined text-on-secondary text-[16px] opacity-0 peer-checked:opacity-100 scale-50 peer-checked:scale-100 transition-all">check</span>
+</div>
+</div>
+</label>
+<!-- 365 Days Option -->
+<label class="group relative flex items-center justify-between p-md rounded-xl bg-surface-container-lowest border border-outline-variant cursor-pointer transition-all hover:border-secondary hover:shadow-[0_4px_12px_rgba(0,86,197,0.1)] overflow-hidden">
+<input class="peer sr-only" name="license_duration" type="radio" value="365"/>
+<div class="absolute inset-0 bg-secondary/5 opacity-0 peer-checked:opacity-100 transition-opacity"></div>
+<div class="absolute inset-0 border-2 border-transparent peer-checked:border-secondary rounded-xl transition-colors pointer-events-none"></div>
+<div class="flex flex-col z-10">
+<span class="font-headline-sm text-headline-sm text-on-surface">365 Days</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Best Value</span>
+</div>
+<div class="flex items-center gap-md z-10">
+<span class="font-price-display text-price-display text-primary">₹1499</span>
+<div class="w-6 h-6 rounded-full border-2 border-outline-variant flex items-center justify-center peer-checked:border-secondary peer-checked:bg-secondary transition-colors">
+<span class="material-symbols-outlined text-on-secondary text-[16px] opacity-0 peer-checked:opacity-100 scale-50 peer-checked:scale-100 transition-all">check</span>
+</div>
+</div>
+</label>
+</div>
+</section>
+<!-- Transactional Actions -->
+<section class="flex flex-col gap-sm mt-md">
+<button class="w-full flex items-center justify-center gap-2 py-3 px-6 rounded-lg bg-primary text-on-primary font-label-md text-label-md tracking-wide uppercase shadow-sm hover:bg-primary/90 active:scale-[0.98] transition-all disabled:opacity-70 disabled:cursor-not-allowed disabled:active:scale-100" id="primary-action-btn">
+<span class="material-symbols-outlined text-[20px] btn-icon">shopping_cart_checkout</span>
+<span class="btn-text">BUY LICENSE</span>
+</button>
+<button class="w-full flex items-center justify-center py-3 px-6 rounded-lg border border-outline text-on-surface font-label-md text-label-md tracking-wide uppercase hover:bg-surface-container-low active:bg-surface-container transition-colors" id="secondary-action-btn">
+                LOGIN
+            </button>
+<div class="text-center mt-2 hidden" id="status-message">
+<span class="font-label-md text-label-md text-on-surface-variant"></span>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="bg-surface dark:bg-surface-container-lowest fixed bottom-0 w-full z-50 rounded-t-xl border-t border-outline-variant dark:border-outline shadow-[0_-4px_20px_rgba(26,35,126,0.05)] fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-2 pb-safe">
+<!-- Home (Inactive) -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 duration-150 w-16 h-14">
+<span class="material-symbols-outlined mb-1">home</span>
+<span class="font-label-md text-label-md text-[10px]">Home</span>
+</button>
+<!-- Apps (Active - Context: Looking at an App Details page) -->
+<button class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-4 py-1 font-bold hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 duration-150 min-w-[64px] h-14">
+<span class="material-symbols-outlined icon-fill mb-1">apps</span>
+<span class="font-label-md text-label-md text-[10px]">Apps</span>
+</button>
+<!-- Search (Inactive) -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 duration-150 w-16 h-14">
+<span class="material-symbols-outlined mb-1">search</span>
+<span class="font-label-md text-label-md text-[10px]">Search</span>
+</button>
+<!-- Licenses (Inactive) -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 duration-150 w-16 h-14">
+<span class="material-symbols-outlined mb-1">vpn_key</span>
+<span class="font-label-md text-label-md text-[10px]">Licenses</span>
+</button>
+<!-- Profile (Inactive) -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 duration-150 w-16 h-14">
+<span class="material-symbols-outlined mb-1">person</span>
+<span class="font-label-md text-label-md text-[10px]">Profile</span>
+</button>
+</nav>
+<!-- Handle safe area inset for modern mobile browsers -->
+<style>
+        .pb-safe { padding-bottom: env(safe-area-inset-bottom, 16px); }
+    </style>
+<!-- APK Logic Mock Scripts -->
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        // --- MOCK STATE ---
+        const MOCK_APP_METADATA = {
+            id: 'app_123',
+            accessType: 'TRIAL_PREMIUM', // FREE, TRIAL, PREMIUM, TRIAL_PREMIUM
+            trialDurationDays: 7,
+            latestVersion: '1.2.4',
+            versionStatus: 'PUBLISHED'
+        };
+        
+        let MOCK_USER_STATE = {
+            isLoggedIn: true,
+            uid: 'user_889',
+            hasActiveTrial: false,
+            licenseStatus: 'NONE', // NONE, ACTIVE, EXPIRED, REVOKED
+            licenseKey: 'AKVP-X9Y2-M4N1-QW8E',
+            expiryDate: null
+        };
+
+        // UI Elements
+        const primaryBtn = document.getElementById('primary-action-btn');
+        const secondaryBtn = document.getElementById('secondary-action-btn');
+        const btnIcon = primaryBtn.querySelector('.btn-icon');
+        const btnText = primaryBtn.querySelector('.btn-text');
+        const purchaseSection = document.getElementById('purchase-section');
+        const activeLicenseSection = document.getElementById('active-license-section');
+        const statusMessage = document.getElementById('status-message');
+        const accessBadge = document.getElementById('app-access-badge');
+        
+        // License display elements
+        const uiLicenseStatus = document.getElementById('license-status');
+        const uiLicenseExpiry = document.getElementById('license-expiry');
+        const uiLicenseKey = document.getElementById('license-key');
+        const btnToggleKey = document.getElementById('btn-toggle-key');
+        const btnCopyKey = document.getElementById('btn-copy-key');
+
+        let keyVisible = false;
+
+        // Initialize UI based on mock state
+        function renderUI() {
+            // Update Badge
+            accessBadge.textContent = MOCK_APP_METADATA.accessType.replace('_', ' ');
+
+            if (!MOCK_USER_STATE.isLoggedIn) {
+                setButtonState('BUY LICENSE', 'shopping_cart_checkout', false);
+                secondaryBtn.textContent = 'LOGIN';
+                secondaryBtn.classList.remove('hidden');
+                purchaseSection.classList.remove('hidden');
+                activeLicenseSection.classList.add('hidden');
+                return;
+            }
+
+            secondaryBtn.classList.add('hidden'); // Hide login if logged in
+
+            // Logic for access types and license states
+            if (MOCK_USER_STATE.licenseStatus === 'ACTIVE') {
+                purchaseSection.classList.add('hidden');
+                activeLicenseSection.classList.remove('hidden');
+                uiLicenseStatus.textContent = 'ACTIVE';
+                uiLicenseStatus.className = 'font-label-md text-secondary uppercase bg-secondary/10 px-2 py-1 rounded-md';
+                uiLicenseExpiry.textContent = MOCK_USER_STATE.expiryDate || 'Lifetime';
+                
+                setButtonState('DOWNLOAD APK', 'download', false);
+                
+            } else if (MOCK_USER_STATE.licenseStatus === 'EXPIRED' || MOCK_USER_STATE.licenseStatus === 'REVOKED') {
+                purchaseSection.classList.remove('hidden');
+                activeLicenseSection.classList.remove('hidden');
+                uiLicenseStatus.textContent = MOCK_USER_STATE.licenseStatus;
+                uiLicenseStatus.className = 'font-label-md text-error uppercase bg-error/10 px-2 py-1 rounded-md';
+                uiLicenseExpiry.textContent = MOCK_USER_STATE.expiryDate || 'Past';
+                
+                setButtonState('RENEW LICENSE', 'autorenew', false);
+                
+            } else {
+                // No active or expired license
+                purchaseSection.classList.remove('hidden');
+                activeLicenseSection.classList.add('hidden');
+
+                if (MOCK_APP_METADATA.accessType === 'FREE') {
+                    purchaseSection.classList.add('hidden');
+                    setButtonState('DOWNLOAD APK', 'download', false);
+                } else if (MOCK_APP_METADATA.accessType === 'TRIAL' || MOCK_APP_METADATA.accessType === 'TRIAL_PREMIUM') {
+                     if (!MOCK_USER_STATE.hasActiveTrial) {
+                         setButtonState('START FREE TRIAL', 'timer', false);
+                     } else {
+                         setButtonState('BUY LICENSE', 'shopping_cart_checkout', false);
+                     }
+                } else {
+                    setButtonState('BUY LICENSE', 'shopping_cart_checkout', false);
+                }
+            }
+        }
+
+        function setButtonState(text, icon, isLoading) {
+            btnText.textContent = text;
+            btnIcon.textContent = isLoading ? 'hourglass_empty' : icon;
+            
+            if (isLoading) {
+                primaryBtn.disabled = true;
+                btnIcon.classList.add('animate-pulse-op');
+            } else {
+                primaryBtn.disabled = false;
+                btnIcon.classList.remove('animate-pulse-op');
+            }
+        }
+
+        function showMessage(msg, isError = false) {
+            statusMessage.classList.remove('hidden');
+            const span = statusMessage.querySelector('span');
+            span.textContent = msg;
+            span.className = `font-label-md text-label-md ${isError ? 'text-error' : 'text-secondary'}`;
+            setTimeout(() => { statusMessage.classList.add('hidden'); }, 3000);
+        }
+
+        // --- ACTIONS ---
+
+        primaryBtn.addEventListener('click', async () => {
+            const action = btnText.textContent.trim();
+
+            if (action === 'DOWNLOAD APK') {
+                setButtonState('CHECKING ACCESS...', 'hourglass_empty', true);
+                
+                // MOCK SERVER CALL: Validate Auth, UID, AppID, License, Version
+                setTimeout(() => {
+                    if (MOCK_APP_METADATA.versionStatus !== 'PUBLISHED') {
+                        setButtonState('RETRY', 'refresh', false);
+                        showMessage('Version not available.', true);
+                        return;
+                    }
+                    
+                    setButtonState('PREPARING DOWNLOAD...', 'hourglass_empty', true);
+                    
+                    setTimeout(() => {
+                        // MOCK secure URL delivery
+                        console.log(`Downloading latest version: ${MOCK_APP_METADATA.latestVersion}`);
+                        setButtonState('DOWNLOAD APK', 'download', false);
+                        showMessage('Download started!');
+                    }, 1500);
+
+                }, 1500);
+
+            } else if (action === 'START FREE TRIAL') {
+                setButtonState('ACTIVATING...', 'hourglass_empty', true);
+                
+                // MOCK Transaction: check existing, calculate expiry, save
+                setTimeout(() => {
+                    MOCK_USER_STATE.hasActiveTrial = true;
+                    MOCK_USER_STATE.licenseStatus = 'ACTIVE';
+                    const expiry = new Date();
+                    expiry.setDate(expiry.getDate() + MOCK_APP_METADATA.trialDurationDays);
+                    MOCK_USER_STATE.expiryDate = expiry.toLocaleDateString();
+                    
+                    renderUI();
+                    showMessage('Trial activated successfully!');
+                }, 1500);
+
+            } else if (action === 'BUY LICENSE' || action === 'RENEW LICENSE') {
+                setButtonState('PROCESSING...', 'hourglass_empty', true);
+                
+                setTimeout(() => {
+                    MOCK_USER_STATE.licenseStatus = 'ACTIVE';
+                    const expiry = new Date();
+                    // Just mocking a 90 day addition
+                    expiry.setDate(expiry.getDate() + 90);
+                    MOCK_USER_STATE.expiryDate = expiry.toLocaleDateString();
+                    
+                    renderUI();
+                    showMessage('Purchase successful!');
+                }, 2000);
+            } else if (action === 'RETRY') {
+                renderUI();
+            }
+        });
+
+        // Key masking logic
+        function updateKeyDisplay() {
+            if (keyVisible) {
+                uiLicenseKey.textContent = MOCK_USER_STATE.licenseKey;
+                btnToggleKey.querySelector('span').textContent = 'visibility_off';
+            } else {
+                uiLicenseKey.textContent = '••••-••••-••••';
+                btnToggleKey.querySelector('span').textContent = 'visibility';
+            }
+        }
+
+        btnToggleKey.addEventListener('click', () => {
+            keyVisible = !keyVisible;
+            updateKeyDisplay();
+        });
+
+        btnCopyKey.addEventListener('click', () => {
+            navigator.clipboard.writeText(MOCK_USER_STATE.licenseKey).then(() => {
+                showMessage('License key copied!');
+            });
+        });
+
+        // Login toggle for testing
+        secondaryBtn.addEventListener('click', () => {
+            MOCK_USER_STATE.isLoggedIn = true;
+            renderUI();
+        });
+
+        // Initial render
+        renderUI();
+    });
+</script>
+</body></html>

@@ -1,0 +1,271 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
+<title>AK STAR STORE - App Details</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error": "#ffffff",
+                        "surface-container-low": "#f5f2fb",
+                        "outline": "#767683",
+                        "tertiary-container": "#5c1800",
+                        "on-primary-fixed-variant": "#343d96",
+                        "tertiary": "#380b00",
+                        "secondary-container": "#0f6df3",
+                        "on-primary-fixed": "#000767",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-highest": "#e4e1ea",
+                        "outline-variant": "#c6c5d4",
+                        "secondary-fixed": "#d9e2ff",
+                        "error": "#ba1a1a",
+                        "background": "#fbf8ff",
+                        "surface-bright": "#fbf8ff",
+                        "surface-dim": "#dbd9e1",
+                        "on-tertiary-fixed": "#390c00",
+                        "error-container": "#ffdad6",
+                        "surface-container-high": "#eae7ef",
+                        "inverse-on-surface": "#f2eff8",
+                        "on-tertiary-fixed-variant": "#7b2e12",
+                        "secondary-fixed-dim": "#b0c6ff",
+                        "on-error-container": "#93000a",
+                        "inverse-surface": "#303036",
+                        "primary-fixed": "#e0e0ff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#1b1b21",
+                        "on-background": "#1b1b21",
+                        "primary-container": "#1a237e",
+                        "primary-fixed-dim": "#bdc2ff",
+                        "on-secondary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed-dim": "#ffb59d",
+                        "on-surface-variant": "#454652",
+                        "on-secondary-container": "#fefcff",
+                        "on-secondary-fixed": "#001945",
+                        "tertiary-fixed": "#ffdbd0",
+                        "surface-variant": "#e4e1ea",
+                        "inverse-primary": "#bdc2ff",
+                        "surface-container": "#efecf5",
+                        "surface": "#fbf8ff",
+                        "on-secondary-fixed-variant": "#00429b",
+                        "surface-tint": "#4c56af",
+                        "secondary": "#0056c5",
+                        "on-primary-container": "#8690ee",
+                        "on-tertiary-container": "#e17c5a",
+                        "primary": "#000666"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "sm": "8px",
+                        "base": "4px",
+                        "lg": "24px",
+                        "margin-mobile": "16px",
+                        "gutter": "16px",
+                        "xl": "32px",
+                        "xs": "4px",
+                        "md": "16px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "label-md": ["Inter"],
+                        "price-display": ["Inter"],
+                        "headline-sm": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "display-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "price-display": ["22px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .pb-safe { padding-bottom: env(safe-area-inset-bottom); }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md min-h-screen flex flex-col pb-24 selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface-dim font-headline-md text-headline-md docked full-width top-0 sticky z-50 border-b border-outline-variant dark:border-outline shadow-sm flex flex-col justify-center px-margin-mobile h-16 w-full max-w-7xl mx-auto hidden md:flex">
+<div class="flex items-center justify-between w-full">
+<div class="flex items-center gap-4">
+<button aria-label="Menu" class="p-2 hover:bg-surface-container-low transition-colors rounded-full active:scale-95 duration-100 flex items-center justify-center text-primary dark:text-primary-fixed-dim">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<span class="font-display-lg text-display-lg font-bold text-primary dark:text-primary-fixed-dim tracking-tight uppercase">AK STAR STORE</span>
+</div>
+<div class="flex items-center gap-4 hidden md:flex">
+<nav class="flex gap-6">
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-low transition-colors px-3 py-2 rounded-md font-label-md text-label-md flex items-center gap-2" href="#"><span class="material-symbols-outlined" data-icon="home">home</span> Home</a>
+<a class="text-secondary dark:text-secondary-fixed-dim hover:bg-surface-container-low transition-colors px-3 py-2 rounded-md font-label-md text-label-md flex items-center gap-2 border-b-2 border-secondary" href="#"><span class="material-symbols-outlined" data-icon="apps">apps</span> Apps</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-low transition-colors px-3 py-2 rounded-md font-label-md text-label-md flex items-center gap-2" href="#"><span class="material-symbols-outlined" data-icon="search">search</span> Search</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-low transition-colors px-3 py-2 rounded-md font-label-md text-label-md flex items-center gap-2" href="#"><span class="material-symbols-outlined" data-icon="vpn_key">vpn_key</span> Licenses</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-low transition-colors px-3 py-2 rounded-md font-label-md text-label-md flex items-center gap-2" href="#"><span class="material-symbols-outlined" data-icon="person">person</span> Profile</a>
+</nav>
+</div>
+<button aria-label="Dark Mode" class="p-2 hover:bg-surface-container-low transition-colors rounded-full active:scale-95 duration-100 flex items-center justify-center text-primary dark:text-primary-fixed-dim">
+<span class="material-symbols-outlined" data-icon="dark_mode">dark_mode</span>
+</button>
+</div>
+</header>
+<!-- Mobile Header (Back Button Context) -->
+<header class="md:hidden flex items-center justify-between px-margin-mobile h-16 border-b border-outline-variant bg-surface sticky top-0 z-40">
+<button aria-label="Back" class="p-2 -ml-2 rounded-full hover:bg-surface-container-low active:scale-95 transition-all flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface">arrow_back</span>
+</button>
+<span class="font-headline-sm text-headline-sm text-on-surface">App Details</span>
+<button aria-label="Share" class="p-2 -mr-2 rounded-full hover:bg-surface-container-low active:scale-95 transition-all flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface">share</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow w-full max-w-3xl mx-auto px-margin-mobile md:px-0 py-lg flex flex-col gap-lg">
+<!-- App Header Section -->
+<section class="flex flex-col md:flex-row gap-lg items-start bg-surface-container-lowest p-md rounded-xl border border-outline-variant shadow-[0_4px_20px_rgba(26,35,126,0.05)]">
+<div class="w-24 h-24 md:w-32 md:h-32 rounded-2xl overflow-hidden flex-shrink-0 shadow-sm border border-outline-variant">
+<img alt="AK Music Pro App Icon" class="w-full h-full object-cover" data-alt="A high-quality, modern app icon design for a professional music application named 'AK Music Pro'. The icon features sleek, abstract musical notes integrated with a premium dark blue and electric blue color palette on a pure white background. The style is flat but with subtle depth and gradients typical of high-end corporate mobile app icons." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUjP5LJqHuwenkNY5DiVkfnY4YI3SmTNkAvM2ceeswLr6uh1_tRDNcJG5zptCeH_aCg2Q5hdjHDCucnVVkmyLxyr38qKdUGLTKVAbqp6Gn-VZk5pnRh2kUWwYhCVc8IlMlluHEriW1EbtU1lKbhMLAA_xU926OxjBhby0aWmR2-xnbLqJC4RD9MmHdAhh9D-1L78RemwsaNflbW4YNAkWPeyosu5q-DTI63NaoWZRDHvRY5_RV1bDLvQ">
+</div>
+<div class="flex flex-col w-full gap-sm">
+<div class="flex justify-between items-start w-full">
+<div>
+<h1 class="font-headline-md text-headline-md text-on-surface">AK Music Pro</h1>
+<p class="font-body-md text-body-md text-primary mt-1">AK Technologies Inc.</p>
+</div>
+<!-- Status Badge -->
+<div class="px-3 py-1 rounded-full border border-primary text-primary font-label-md text-label-md whitespace-nowrap bg-surface-container-lowest">30 DAYS TRIAL</div>
+</div>
+<div class="flex items-center gap-6 mt-2">
+<div class="flex flex-col">
+<div class="flex items-center gap-1 text-on-surface">
+<span class="font-headline-sm text-headline-sm">4.8</span>
+<span class="material-symbols-outlined text-[20px]" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant">8.4K Reviews</span>
+</div>
+<div class="w-px h-8 bg-outline-variant"></div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface">500K+</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Downloads</span>
+</div>
+<div class="w-px h-8 bg-outline-variant hidden md:block"></div>
+<div class="flex flex-col hidden md:flex">
+<span class="font-headline-sm text-headline-sm text-on-surface">E</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Everyone</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Actions -->
+<section class="flex flex-col gap-sm w-full"><!-- Dynamic Access Control Container -->
+<div class="flex flex-col gap-sm w-full" id="access-control-root"><div class="flex items-center justify-between px-4 py-3 bg-surface-container-high rounded-lg border border-outline-variant mb-2">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="info">info</span>
+<span class="font-label-md text-on-surface">Trial Status</span>
+</div>
+<span id="trial-status-label" class="font-label-md text-primary font-bold uppercase">NOT STARTED</span>
+</div><div id="expiry-info" class="hidden px-4 pb-3 -mt-2 mb-2 text-right"><span class="font-label-md text-on-surface-variant">Expires on: </span><span id="expiry-date" class="font-label-md text-on-surface font-bold">--/--/----</span></div>
+<!-- Initial State: Checking Access -->
+<div id="trial-confirmation" class="hidden flex flex-col gap-2 p-4 bg-surface-container-high rounded-lg border border-primary mb-2"><p class="text-body-md text-on-surface">You will have access for 30 days. Confirm to start your trial.</p><div class="flex gap-2"><button id="confirm-trial-btn" class="flex-grow bg-primary text-on-primary py-2 rounded-md font-label-md">CONFIRM</button><button id="cancel-trial-btn" class="flex-grow bg-outline-variant text-on-surface py-2 rounded-md font-label-md">CANCEL</button></div></div><button class="w-full bg-secondary text-on-secondary font-label-md text-label-md py-4 rounded-lg flex items-center justify-center gap-2 hover:bg-secondary-container active:scale-[0.98] transition-all shadow-sm" id="primary-action-btn"><span class="material-symbols-outlined" id="primary-btn-icon">play_arrow</span><span id="primary-btn-text" class="">START TRIAL</span></button>
+<!-- Secondary Action (Hidden by default) -->
+<button class="w-full bg-transparent border-2 border-outline text-on-surface font-label-md text-label-md py-4 rounded-lg flex items-center justify-center gap-2 hover:bg-surface-container-low active:scale-[0.98] transition-all" id="secondary-action-btn">
+<span class="material-symbols-outlined" data-icon="sell">sell</span>
+<span class="" id="secondary-btn-text">VIEW LICENSE PLANS</span>
+</button>
+<div class="hidden px-4 py-2 rounded-lg bg-error-container text-on-error-container text-body-md text-center mt-2" id="status-message">
+<p id="status-text"></p>
+<button class="mt-1 font-bold underline" onclick="location.reload()">RETRY</button>
+</div></div>
+<!-- Hidden Security/Metadata Store (Not for sensitive data, just for UI logic) -->
+<script id="app-metadata" type="application/json">
+{
+    "appId": "ak_music_pro_001",
+    "accessType": "TRIAL_PREMIUM",
+    "trialDurationDays": 30,
+    "latestVersion": "PUBLISHED"
+}
+</script></section>
+<!-- Screenshots Horizontal Scroll -->
+<section class="flex flex-col gap-sm -mx-margin-mobile px-margin-mobile md:mx-0 md:px-0">
+<h2 class="font-headline-sm text-headline-sm text-on-surface px-margin-mobile md:px-0">Preview</h2>
+<div class="flex overflow-x-auto gap-md pb-4 hide-scrollbar px-margin-mobile md:px-0 snap-x">
+<div class="w-[240px] md:w-[280px] h-[400px] md:h-[480px] flex-shrink-0 rounded-xl overflow-hidden border border-outline-variant shadow-sm snap-center">
+<img class="w-full h-full object-cover" data-alt="A mobile UI screenshot showcasing the main dashboard of a premium music player app. The interface is modern, using a light mode aesthetic with crisp white backgrounds, subtle shadows, and deep blue accents. It displays a 'Now Playing' card with sleek typography and crisp album art." src="https://lh3.googleusercontent.com/aida-public/AB6AXuABtvDzt1F4UUReCFhf-yHEnSRuL0y9SIOc2DM6sdXJ-HTm8939vEAq0-xc3CDIaJHAHptB-5uZNo8j6sEquEsMnnn5OuHZ8Mneun_SOuql424lcEQqYDbEphWfbsVUk666YIhMQBsimzADFUMGIPBuYfnbMcPSZ7xQ90s6b34S41jQvWJAyyOAOeBwapW10wt0YSty9nzE6RnoZBBJkFLi37ygAHcgiavgy1iPfv2A5sr6JX_XKJmwiA">
+</div>
+<div class="w-[240px] md:w-[280px] h-[400px] md:h-[480px] flex-shrink-0 rounded-xl overflow-hidden border border-outline-variant shadow-sm snap-center">
+<img class="w-full h-full object-cover" data-alt="A mobile UI screenshot displaying the equalizer and sound settings of a high-end music application. The layout features intricate sliders, clean white surfaces, and bright electric blue progress bars indicating audio levels, maintaining a highly professional and technical corporate modern look." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDbJrAy1ZEKfDMaySRsio9WKHbwju0GRVwhqPrOkWisXuD6-pTTSFmpk7AelH-VIZD5LK_SSb8mGaE69dOZC4I8RE86j2IP3RQ_gxiFd5t9brvHWqDhIgJ1t8r0qQnuuweBZjiN496X5kM7JiGFLBM8i2WpiQo_GduGO4H94zLtmAdJipJV1pm9hiejNtVI0zB3xS06vAvJWdKW4zt3ZFc6thwLwZTVaatQ5I5bd9Knb7q5D2sS9aQ-A">
+</div>
+<div class="w-[240px] md:w-[280px] h-[400px] md:h-[480px] flex-shrink-0 rounded-xl overflow-hidden border border-outline-variant shadow-sm snap-center">
+<img class="w-full h-full object-cover" data-alt="A mobile UI screenshot showing the playlist management screen of a professional music app. Lists of tracks are neatly organized in a fluid grid with 4px baselines, featuring crisp typography on a pristine light background with subtle tonal gray separations." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmjYJrnla-44kU2TOCj-ol7tVeZA_SNC03--_3ORVH7TbNrAvuPutfHvhufUt1tAXvwasWSAd9u2IcFpfSoJsflVdhIFC6tZEPfrOUdq2u8WZO8-T_hB9L9xCJ1_MEuIKi9Yx3isub8X8NVBEh_e0oSM7jOl_2VQpSDEqBxLc4E29WydS4mZ18oDvODZXQ_NMx5v0ZevtMNTqrYGKUj1vnqovoHiMcgbanDK53oQXE3DIMa6Cx9Ker8g">
+</div>
+</div>
+</section>
+<!-- Description -->
+<section class="flex flex-col gap-sm bg-surface-container-lowest p-md rounded-xl border border-outline-variant shadow-[0_4px_20px_rgba(26,35,126,0.05)]">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">About this app</h2>
+<p class="font-body-md text-body-lg text-on-surface-variant leading-relaxed">
+                AK Music Pro is the definitive audio engine for discerning professionals. Experience uncompromised sound quality with our proprietary digital signal processing. This application provides a seamless, secure environment for managing massive local libraries alongside high-fidelity streaming integration. 
+                <br><br>
+                Features include a 32-band parametric EQ, bit-perfect playback, and robust crossfade algorithms. Start your 30-day fully functional trial today to experience the premium standard in digital audio management.
+            </p>
+<div class="flex flex-wrap gap-2 mt-4">
+<span class="px-3 py-1 bg-surface-container-high rounded-full font-label-md text-label-md text-on-surface-variant border border-outline-variant">Audio</span>
+<span class="px-3 py-1 bg-surface-container-high rounded-full font-label-md text-label-md text-on-surface-variant border border-outline-variant">Professional</span>
+<span class="px-3 py-1 bg-surface-container-high rounded-full font-label-md text-label-md text-on-surface-variant border border-outline-variant">Utility</span>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="bg-surface dark:bg-surface-container-lowest text-primary dark:text-primary-fixed-dim font-label-md text-label-md font-display-lg text-display-lg fixed bottom-0 w-full z-50 rounded-t-xl border-t border-outline-variant dark:border-outline shadow-[0_-4px_20px_rgba(26,35,126,0.05)] md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-2 pb-safe">
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 duration-150 p-2" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="home">home</span>
+<span class="text-[10px]">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-4 py-1 font-bold hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="apps" data-weight="fill" style="font-variation-settings: 'FILL' 1;">apps</span>
+<span class="text-[10px]">Apps</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 duration-150 p-2" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="search">search</span>
+<span class="text-[10px]">Search</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 duration-150 p-2" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="vpn_key">vpn_key</span>
+<span class="text-[10px]">Licenses</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 duration-150 p-2" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="person">person</span>
+<span class="text-[10px]">Profile</span>
+</a>
+</nav>
+
+
+</body></html>

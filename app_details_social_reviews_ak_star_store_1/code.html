@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AK STAR STORE - App Details</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-bright": "#fbf8ff",
+                      "on-primary-container": "#8690ee",
+                      "on-secondary-container": "#fefcff",
+                      "on-surface": "#1b1b21",
+                      "on-primary-fixed": "#000767",
+                      "on-primary-fixed-variant": "#343d96",
+                      "primary-fixed-dim": "#bdc2ff",
+                      "primary-fixed": "#e0e0ff",
+                      "inverse-surface": "#303036",
+                      "outline": "#767683",
+                      "on-error-container": "#93000a",
+                      "on-background": "#1b1b21",
+                      "surface-container-lowest": "#ffffff",
+                      "primary": "#000666",
+                      "secondary": "#0056c5",
+                      "secondary-fixed-dim": "#b0c6ff",
+                      "on-tertiary-fixed-variant": "#7b2e12",
+                      "outline-variant": "#c6c5d4",
+                      "surface-variant": "#e4e1ea",
+                      "surface-tint": "#4c56af",
+                      "error": "#ba1a1a",
+                      "background": "#fbf8ff",
+                      "on-tertiary": "#ffffff",
+                      "on-primary": "#ffffff",
+                      "primary-container": "#1a237e",
+                      "error-container": "#ffdad6",
+                      "on-secondary-fixed-variant": "#00429b",
+                      "inverse-primary": "#bdc2ff",
+                      "secondary-fixed": "#d9e2ff",
+                      "on-error": "#ffffff",
+                      "surface-container": "#efecf5",
+                      "on-tertiary-fixed": "#390c00",
+                      "tertiary": "#380b00",
+                      "secondary-container": "#0f6df3",
+                      "tertiary-container": "#5c1800",
+                      "tertiary-fixed": "#ffdbd0",
+                      "surface-container-low": "#f5f2fb",
+                      "on-surface-variant": "#454652",
+                      "inverse-on-surface": "#f2eff8",
+                      "surface-container-highest": "#e4e1ea",
+                      "on-tertiary-container": "#e17c5a",
+                      "tertiary-fixed-dim": "#ffb59d",
+                      "on-secondary-fixed": "#001945",
+                      "surface-container-high": "#eae7ef",
+                      "on-secondary": "#ffffff",
+                      "surface": "#fbf8ff",
+                      "surface-dim": "#dbd9e1"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "lg": "24px",
+                      "md": "16px",
+                      "margin-desktop": "64px",
+                      "xs": "4px",
+                      "xl": "32px",
+                      "sm": "8px",
+                      "gutter": "16px",
+                      "margin-mobile": "16px",
+                      "base": "4px"
+              },
+              "fontFamily": {
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "label-md": [
+                              "Inter"
+                      ],
+                      "display-lg": [
+                              "Inter"
+                      ],
+                      "headline-md": [
+                              "Inter"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "price-display": [
+                              "Inter"
+                      ],
+                      "headline-sm": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "body-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-md": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "price-display": [
+                              "22px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-sm": [
+                              "20px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.filled {
+            font-variation-settings: 'FILL' 1;
+        }
+        
+        .review-card-shadow {
+            box-shadow: 0px 4px 20px rgba(26, 35, 126, 0.05);
+        }
+        
+        .progress-bar-fill {
+            transition: width 1s ease-in-out;
+        }
+        
+        /* Smooth scrolling for filter tabs */
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface antialiased min-h-screen pb-24 md:pb-0">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface-dim fixed top-0 w-full z-50 transition-colors duration-200 active:scale-95 shadow-sm">
+<div class="flex items-center justify-between px-margin-mobile md:px-margin-desktop h-16 w-full max-w-container-max mx-auto">
+<button class="text-on-surface-variant dark:text-outline-variant hover:bg-surface-container-high dark:hover:bg-surface-container-highest p-2 rounded-full transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed-dim">AK STAR STORE</h1>
+<div class="w-10 h-10 rounded-full bg-surface-variant overflow-hidden flex items-center justify-center">
+<img alt="User profile" class="w-full h-full object-cover" data-alt="A detailed headshot portrait of a professional individual in a brightly lit, modern corporate environment. The image is high-resolution, featuring soft, diffused lighting that highlights a calm and confident expression. The color palette emphasizes clean whites, deep indigo blues, and subtle neutral grays, reflecting a high-end corporate digital marketplace aesthetic. The person is wearing modern, stylish business-casual attire." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFsyUIr-hF-uITBPdQGQImHVQRS9lYrXF3zCMOc4dgsEH753NTuPQhNE-_JYdCJVEW7SzGhQ6jUaafV7NRslloyBNlFhPg62Vx4wStRYUvzqyB0rb1J9_5jXHzeVk0zeZuJdnCPx3W-0EAwmkrd2L4xvjA-qAg5NCN05YGnEMwGWG9yxfqis5i0MT9Vu20iKkHvpfIz0YMfaypnTVCoV6IucxIA2LHiqoMwkcdPn-HbnyoxQOYgks9QQ"/>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="pt-[80px] px-margin-mobile md:px-margin-desktop max-w-[1280px] mx-auto space-y-lg pb-xl">
+<!-- App Header Context -->
+<div class="flex items-center gap-md mb-lg">
+<div class="w-16 h-16 rounded-xl bg-surface-variant flex-shrink-0 flex items-center justify-center overflow-hidden border border-outline-variant shadow-sm">
+<img alt="App Icon" class="w-full h-full object-cover" data-alt="A highly detailed, sleek digital icon representing a premium software application. The design features a stylized, abstract geometric shape resembling a high-tech shield or vault, rendered in vibrant deep indigo and electric blue tones against a crisp white background. The icon has subtle gradients, a slight 3D extrusion effect, and a glossy finish, embodying modern corporate software aesthetics." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9J9HXiB83fHxAFQDrcZHNTiM5pxyhN3sPJ_KFipQ9XF0hcL-XRo8dM7vMLXRtn8o6kl_xPbP9gC0neGY2qByLXDSMH2zGCKxWYTNIFV3Z31J-mXMdH90yndBg1W7SjhgteCXTWITedW5KNFaH981wl5Dgy6GA1kR0AhYfb6B_S7nU04WINHFaozSOzV7htNrjLkTeU8ic2ocWn0LvIz_deBC10gB_bMx21ejxp2i35KKnX4dkiPM_GQ"/>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-xs">SecureVault Pro Plus</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Security &amp; Privacy Tools</p>
+</div>
+</div>
+<!-- Ratings & Reviews Header -->
+<section class="bg-surface-container-lowest rounded-xl p-md border border-[#E2E8F0] review-card-shadow">
+<h3 class="font-headline-md text-headline-md mb-md">Ratings &amp; Reviews</h3>
+<div class="flex flex-col md:flex-row gap-lg items-center md:items-start">
+<!-- Overall Rating -->
+<div class="flex flex-col items-center justify-center min-w-[120px]">
+<div class="font-display-lg text-display-lg text-on-surface">4.8</div>
+<div class="flex items-center text-secondary mb-xs">
+<span class="material-symbols-outlined filled text-[20px]">star</span>
+<span class="material-symbols-outlined filled text-[20px]">star</span>
+<span class="material-symbols-outlined filled text-[20px]">star</span>
+<span class="material-symbols-outlined filled text-[20px]">star</span>
+<span class="material-symbols-outlined text-[20px]">star_half</span>
+</div>
+<div class="font-body-md text-body-md text-on-surface-variant">1.2k Ratings</div>
+</div>
+<!-- Rating Breakdown -->
+<div class="flex-1 w-full space-y-2">
+<!-- 5 Star -->
+<div class="flex items-center gap-sm">
+<span class="font-label-md text-label-md w-4 text-right">5</span>
+<span class="material-symbols-outlined filled text-[14px] text-on-surface-variant">star</span>
+<div class="flex-1 h-2 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-secondary progress-bar-fill" style="width: 85%;"></div>
+</div>
+</div>
+<!-- 4 Star -->
+<div class="flex items-center gap-sm">
+<span class="font-label-md text-label-md w-4 text-right">4</span>
+<span class="material-symbols-outlined filled text-[14px] text-on-surface-variant">star</span>
+<div class="flex-1 h-2 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-secondary progress-bar-fill" style="width: 10%;"></div>
+</div>
+</div>
+<!-- 3 Star -->
+<div class="flex items-center gap-sm">
+<span class="font-label-md text-label-md w-4 text-right">3</span>
+<span class="material-symbols-outlined filled text-[14px] text-on-surface-variant">star</span>
+<div class="flex-1 h-2 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-secondary progress-bar-fill" style="width: 3%;"></div>
+</div>
+</div>
+<!-- 2 Star -->
+<div class="flex items-center gap-sm">
+<span class="font-label-md text-label-md w-4 text-right">2</span>
+<span class="material-symbols-outlined filled text-[14px] text-on-surface-variant">star</span>
+<div class="flex-1 h-2 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-secondary progress-bar-fill" style="width: 1%;"></div>
+</div>
+</div>
+<!-- 1 Star -->
+<div class="flex items-center gap-sm">
+<span class="font-label-md text-label-md w-4 text-right">1</span>
+<span class="material-symbols-outlined filled text-[14px] text-on-surface-variant">star</span>
+<div class="flex-1 h-2 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-secondary progress-bar-fill" style="width: 1%;"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Write Review CTA -->
+<div class="mt-lg pt-md border-t border-outline-variant flex flex-col md:flex-row justify-between items-center gap-md">
+<div>
+<h4 class="font-headline-sm text-headline-sm">Share your experience</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Help others make informed decisions.</p>
+</div>
+<button class="w-full md:w-auto bg-primary text-on-primary font-label-md text-label-md px-lg py-3 rounded-lg hover:bg-primary-container transition-colors active:scale-95 shadow-sm">
+                    Write a Review
+                </button>
+</div>
+</section>
+<!-- Your Review (Highlighted Card) -->
+<section class="bg-surface-container-low rounded-xl p-md border border-secondary shadow-sm relative overflow-hidden group">
+<div class="absolute top-0 left-0 w-1 h-full bg-secondary"></div>
+<div class="flex justify-between items-start mb-sm">
+<div>
+<div class="flex items-center gap-sm mb-xs">
+<span class="font-label-md text-label-md text-secondary uppercase tracking-wider">Your Review</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-sm">• 2 weeks ago</span>
+</div>
+<div class="flex items-center text-secondary mb-xs">
+<span class="material-symbols-outlined filled text-[16px]">star</span>
+<span class="material-symbols-outlined filled text-[16px]">star</span>
+<span class="material-symbols-outlined filled text-[16px]">star</span>
+<span class="material-symbols-outlined filled text-[16px]">star</span>
+<span class="material-symbols-outlined filled text-[16px]">star</span>
+</div>
+<h5 class="font-headline-sm text-headline-sm text-on-surface">Essential for daily operations</h5>
+</div>
+<div class="flex gap-2">
+<button class="text-on-surface-variant hover:text-secondary p-1 rounded transition-colors" title="Edit">
+<span class="material-symbols-outlined text-[20px]">edit</span>
+</button>
+<button class="text-on-surface-variant hover:text-error p-1 rounded transition-colors" title="Delete">
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</button>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface mb-md">
+                I've been using this suite for 6 months now. The integration is seamless and the vault features are top-notch. Customer support resolved my only issue within 24 hours. Highly recommended for enterprise environments.
+            </p>
+</section>
+<!-- Filters & Sorting -->
+<div class="flex flex-col sm:flex-row justify-between items-center gap-md border-b border-surface-variant pb-md">
+<!-- Filters -->
+<div class="w-full sm:w-auto overflow-x-auto hide-scrollbar">
+<div class="flex gap-sm min-w-max">
+<button class="bg-secondary text-on-primary font-label-md text-label-md px-4 py-2 rounded-full whitespace-nowrap">All</button>
+<button class="bg-surface-container border border-outline-variant text-on-surface font-label-md text-label-md px-4 py-2 rounded-full whitespace-nowrap hover:bg-surface-variant transition-colors flex items-center gap-1">
+                        5 <span class="material-symbols-outlined filled text-[14px]">star</span>
+</button>
+<button class="bg-surface-container border border-outline-variant text-on-surface font-label-md text-label-md px-4 py-2 rounded-full whitespace-nowrap hover:bg-surface-variant transition-colors flex items-center gap-1">
+                        4 <span class="material-symbols-outlined filled text-[14px]">star</span>
+</button>
+<button class="bg-surface-container border border-outline-variant text-on-surface font-label-md text-label-md px-4 py-2 rounded-full whitespace-nowrap hover:bg-surface-variant transition-colors flex items-center gap-1">
+                        Critical
+                    </button>
+</div>
+</div>
+<!-- Sorting -->
+<div class="w-full sm:w-auto flex justify-end">
+<button class="flex items-center gap-xs font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors">
+<span class="material-symbols-outlined text-[18px]">sort</span>
+                    Most Recent
+                    <span class="material-symbols-outlined text-[18px]">expand_more</span>
+</button>
+</div>
+</div>
+<!-- User Reviews List -->
+<div class="space-y-md">
+<!-- Review 1 -->
+<article class="bg-surface-container-lowest rounded-xl p-md border border-[#E2E8F0] review-card-shadow group hover:border-secondary transition-colors duration-300">
+<div class="flex justify-between items-start mb-md">
+<div class="flex items-center gap-sm">
+<div class="w-10 h-10 rounded-full bg-surface-variant overflow-hidden">
+<img alt="Alex Carter" class="w-full h-full object-cover" data-alt="A professional headshot of an individual appearing to be a tech professional, positioned against a clean, light-mode corporate background. The lighting is bright and even, casting soft shadows. The person looks approachable yet serious, wearing modern professional attire. The color palette incorporates deep indigo and neutral tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA51yXf3akTCI2EMm1p7dA0-NxI8d3pWt-MBcb4xqJglsTwTq9vhTFfRjb7Q7syNv1jMgd0B1FYyNF1dF5uNZ5UEFOiWqyov-FTp3WZ_GFDS0vTMAIUI2tD6TlaN7G2h5suxrNPNd7QxWNjMe_B7k0ovR56oWkhr4blWSzHkfeq5B07QD2rfwwjeKGNlo00DfM28WS5zZDNw9a7NJm4iRFxS-pqrzOSR3F0c7XprDEnFPxIyK8TN8daKA"/>
+</div>
+<div>
+<div class="font-label-md text-label-md text-on-surface">Alex Carter</div>
+<div class="font-body-md text-body-md text-on-surface-variant text-sm">2 days ago</div>
+</div>
+</div>
+<button class="text-outline hover:text-on-surface p-1 transition-colors" title="More options">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+<div class="flex items-center text-secondary mb-xs">
+<span class="material-symbols-outlined filled text-[16px]">star</span>
+<span class="material-symbols-outlined filled text-[16px]">star</span>
+<span class="material-symbols-outlined filled text-[16px]">star</span>
+<span class="material-symbols-outlined filled text-[16px]">star</span>
+<span class="material-symbols-outlined filled text-[16px]">star</span>
+</div>
+<h5 class="font-headline-sm text-headline-sm text-on-surface mb-xs">Flawless Integration</h5>
+<p class="font-body-md text-body-md text-on-surface mb-2">
+                    The latest update brought exactly what we needed for our team's workflow. The security protocols are rigorous without being intrusive. Memory usage is surprisingly low compared to alternatives.
+                </p>
+<button class="font-label-md text-label-md text-secondary hover:underline mb-md">Read Less</button>
+<!-- Developer Response -->
+<div class="bg-surface-container-low rounded-lg p-sm border-l-4 border-primary mt-sm">
+<div class="flex items-center gap-xs mb-xs">
+<span class="material-symbols-outlined text-[16px] text-primary">engineering</span>
+<span class="font-label-md text-label-md text-primary">Developer Response</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-sm ml-auto">1 day ago</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">
+                        Hi Alex, thank you for the stellar review! We worked hard on optimizing the memory footprint in v4.2. Let us know if you have any feature requests for the upcoming roadmap.
+                    </p>
+</div>
+</article>
+<!-- Review 2 -->
+<article class="bg-surface-container-lowest rounded-xl p-md border border-[#E2E8F0] review-card-shadow group hover:border-secondary transition-colors duration-300">
+<div class="flex justify-between items-start mb-md">
+<div class="flex items-center gap-sm">
+<div class="w-10 h-10 rounded-full bg-surface-variant overflow-hidden flex items-center justify-center bg-tertiary-container text-on-tertiary-container font-label-md">
+                             SJ
+                        </div>
+<div>
+<div class="font-label-md text-label-md text-on-surface">Sarah Jenkins</div>
+<div class="font-body-md text-body-md text-on-surface-variant text-sm">1 week ago</div>
+</div>
+</div>
+<button class="text-outline hover:text-on-surface p-1 transition-colors" title="More options">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+<div class="flex items-center text-secondary mb-xs">
+<span class="material-symbols-outlined filled text-[16px]">star</span>
+<span class="material-symbols-outlined filled text-[16px]">star</span>
+<span class="material-symbols-outlined filled text-[16px]">star</span>
+<span class="material-symbols-outlined filled text-[16px]">star</span>
+<span class="material-symbols-outlined text-[16px] text-outline-variant">star</span>
+</div>
+<h5 class="font-headline-sm text-headline-sm text-on-surface mb-xs">Great, but UI needs tweak</h5>
+<p class="font-body-md text-body-md text-on-surface mb-2">
+                    Core functionality is incredibly solid. Never had a crash. However, navigating to the advanced license management screen takes too many clicks. Could use a dashboard shortcut.
+                </p>
+</article>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center h-16 px-gutter pb-safe bg-surface-container dark:bg-surface-container-low border-t border-surface-border dark:border-outline-variant md:hidden z-50">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant hover:text-secondary dark:hover:text-secondary-fixed active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-label-md text-label-md">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-secondary dark:text-secondary-fixed-dim bg-secondary-fixed-dim/20 dark:bg-secondary-container/20 rounded-xl px-3 py-1 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined filled" data-icon="apps">apps</span>
+<span class="font-label-md text-label-md">Apps</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant hover:text-secondary dark:hover:text-secondary-fixed active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+<span class="font-label-md text-label-md">Search</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant hover:text-secondary dark:hover:text-secondary-fixed active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="vpn_key">vpn_key</span>
+<span class="font-label-md text-label-md">Licenses</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant hover:text-secondary dark:hover:text-secondary-fixed active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-label-md text-label-md">Profile</span>
+</a>
+</nav>
+</body></html>

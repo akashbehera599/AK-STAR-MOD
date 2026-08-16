@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AK STAR STORE - App Details</title>
+<!-- Fonts & Icons -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error": "#ffffff",
+                        "surface-container-low": "#f5f2fb",
+                        "outline": "#767683",
+                        "tertiary-container": "#5c1800",
+                        "on-primary-fixed-variant": "#343d96",
+                        "tertiary": "#380b00",
+                        "secondary-container": "#0f6df3",
+                        "on-primary-fixed": "#000767",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-highest": "#e4e1ea",
+                        "outline-variant": "#c6c5d4",
+                        "secondary-fixed": "#d9e2ff",
+                        "error": "#ba1a1a",
+                        "background": "#fbf8ff",
+                        "surface-bright": "#fbf8ff",
+                        "surface-dim": "#dbd9e1",
+                        "on-tertiary-fixed": "#390c00",
+                        "error-container": "#ffdad6",
+                        "surface-container-high": "#eae7ef",
+                        "inverse-on-surface": "#f2eff8",
+                        "on-tertiary-fixed-variant": "#7b2e12",
+                        "secondary-fixed-dim": "#b0c6ff",
+                        "on-error-container": "#93000a",
+                        "inverse-surface": "#303036",
+                        "primary-fixed": "#e0e0ff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#1b1b21",
+                        "on-background": "#1b1b21",
+                        "primary-container": "#1a237e",
+                        "primary-fixed-dim": "#bdc2ff",
+                        "on-secondary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed-dim": "#ffb59d",
+                        "on-surface-variant": "#454652",
+                        "on-secondary-container": "#fefcff",
+                        "on-secondary-fixed": "#001945",
+                        "tertiary-fixed": "#ffdbd0",
+                        "surface-variant": "#e4e1ea",
+                        "inverse-primary": "#bdc2ff",
+                        "surface-container": "#efecf5",
+                        "surface": "#fbf8ff",
+                        "on-secondary-fixed-variant": "#00429b",
+                        "surface-tint": "#4c56af",
+                        "secondary": "#0056c5",
+                        "on-primary-container": "#8690ee",
+                        "on-tertiary-container": "#e17c5a",
+                        "primary": "#000666"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "sm": "8px",
+                        "base": "4px",
+                        "lg": "24px",
+                        "margin-mobile": "16px",
+                        "gutter": "16px",
+                        "xl": "32px",
+                        "xs": "4px",
+                        "md": "16px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "label-md": ["Inter"],
+                        "price-display": ["Inter"],
+                        "headline-sm": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "display-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "price-display": ["22px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .icon-fill {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        /* Hide scrollbar for Chrome, Safari and Opera */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        /* Hide scrollbar for IE, Edge and Firefox */
+        .no-scrollbar {
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;  /* Firefox */
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased min-h-screen flex flex-col selection:bg-secondary-fixed selection:text-on-secondary-fixed">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface-dim top-0 sticky z-50 shadow-sm border-b border-outline-variant dark:border-outline flex items-center justify-between px-margin-mobile h-16 w-full max-w-7xl mx-auto transition-colors">
+<button class="text-primary dark:text-primary-fixed-dim hover:bg-surface-container-low transition-colors active:scale-95 duration-100 p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="font-display-lg text-display-lg font-bold text-primary dark:text-primary-fixed-dim tracking-tight">
+            AK STAR STORE
+        </h1>
+<button class="text-primary dark:text-primary-fixed-dim hover:bg-surface-container-low transition-colors active:scale-95 duration-100 p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">dark_mode</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow w-full max-w-7xl mx-auto px-margin-mobile pt-lg pb-[100px] flex flex-col gap-lg">
+<!-- App Identity Header -->
+<section class="flex flex-col gap-md bg-surface-container-lowest p-md rounded-xl border border-outline-variant shadow-[0_4px_20px_rgba(26,35,126,0.05)]">
+<div class="flex items-start gap-md">
+<div class="flex-shrink-0 relative">
+<img class="w-24 h-24 rounded-xl object-cover border border-outline-variant/50 shadow-sm" data-alt="A highly polished, sleek application icon design for a professional video editing software named AK Video Pro. The icon features a modern, abstract geometric play button intersecting with a stylized film strip. The aesthetic is 'Digital Vault', utilizing deep midnight blue and bright electric blue glowing accents against a pristine, high-contrast dark background. The design exudes stability, security, and premium functionality, perfect for a discerning technical audience." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdPszomNEryUK1kXohPM5hnkTzYZgovJcW1enC4GINR3phF7b0Fpfvveo6sgRNmhukMVUhrcTmsfp7ggiRCyplRgx_eUFTVxtkT2pBfjsYrQvOu-wo-Cf31ylnJf7gcKT5pX_8MV9GTDhE5r4BUK9PCTsHdjaiCYYGajNkj2TJAJhYO6l9_q2_dS6UKlFRikotHdTHhlHlm9TJJ_ESWF_y-K0D-gFfyEvbhtRFYjqJ7bBP8CLX4c17TA"/>
+</div>
+<div class="flex flex-col flex-grow justify-center min-h-[96px] py-1">
+<div class="flex justify-between items-start w-full">
+<h2 class="font-headline-md text-headline-md text-on-surface font-bold truncate pr-2">AK Video Pro</h2>
+<!-- PREMIUM Badge -->
+<span class="inline-flex items-center px-2 py-1 rounded-full bg-secondary text-on-secondary font-label-md text-label-md uppercase tracking-wider flex-shrink-0 shadow-sm">
+                        PREMIUM
+                    </span><span class="inline-flex items-center px-2 py-1 rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md uppercase tracking-wider flex-shrink-0 shadow-sm ml-2">Update Available</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-xs">Developer Studio</p>
+<div class="flex items-center gap-xs mt-sm">
+<span class="material-symbols-outlined icon-fill text-secondary text-[18px]">star</span>
+<span class="font-label-md text-label-md text-on-surface">4.7</span>
+<span class="font-body-md text-body-md text-outline ml-1">(12.4k reviews)</span>
+</div>
+</div>
+</div>
+<!-- Actions -->
+<div class="flex items-center gap-sm pt-2 border-t border-outline-variant/50">
+<!-- Dynamic State: If active license, show DOWNLOAD -->
+<button class="flex items-center justify-center gap-2 py-2 px-6 rounded-full bg-surface-container-low text-primary font-label-md text-label-md tracking-wide uppercase hover:bg-surface-container transition-colors shadow-sm border border-outline-variant/50">
+<span class="material-symbols-outlined text-[18px]">download</span>
+        DOWNLOAD
+    </button>
+<button class="flex items-center justify-center p-2 rounded-full text-on-surface-variant hover:bg-surface-container-low hover:text-primary transition-colors" title="Add to Wishlist"><span class="material-symbols-outlined">favorite</span></button><button class="flex items-center justify-center p-2 rounded-full text-on-surface-variant hover:bg-surface-container-low hover:text-primary transition-colors" title="Follow Developer"><span class="material-symbols-outlined">person_add</span></button><div class="flex-grow"></div>
+<button class="flex items-center justify-center p-2 rounded-full text-on-surface-variant hover:bg-surface-container-low hover:text-primary transition-colors" title="Share">
+<span class="material-symbols-outlined">share</span>
+</button>
+<button class="flex items-center justify-center p-2 rounded-full text-on-surface-variant hover:bg-surface-container-low hover:text-primary transition-colors" title="Copy Link">
+<span class="material-symbols-outlined">link</span>
+</button>
+</div>
+</section>
+<!-- Screenshots -->
+<section class="flex flex-col gap-sm">
+<div class="flex overflow-x-auto snap-x snap-mandatory gap-md pb-2 no-scrollbar">
+<img alt="Screenshot 1" class="h-[280px] w-auto aspect-[9/16] object-cover rounded-xl snap-center shrink-0 border border-outline-variant shadow-sm" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDp_rRZchRtLTl5bcs4RQBJf3Z_Tp5KnPKK0lG0P6Bm8C4c1ju6bhGyF2ZWaQVl1lLKHZ66Fu3WrMyYN8NHn1rw9It36oykpHmj7K044poRxYTrJ-uwWKE03JhO6p1HUfLnciYbq8OPyHrMFKHFDuXNQIJ2Xh7kWZEIPi1tWweb3VYsuCBdAS1pX3-mag-ZJvL8OCH2DDOpRlnYt4XLyEcSL-gNCADQ1t9zqX4mLd0wdf15HKeLiXDSzg"/>
+<img alt="Screenshot 2" class="h-[280px] w-auto aspect-[9/16] object-cover rounded-xl snap-center shrink-0 border border-outline-variant shadow-sm" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8B_vsrfEhaDsEeEN4TZ38sA0BtDwIHg6fZJmUxWsFLHxgf9HNgvaTknD0f8slZMHsi00gvEEN_H4jPGKDqcTeKYA5E2ydPt7R9qjCSXhxyGmZYyzran-X832xB3fsQzfz3CMIwomO6gr_hOsaxseUdnmPrvVglPEwr2T4Tb13aU0AkyNrGydQw8qmVV2wn2rW6mj_wEsPGgW23PVqdgUM5o6OXzOGQPxky9QRFMgjFGaLBqJYiibIMw"/>
+<img alt="Screenshot 3" class="h-[280px] w-auto aspect-[9/16] object-cover rounded-xl snap-center shrink-0 border border-outline-variant shadow-sm" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBv4-cFUJDr3QVjuSQw_6gnPyNCeRWIGvN0APwD54w73sPtzRHj-FU85qoNdUBzpeYo3i9ubLcz3bZnVqcrATW2_9gLPs4V_qwN8944EjyM9iAIUpaQoRUxVienFX5-UfBusv6CbZ-57c8SUk3FS50Bx20P68Kph5Cw00f1cuRiHBy9LdeACOw_GJmwUv8GI_Hqj8U-w5GJzujOmp9ZPqHvFEkA0aNuyIeVs0RnG52xyLV7w-Vz86zWlQ"/>
+</div>
+</section>
+<!-- Description -->
+<section class="flex flex-col gap-xs px-1">
+<p class="font-body-md text-body-md text-on-surface line-clamp-3">
+        Experience the ultimate video editing software designed for professionals. AK Video Pro brings desktop-class editing features right to your mobile device. Cut, merge, add dynamic effects, and render in stunning 4K resolution. With our intuitive interface and advanced multi-track timeline controls, your creative possibilities are endless.
+    </p>
+<button class="text-secondary font-label-md text-label-md self-start mt-1 hover:underline">Read More</button>
+</section>
+<!-- What's New -->
+<section class="flex flex-col gap-sm mt-2 px-1">
+<div class="flex justify-between items-end mb-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">What's New</h3>
+<span class="font-body-md text-body-md text-on-surface-variant">Version 3.2.0</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+        • Added new AI-powered transition effects<br/>
+        • Improved 4K rendering speed on newer devices<br/>
+        • Bug fixes and general performance improvements
+    </p>
+</section>
+<!-- App Info -->
+<section class="flex flex-col gap-sm mt-4">
+<h3 class="font-headline-sm text-headline-sm text-on-surface px-1">App Info</h3>
+<div class="grid grid-cols-3 gap-4 bg-surface-container-lowest p-md rounded-xl border border-outline-variant shadow-sm">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-outline">SIZE</span>
+<span class="font-body-md text-body-md text-on-surface mt-1 font-medium">124 MB</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-outline">VERSION</span>
+<span class="font-body-md text-body-md text-on-surface mt-1 font-medium">3.2.0</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-outline">REQUIRES</span>
+<span class="font-body-md text-body-md text-on-surface mt-1 font-medium">Android 10+</span>
+</div>
+</div>
+</section><section class="flex flex-col gap-md mt-6"><div class="flex justify-between items-center px-1"><h3 class="font-headline-sm text-headline-sm text-on-surface">Reviews &amp; Ratings</h3><button class="text-secondary font-label-md text-label-md hover:underline">Write a review</button></div><div class="bg-surface-container-lowest p-md rounded-xl border border-outline-variant shadow-sm flex flex-col gap-lg"><div class="flex items-center gap-lg"><div class="flex flex-col items-center"><span class="text-display-lg font-bold text-on-surface">4.7</span><div class="flex text-secondary mt-1"><span class="material-symbols-outlined icon-fill text-[18px]">star</span><span class="material-symbols-outlined icon-fill text-[18px]">star</span><span class="material-symbols-outlined icon-fill text-[18px]">star</span><span class="material-symbols-outlined icon-fill text-[18px]">star</span><span class="material-symbols-outlined text-[18px]">star_half</span></div><span class="text-label-md text-outline mt-1">12,458 ratings</span></div><div class="flex-grow flex flex-col gap-1"><div class="flex items-center gap-2"><span class="text-label-md w-2">5</span><div class="flex-grow h-2 bg-surface-container rounded-full overflow-hidden"><div class="h-full bg-secondary w-[80%]"></div></div></div><div class="flex items-center gap-2"><span class="text-label-md w-2">4</span><div class="flex-grow h-2 bg-surface-container rounded-full overflow-hidden"><div class="h-full bg-secondary w-[15%]"></div></div></div><div class="flex items-center gap-2"><span class="text-label-md w-2">3</span><div class="flex-grow h-2 bg-surface-container rounded-full overflow-hidden"><div class="h-full bg-secondary w-[3%]"></div></div></div><div class="flex items-center gap-2"><span class="text-label-md w-2">2</span><div class="flex-grow h-2 bg-surface-container rounded-full overflow-hidden"><div class="h-full bg-secondary w-[1%]"></div></div></div><div class="flex items-center gap-2"><span class="text-label-md w-2">1</span><div class="flex-grow h-2 bg-surface-container rounded-full overflow-hidden"><div class="h-full bg-secondary w-[1%]"></div></div></div></div></div><div class="flex flex-col gap-md divide-y divide-outline-variant/30"><div class="pt-md first:pt-0"><div class="flex justify-between items-start mb-2"><div class="flex flex-col"><span class="font-label-md text-on-surface">Rahul Sharma</span><div class="flex text-secondary text-[14px]"><span class="material-symbols-outlined icon-fill text-[14px]">star</span><span class="material-symbols-outlined icon-fill text-[14px]">star</span><span class="material-symbols-outlined icon-fill text-[14px]">star</span><span class="material-symbols-outlined icon-fill text-[14px]">star</span><span class="material-symbols-outlined icon-fill text-[14px]">star</span><span class="text-outline ml-2 text-[12px]">Oct 24, 2023</span></div></div><button class="text-outline hover:text-error transition-colors" title="Report"><span class="material-symbols-outlined text-[18px]">flag</span></button></div><p class="text-body-md text-on-surface-variant">Best video editor on Android. The 4K rendering is incredibly fast compared to other apps I've used. Highly recommended for pros.</p></div><div class="pt-md"><div class="flex justify-between items-start mb-2"><div class="flex flex-col"><span class="font-label-md text-on-surface">Anita Desai</span><div class="flex text-secondary text-[14px]"><span class="material-symbols-outlined icon-fill text-[14px]">star</span><span class="material-symbols-outlined icon-fill text-[14px]">star</span><span class="material-symbols-outlined icon-fill text-[14px]">star</span><span class="material-symbols-outlined icon-fill text-[14px]">star</span><span class="material-symbols-outlined text-[14px]">star</span><span class="text-outline ml-2 text-[12px]">Oct 20, 2023</span></div></div><button class="text-outline hover:text-error transition-colors" title="Report"><span class="material-symbols-outlined text-[18px]">flag</span></button></div><p class="text-body-md text-on-surface-variant">Great features but the subscription is a bit pricey. Would love to see a one-time purchase option.</p></div></div><button class="w-full py-2 text-secondary font-label-md text-label-md border border-outline-variant rounded-lg hover:bg-surface-container-low transition-colors mt-2">LOAD MORE REVIEWS</button></div></section>
+<!-- License Selection Area -->
+<section class="flex flex-col gap-sm mt-4">
+<h3 class="font-label-md text-label-md text-outline uppercase tracking-wider pl-1 mb-xs">CHOOSE YOUR LICENSE</h3>
+<div class="flex flex-col gap-sm">
+<!-- 30 Days Option -->
+<label class="group relative flex items-center justify-between p-md rounded-xl bg-surface-container-lowest border border-outline-variant cursor-pointer transition-all hover:border-secondary hover:shadow-[0_4px_12px_rgba(0,86,197,0.1)] overflow-hidden">
+<input class="peer sr-only" name="license_duration" type="radio" value="30"/>
+<div class="absolute inset-0 bg-secondary/5 opacity-0 peer-checked:opacity-100 transition-opacity"></div>
+<div class="absolute inset-0 border-2 border-transparent peer-checked:border-secondary rounded-xl transition-colors pointer-events-none"></div>
+<div class="flex flex-col z-10">
+<span class="font-headline-sm text-headline-sm text-on-surface">30 Days</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Short-term access</span>
+</div>
+<div class="flex items-center gap-md z-10">
+<span class="font-price-display text-price-display text-primary">₹199</span>
+<div class="w-6 h-6 rounded-full border-2 border-outline-variant flex items-center justify-center peer-checked:border-secondary peer-checked:bg-secondary transition-colors">
+<span class="material-symbols-outlined text-on-secondary text-[16px] opacity-0 peer-checked:opacity-100 scale-50 peer-checked:scale-100 transition-all">check</span>
+</div>
+</div>
+</label>
+<!-- 90 Days Option -->
+<label class="group relative flex items-center justify-between p-md rounded-xl bg-surface-container-lowest border border-outline-variant cursor-pointer transition-all hover:border-secondary hover:shadow-[0_4px_12px_rgba(0,86,197,0.1)] overflow-hidden">
+<input checked="" class="peer sr-only" name="license_duration" type="radio" value="90"/>
+<div class="absolute inset-0 bg-secondary/5 opacity-0 peer-checked:opacity-100 transition-opacity"></div>
+<div class="absolute inset-0 border-2 border-transparent peer-checked:border-secondary rounded-xl transition-colors pointer-events-none"></div>
+<div class="flex flex-col z-10">
+<span class="font-headline-sm text-headline-sm text-on-surface">90 Days</span>
+<span class="font-body-md text-body-md text-secondary font-medium">Most Popular</span>
+</div>
+<div class="flex items-center gap-md z-10">
+<span class="font-price-display text-price-display text-primary">₹499</span>
+<div class="w-6 h-6 rounded-full border-2 border-outline-variant flex items-center justify-center peer-checked:border-secondary peer-checked:bg-secondary transition-colors">
+<span class="material-symbols-outlined text-on-secondary text-[16px] opacity-0 peer-checked:opacity-100 scale-50 peer-checked:scale-100 transition-all">check</span>
+</div>
+</div>
+</label>
+<!-- 365 Days Option -->
+<label class="group relative flex items-center justify-between p-md rounded-xl bg-surface-container-lowest border border-outline-variant cursor-pointer transition-all hover:border-secondary hover:shadow-[0_4px_12px_rgba(0,86,197,0.1)] overflow-hidden">
+<input class="peer sr-only" name="license_duration" type="radio" value="365"/>
+<div class="absolute inset-0 bg-secondary/5 opacity-0 peer-checked:opacity-100 transition-opacity"></div>
+<div class="absolute inset-0 border-2 border-transparent peer-checked:border-secondary rounded-xl transition-colors pointer-events-none"></div>
+<div class="flex flex-col z-10">
+<span class="font-headline-sm text-headline-sm text-on-surface">365 Days</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Best Value</span>
+</div>
+<div class="flex items-center gap-md z-10">
+<span class="font-price-display text-price-display text-primary">₹1499</span>
+<div class="w-6 h-6 rounded-full border-2 border-outline-variant flex items-center justify-center peer-checked:border-secondary peer-checked:bg-secondary transition-colors">
+<span class="material-symbols-outlined text-on-secondary text-[16px] opacity-0 peer-checked:opacity-100 scale-50 peer-checked:scale-100 transition-all">check</span>
+</div>
+</div>
+</label>
+</div>
+</section>
+<!-- Transactional Actions -->
+<section class="flex flex-col gap-sm mt-md">
+<button class="w-full flex items-center justify-center gap-2 py-3 px-6 rounded-lg bg-primary text-on-primary font-label-md text-label-md tracking-wide uppercase shadow-sm hover:bg-primary/90 active:scale-[0.98] transition-all">
+<span class="material-symbols-outlined text-[20px]">shopping_cart_checkout</span>
+                BUY LICENSE
+            </button>
+<button class="w-full flex items-center justify-center py-3 px-6 rounded-lg border border-outline text-on-surface font-label-md text-label-md tracking-wide uppercase hover:bg-surface-container-low active:bg-surface-container transition-colors">
+                LOGIN
+            </button>
+</section>
+<!-- Related Apps -->
+<section class="flex flex-col gap-sm mt-6">
+<h3 class="font-headline-sm text-headline-sm text-on-surface px-1">Related Apps</h3>
+<div class="flex overflow-x-auto snap-x snap-mandatory gap-md pb-2 no-scrollbar">
+<!-- App Card 1 -->
+<div class="flex flex-col gap-2 shrink-0 w-28 snap-start cursor-pointer group">
+<img alt="Retro Cam" class="w-full aspect-square rounded-2xl object-cover border border-outline-variant shadow-sm group-hover:shadow-md transition-all" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmiQ3SSJHwscl2guykL6VtdUGfiVKjliu8cygPHqVwnrf-eQ4INqL57ONwYZQ6bvazerwHLBr8Mo8j_Q6zdKE5kNa8qYtyW27uuGWl4nBM36frzq1Ki0o2LJ4DZ7f8eco6uKd_s-s09NKRb8zc-kJDxcGhY-87CKBlxKRZEcB6Y_9OqkAh5AZFsu37ofNCt4d4Wy-6q53_R7yH_Uknnw7uTNGE0I6lXgsMfWXE7ZxKfIpurTGDFqbxqA"/>
+<div class="flex flex-col px-1">
+<span class="font-label-md text-label-md text-on-surface truncate">Retro Cam</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-[11px] truncate">Photography</span>
+</div>
+</div>
+<!-- App Card 2 -->
+<div class="flex flex-col gap-2 shrink-0 w-28 snap-start cursor-pointer group">
+<img alt="Beat Maker" class="w-full aspect-square rounded-2xl object-cover border border-outline-variant shadow-sm group-hover:shadow-md transition-all" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBo4kZ4Vq4z0KCNeAruKztT3TR6e2TCvIdywABEqePMgqQxnzn9tq9w5YeAnTpvXfiiv2NdPWNtPY0scXVTHfiJVKTCqptSsDl-UYhEXpktgtsxWqn1wevaGoksSgFVDJAjMKuMmctyMKceIF7W12E3HWHoOb58lz68rccvi-JQNWK9c8rPMwgRPHHAtQG6r1p-KeDt5YhWfaeoOnDwoWuy2dCSNoJFpJSNkdQkSsY7im59YD0Gn34cKA"/>
+<div class="flex flex-col px-1">
+<span class="font-label-md text-label-md text-on-surface truncate">Beat Maker</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-[11px] truncate">Music &amp; Audio</span>
+</div>
+</div>
+<!-- App Card 3 -->
+<div class="flex flex-col gap-2 shrink-0 w-28 snap-start cursor-pointer group">
+<img alt="Photo Editor X" class="w-full aspect-square rounded-2xl object-cover border border-outline-variant shadow-sm group-hover:shadow-md transition-all" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuKN_c1E_m-MuwHh9moizsAa6U2QGbs2ZZ0dGPrXogVTO6i0DJ-cLTNkpvm8KS3EKWMEIcEJg0fSttgzFScfmb3YbuXvA_MFcqCCI1FOJnPFCd9w-VhYIq4ZV461-qaq1o4fpYSAwRZNYAtQFwqQUNXypjKEordNyUFUL0bbeNbCLfc-0L_ZNWIVvrHXhJYbO1xoHhfFPM3JKaQhrKb7itSBiJhth2qu3d65d_l3e-1PySOojmMDnGzQ"/>
+<div class="flex flex-col px-1">
+<span class="font-label-md text-label-md text-on-surface truncate">Photo Editor X</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-[11px] truncate">Photography</span>
+</div>
+</div>
+<!-- App Card 4 -->
+<div class="flex flex-col gap-2 shrink-0 w-28 snap-start cursor-pointer group">
+<img alt="VFX Studio" class="w-full aspect-square rounded-2xl object-cover border border-outline-variant shadow-sm group-hover:shadow-md transition-all" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAARKpTgY-OiOCc5bVuYfIHJ9dpfZyf0qcWHDu7sp-xjVdbO71sf1MxnxTwt3wGRNoYgf-AmSbj84-GGOSbI2DEG2cOdImr9sEMivb7fr9dGazq7D0zU_Lqnm68oL9ZpqSuj1u5lgTxT9yQ2XgcvpcjQZKlFtdrE3mpkkIztA40LLXzzxCKtAgy-V0VCt-yz7KivRgJfHBxs4NVj6KwN1vnHc6pd-1KFkbrKN32hE9kfkzFzDE8etUHZw"/>
+<div class="flex flex-col px-1">
+<span class="font-label-md text-label-md text-on-surface truncate">VFX Studio</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-[11px] truncate">Video Players</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="bg-surface dark:bg-surface-container-lowest fixed bottom-0 w-full z-50 rounded-t-xl border-t border-outline-variant dark:border-outline shadow-[0_-4px_20px_rgba(26,35,126,0.05)] fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-2 pb-safe">
+<!-- Home (Inactive) -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 duration-150 w-16 h-14">
+<span class="material-symbols-outlined mb-1">home</span>
+<span class="font-label-md text-label-md text-[10px]">Home</span>
+</button>
+<!-- Apps (Active - Context: Looking at an App Details page) -->
+<button class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-4 py-1 font-bold hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 duration-150 min-w-[64px] h-14">
+<span class="material-symbols-outlined icon-fill mb-1">apps</span>
+<span class="font-label-md text-label-md text-[10px]">Apps</span>
+</button>
+<!-- Search (Inactive) -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 duration-150 w-16 h-14">
+<span class="material-symbols-outlined mb-1">search</span>
+<span class="font-label-md text-label-md text-[10px]">Search</span>
+</button>
+<!-- Licenses (Inactive) -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 duration-150 w-16 h-14">
+<span class="material-symbols-outlined mb-1">vpn_key</span>
+<span class="font-label-md text-label-md text-[10px]">Licenses</span>
+</button>
+<!-- Profile (Inactive) -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all active:scale-90 duration-150 w-16 h-14">
+<span class="material-symbols-outlined mb-1">person</span>
+<span class="font-label-md text-label-md text-[10px]">Profile</span>
+</button>
+</nav>
+<!-- Handle safe area inset for modern mobile browsers -->
+<style>
+        .pb-safe { padding-bottom: env(safe-area-inset-bottom, 16px); }
+    </style>
+</body></html>

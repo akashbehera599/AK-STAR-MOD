@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>AK STAR STORE - Pro Video Editor X</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed": "#e0e0ff",
+                        "error-container": "#ffdad6",
+                        "on-primary": "#ffffff",
+                        "primary": "#000666",
+                        "surface-variant": "#e4e1ea",
+                        "surface": "#fbf8ff",
+                        "background": "#fbf8ff",
+                        "on-error": "#ffffff",
+                        "primary-container": "#1a237e",
+                        "surface-container-low": "#f5f2fb",
+                        "surface-container-highest": "#e4e1ea",
+                        "on-primary-container": "#8690ee",
+                        "error": "#ba1a1a",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "surface-container": "#efecf5",
+                        "surface-tint": "#4c56af",
+                        "outline-variant": "#c6c5d4",
+                        "tertiary-container": "#5c1800",
+                        "on-secondary-container": "#fefcff",
+                        "on-secondary": "#ffffff",
+                        "inverse-primary": "#bdc2ff",
+                        "secondary-fixed-dim": "#b0c6ff",
+                        "secondary-container": "#0f6df3",
+                        "surface-bright": "#fbf8ff",
+                        "on-secondary-fixed": "#001945",
+                        "tertiary-fixed-dim": "#ffb59d",
+                        "tertiary-fixed": "#ffdbd0",
+                        "on-primary-fixed-variant": "#343d96",
+                        "on-tertiary-container": "#e17c5a",
+                        "secondary": "#0056c5",
+                        "outline": "#767683",
+                        "on-tertiary-fixed": "#390c00",
+                        "surface-dim": "#dbd9e1",
+                        "on-surface": "#1b1b21",
+                        "on-background": "#1b1b21",
+                        "on-tertiary-fixed-variant": "#7b2e12",
+                        "surface-container-high": "#eae7ef",
+                        "inverse-surface": "#303036",
+                        "on-surface-variant": "#454652",
+                        "secondary-fixed": "#d9e2ff",
+                        "on-secondary-fixed-variant": "#00429b",
+                        "tertiary": "#380b00",
+                        "on-error-container": "#93000a",
+                        "inverse-on-surface": "#f2eff8",
+                        "on-primary-fixed": "#000767",
+                        "primary-fixed-dim": "#bdc2ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "md": "16px",
+                        "sm": "8px",
+                        "xl": "32px",
+                        "base": "4px",
+                        "gutter": "16px",
+                        "xs": "4px",
+                        "margin-mobile": "16px",
+                        "lg": "24px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-sm": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "price-display": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "price-display": ["22px", { "lineHeight": "28px", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .pb-safe { padding-bottom: env(safe-area-inset-bottom); }
+        .pt-safe { padding-top: env(safe-area-inset-top); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-lg antialiased">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface dark:bg-background border-b border-outline-variant dark:border-outline shadow-sm flex justify-between items-center px-margin-mobile h-16 pt-safe">
+<button class="text-primary dark:text-primary-fixed-dim font-headline-sm text-headline-sm hover:bg-surface-container dark:hover:bg-surface-container-high transition-colors duration-200 rounded-full p-2 flex items-center justify-center focus:outline-none">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<div class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed flex-1 text-center">
+            AK STAR STORE
+        </div>
+<div class="w-10 h-10 rounded-full overflow-hidden border border-outline-variant hover:bg-surface-container transition-colors duration-200">
+<img alt="User profile avatar" class="w-full h-full object-cover" data-alt="A clean, minimalist 3D rendering of a generic user profile avatar. The avatar is composed of smooth, featureless geometric shapes in bright, contrasting colors like deep indigo and crisp white, set against a pristine white background. The style is modern corporate, exuding a sense of security and professionalism in a high-end software marketplace." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5gH9VplTkFhYoQpPIcnuAvpcngTYp8MNGv88YXocim3lZG_-xh3TabxU0NQwnEPrO9ioZ8FJHKkwA52FHpgZ2ziFHwtOVtM7rvPypmS_u-kFFduDeD4Ec6I1vTxVZDG-8CXT8ZEDKiLX_qyTr7AY4wwuOgGstg1CmUG8c-jkhS-bOiPejLJrVLIZawiAsOPA4bJ9HtpkORnOhW7ebinK_4jlYM8giVYCeCUVMAT3gpboq23XqFwHcfw"/>
+</div>
+</header>
+<!-- Main Content -->
+<main class="pt-24 pb-32 md:pb-24 max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop space-y-xl">
+<!-- Header Section -->
+<section class="flex flex-col md:flex-row gap-lg md:items-start">
+<div class="flex-shrink-0 w-32 h-32 md:w-48 md:h-48 rounded-xl shadow-sm border border-outline-variant overflow-hidden">
+<img alt="Pro Video Editor X Icon" class="w-full h-full object-cover" data-alt="A high-quality, glossy app icon for a professional video editing software. The icon features a sleek, abstract representation of a camera lens or play button, designed with modern digital gradients transitioning from deep indigo (#1a237e) to electric blue (#2979FF). The design is clean, minimalist, and sits against a pure white background, reflecting a premium, high-tech marketplace aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcmqsymv1mMbN597eE2nYxr2J-bFf_nO8LMUqx-q_yDq1w4dK76BD7CE-p6z9AFN67CqZS-VT15X9BbbH8HXhPymN-dv6PGnevpv9JXlpHAvn-9MaLJhgfysZcd2hsuvr5X98WtoEqa4Ds3pzICfCHubI_WUC2t2-umz-ZqbPEFEP6vLKNFj_ofhT37X7QOq28UOU35l348wBJ43y_DZac0XCT_2OfmhiWKFs8VC36pC1cH8aGsXAGoA"/>
+</div>
+<div class="flex-1 space-y-sm flex flex-col justify-center">
+<h1 class="font-display-lg text-display-lg text-on-background">Pro Video Editor X</h1>
+<div class="flex items-center gap-xs">
+<span class="font-headline-sm text-headline-sm text-primary">Akama Tech</span>
+<span class="material-symbols-outlined text-secondary text-[20px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Video Players &amp; Editors</p>
+<div class="flex items-center gap-md pt-xs">
+<div class="flex items-center gap-xs">
+<span class="font-headline-sm text-headline-sm text-on-background">4.8</span>
+<div class="flex text-amber-500">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]">star_half</span>
+</div>
+<span class="font-body-md text-body-md text-on-surface-variant">(1.2k)</span>
+</div>
+</div>
+<!-- Desktop Actions -->
+<div class="hidden md:flex flex-wrap gap-md mt-md pt-sm">
+<button class="bg-primary text-on-primary font-headline-sm text-headline-sm px-6 py-3 rounded-lg shadow-sm hover:bg-primary-container hover:shadow-md transition-all duration-200">
+                        Buy Now - $89.99/yr
+                    </button>
+<button class="bg-surface border border-outline font-headline-sm text-headline-sm text-primary px-6 py-3 rounded-lg hover:bg-surface-container-low transition-colors duration-200">
+                        Start 7-Day Trial
+                    </button>
+<button aria-label="Add to Wishlist" class="p-3 rounded-full border border-outline-variant hover:bg-surface-container-low transition-colors duration-200 text-on-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+<button aria-label="Share" class="p-3 rounded-full border border-outline-variant hover:bg-surface-container-low transition-colors duration-200 text-on-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined">share</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Mobile Actions (Sticky Bottom) -->
+<div class="fixed bottom-0 left-0 w-full bg-surface border-t border-outline-variant p-margin-mobile z-40 md:hidden flex flex-col gap-sm pb-safe shadow-[0_-4px_20px_rgba(26,35,126,0.05)]">
+<button class="w-full bg-primary text-on-primary font-headline-sm text-headline-sm py-3 rounded-lg shadow-sm active:scale-[0.98] transition-transform duration-150 flex items-center justify-center gap-sm">
+                Buy Now <span class="font-price-display text-price-display">- $89.99/yr</span>
+</button>
+<div class="flex gap-sm">
+<button class="flex-1 bg-surface border border-outline font-headline-sm text-headline-sm text-primary py-3 rounded-lg active:bg-surface-container-low transition-colors duration-200">
+                    7-Day Trial
+                </button>
+<button class="px-4 border border-outline-variant rounded-lg text-on-surface-variant active:bg-surface-container-low flex items-center justify-center transition-colors duration-200">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+</div>
+<!-- Gallery Section -->
+<section>
+<div class="flex overflow-x-auto gap-md hide-scrollbar pb-sm snap-x snap-mandatory">
+<div class="snap-center shrink-0 w-[280px] md:w-[400px] aspect-video rounded-lg overflow-hidden border border-outline-variant shadow-sm relative group cursor-pointer">
+<img alt="Screenshot 1" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="A clean, modern user interface screenshot of a professional video editing timeline. The software UI features a dark mode aesthetic with deep indigo (#1a237e) panels and a bright electric blue (#2979FF) playhead. Multiple video and audio tracks are visible, displaying colorful waveforms and clip thumbnails against a structured, functional layout. The design implies precision and technical capability." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjmoxIsQdeAdxfEH564bUpBhQHRqIMmfMcM2tUc-xDS9vGKJBlvq1QwtiErVff9YNzJWZw2vrbuKD6KFGotlbnlNIYXXOdFzGSujsKDxx33PHPsS6jE7CuHjqAtR8a-_3-hKl1TPQpvIRr1UW6y1IjUHa2stiYXsIPeoYQFPanleTQlwYE8FmY3cH_xZCeLfFf4741Rn3tGzwhOSkM6Vx7STC2NZzsr-llI1lL37nWFSBufVbfkLViAg"/>
+<div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors duration-300"></div>
+</div>
+<div class="snap-center shrink-0 w-[280px] md:w-[400px] aspect-video rounded-lg overflow-hidden border border-outline-variant shadow-sm relative group cursor-pointer">
+<img alt="Screenshot 2" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="A sleek software interface showcasing a color grading panel in a professional video editor. The UI is modern and structured, with detailed color wheels, curves, and sliders set against a dark, corporate-modern background. Subtle glowing accents in electric blue highlight the active controls, conveying a sense of advanced functionality and premium design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDedKdnw5zosP72tAbap2VhsChPFnXf1ZaIDfytMTvDQ3iOQDqnp7b4VwceZa9i_l660b2vPbt2JF3Zv5wBJR_VGDNXKiIrq7two0wv2PD1Iz0CW7_wV9Xl6q-GWnWH6jE-bgoX1YexxWjLW-W5JhR5EKzL7v_9HXZd_Y1cQRg2YuLpwJ5xKrdq-EXhLHxaIflZj6D30_iKIWwzhoVYHkRfpSFL_YBoKrjkAacoJrZPQN9AaDFGZqFOtQ"/>
+<div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors duration-300"></div>
+</div>
+<div class="snap-center shrink-0 w-[280px] md:w-[400px] aspect-video rounded-lg overflow-hidden border border-outline-variant shadow-sm relative group cursor-pointer">
+<img alt="Screenshot 3" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="A sharp, organized export settings window within a video editing application. The interface presents a clean grid of options for resolution, format, and bitrate, using a light mode aesthetic with crisp typography and subtle tonal layers. The 'Export' button is prominently highlighted in primary indigo, emphasizing clarity and ease of use in a professional tool." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9_lC94BYCV6HRg2WrXqxHVbAYTFtaZIVLI9B1OjUAMgidIUigACgi-emGT-fWEcy6N-1HwQ7tfKqOw6_zvU-OWVgBLgaqZFGdxtR3XW7z7jrP_4KltKZ-EJ1fUFIodR8vF_MgW5gL7JLPTNcs1OwdyFAggRfBu2XJ1oTuteEb335dGYT3z-yk3GjgwEKM8uJ2jHqpdKNuv1hpKiF8qMNWgXAVq1_3GlYNUW33H6Ix164aRzNAKqL7RA"/>
+<div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors duration-300"></div>
+</div>
+</div>
+</section>
+<!-- Description Section -->
+<section class="space-y-sm">
+<h2 class="font-headline-sm text-headline-sm text-on-background">About this app</h2>
+<div class="font-body-lg text-body-lg text-on-surface-variant space-y-4">
+<p>
+                    Pro Video Editor X is the industry-leading tool for mobile and desktop creators. Harness the power of advanced multi-track editing, real-time 4K rendering, and AI-driven color grading in a seamlessly designed, professional workspace.
+                </p>
+<div class="hidden" id="full-description">
+<p class="mt-4">
+                        Built for performance and precision, Version 3 introduces a entirely rewritten render engine, optimizing battery life while delivering uncompromised quality. Secure your project assets with our integrated digital vault backup system.
+                    </p>
+<ul class="list-disc pl-5 mt-2 space-y-1">
+<li>Unlimited track layering (video, audio, graphics)</li>
+<li>Non-destructive editing workflow</li>
+<li>Comprehensive LUT support and advanced color scopes</li>
+<li>Keyframe animation for all properties</li>
+</ul>
+</div>
+</div>
+<button class="text-secondary font-label-md text-label-md uppercase tracking-wider hover:underline focus:outline-none" onclick="document.getElementById('full-description').classList.toggle('hidden'); this.textContent = this.textContent === 'READ MORE' ? 'READ LESS' : 'READ MORE';">Read More</button>
+</section>
+<!-- App Info Grid -->
+<section class="grid grid-cols-2 md:grid-cols-4 gap-md">
+<div class="bg-surface-container-low border border-outline-variant rounded-lg p-md flex flex-col items-start shadow-[0_4px_20px_rgba(26,35,126,0.05)]">
+<span class="material-symbols-outlined text-primary mb-xs">tag</span>
+<span class="font-label-md text-label-md text-on-surface-variant uppercase">Version</span>
+<span class="font-headline-sm text-headline-sm text-on-background">v3.2.1</span>
+</div>
+<div class="bg-surface-container-low border border-outline-variant rounded-lg p-md flex flex-col items-start shadow-[0_4px_20px_rgba(26,35,126,0.05)]">
+<span class="material-symbols-outlined text-primary mb-xs">update</span>
+<span class="font-label-md text-label-md text-on-surface-variant uppercase">Updated</span>
+<span class="font-headline-sm text-headline-sm text-on-background">Oct 24, 2023</span>
+</div>
+<div class="bg-surface-container-low border border-outline-variant rounded-lg p-md flex flex-col items-start shadow-[0_4px_20px_rgba(26,35,126,0.05)]">
+<span class="material-symbols-outlined text-primary mb-xs">save</span>
+<span class="font-label-md text-label-md text-on-surface-variant uppercase">Size</span>
+<span class="font-headline-sm text-headline-sm text-on-background">45.2 MB</span>
+</div>
+<div class="bg-surface-container-low border border-outline-variant rounded-lg p-md flex flex-col items-start shadow-[0_4px_20px_rgba(26,35,126,0.05)]">
+<span class="material-symbols-outlined text-primary mb-xs">download</span>
+<span class="font-label-md text-label-md text-on-surface-variant uppercase">Installs</span>
+<span class="font-headline-sm text-headline-sm text-on-background">50k+</span>
+</div>
+</section>
+<!-- What's New -->
+<section class="bg-surface border border-outline-variant rounded-lg p-md shadow-sm">
+<h2 class="font-headline-sm text-headline-sm text-on-background mb-sm">What's New in v3.2.1</h2>
+<ul class="font-body-md text-body-md text-on-surface-variant list-disc pl-5 space-y-1">
+<li>Significant performance improvements for 4K rendering on mobile devices.</li>
+<li>Added 15 new cinematic color grading filters.</li>
+<li>Resolved an issue causing audio sync drift in projects longer than 30 minutes.</li>
+</ul>
+<a class="inline-flex items-center gap-xs mt-md text-secondary font-label-md text-label-md uppercase tracking-wider hover:underline" href="#">
+                View Version History
+                <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+</section>
+</main>
+</body></html>

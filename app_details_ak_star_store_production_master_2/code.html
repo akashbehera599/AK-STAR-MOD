@@ -1,0 +1,384 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
+<title>App Details - AK STAR STORE</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-high": "#eae7ee",
+                        "outline-variant": "#c6c5d4",
+                        "on-primary-container": "#8690ee",
+                        "tertiary-fixed": "#dfe0ff",
+                        "error-container": "#ffdad6",
+                        "tertiary-container": "#19237e",
+                        "tertiary-fixed-dim": "#bdc2ff",
+                        "inverse-primary": "#bdc2ff",
+                        "secondary": "#0858c7",
+                        "skeleton-base": "#e4e1ea",
+                        "on-tertiary-fixed-variant": "#333d95",
+                        "status-warning": "#ff8f00",
+                        "surface-border": "#c6c5d4",
+                        "on-primary-fixed-variant": "#343d96",
+                        "primary-fixed-dim": "#bdc2ff",
+                        "primary-container": "#1a237e",
+                        "primary-fixed": "#e0e0ff",
+                        "status-error": "#d32f2f",
+                        "surface-variant": "#e4e1e8",
+                        "surface-dim": "#dbd9e0",
+                        "surface-tint": "#4c56af",
+                        "on-tertiary-fixed": "#000865",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-container": "#002761",
+                        "on-error": "#ffffff",
+                        "on-background": "#1b1b20",
+                        "on-tertiary-container": "#8690ed",
+                        "surface-bright": "#fbf8ff",
+                        "inverse-surface": "#303035",
+                        "secondary-container": "#558dfe",
+                        "skeleton-highlight": "#f5f2fb",
+                        "on-surface-variant": "#454652",
+                        "secondary-fixed-dim": "#b0c6ff",
+                        "error": "#ba1a1a",
+                        "secondary-fixed": "#d9e2ff",
+                        "tertiary": "#000864",
+                        "surface-container-lowest": "#ffffff",
+                        "background": "#fbf8ff",
+                        "surface-container": "#efedf4",
+                        "status-success": "#2e7d32",
+                        "on-tertiary": "#ffffff",
+                        "surface": "#fbf8ff",
+                        "outline": "#767683",
+                        "surface-container-low": "#f5f2f9",
+                        "on-error-container": "#93000a",
+                        "on-surface": "#1b1b20",
+                        "primary": "#1a237e",
+                        "surface-container-highest": "#e4e1e8",
+                        "on-secondary-fixed": "#001944",
+                        "inverse-on-surface": "#f2eff6",
+                        "on-secondary-fixed-variant": "#00429a",
+                        "on-primary-fixed": "#000767",
+                        "on-primary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "xs": "4px",
+                        "container-max": "1280px",
+                        "md": "16px",
+                        "xl": "32px",
+                        "gutter": "16px",
+                        "margin-desktop": "64px",
+                        "lg": "24px",
+                        "base": "4px",
+                        "sm": "8px"
+                    },
+                    "fontFamily": {
+                        "price-display": ["Inter"],
+                        "body-md": ["Inter"],
+                        "label-md": ["Inter"],
+                        "display-lg-mobile": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-sm": ["Inter"],
+                        "headline-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "price-display": ["22px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "display-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "700" }],
+                        "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: theme('colors.background');
+            color: theme('colors.on-background');
+            -webkit-font-smoothing: antialiased;
+            min-height: max(884px, 100dvh);
+            padding-top: 64px; /* TopAppBar space */
+            padding-bottom: 80px; /* BottomNavBar space */
+        }
+        
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        .plan-radio:checked + div {
+            border-color: theme('colors.primary');
+            background-color: theme('colors.primary-fixed');
+            box-shadow: 0px 4px 20px rgba(26, 35, 126, 0.08);
+        }
+        
+        .plan-radio:checked + div .check-icon {
+            opacity: 1;
+            transform: scale(1);
+        }
+    </style>
+</head>
+<body class="md:pb-0">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface dark:bg-surface-container-highest border-b border-outline-variant dark:border-outline shadow-sm flex justify-between items-center px-margin-mobile h-16 transition-colors duration-200">
+<button aria-label="Menu" class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-variant/50 dark:hover:bg-surface-variant/20 transition-colors text-primary dark:text-primary-fixed-dim">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed-dim">AK STAR STORE</h1>
+<button aria-label="User Profile" class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-variant/50 dark:hover:bg-surface-variant/20 transition-colors">
+<div class="w-8 h-8 rounded-full bg-primary-fixed flex items-center justify-center text-primary font-headline-sm">
+                U
+            </div>
+</button>
+</header>
+<main class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-lg space-y-xl">
+<!-- App Header Section -->
+<section class="flex flex-col md:flex-row gap-lg items-start">
+<!-- App Icon -->
+<div class="w-32 h-32 md:w-48 md:h-48 rounded-xl border border-surface-border bg-surface-container overflow-hidden shrink-0 shadow-sm relative">
+<!-- Using dummy image since schema doesn't provide binary -->
+<img class="w-full h-full object-cover" data-alt="App Icon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4d-2GaRBNZ7DXNiqXYkpI8K26EEp2dP7V_EwM4MZ9nKQWr0Yri-i6ZluZL3Uf_zidV8P9BqL6OpL5W2oCB6H1BIb12SFhJ2ge09FZyx7ipLhiGJ-h_bPY4s4YpmJfaC4pwPijC0E5arI7x-mcPOdY5CcM1qSO0S4aZ4qTdM7w_18pMgmjHPOOb2gbhfzA0Y7DK40p8vRs9Qfz9Ff0oXohvzOiikasOoXjX0JZsWuVOztzGHuEwQ3Cvw">
+<!-- Access Badge (Dynamic based on accessType) -->
+<div class="absolute top-2 right-2 bg-primary text-on-primary font-label-md text-label-md px-2 py-1 rounded-full flex items-center gap-1 shadow-sm uppercase">
+                    PREMIUM
+                </div>
+</div>
+<!-- App Info -->
+<div class="flex flex-col gap-sm flex-grow w-full">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface" id="appName">Secure Cloud Sync Pro</h1>
+<p class="font-headline-sm text-headline-sm text-primary" id="developerName">NexaCore Systems</p>
+<div class="flex items-center gap-xs text-on-surface-variant font-body-md text-body-md">
+<a class="hover:text-primary transition-colors" href="#" id="categoryLink">Productivity / Enterprise</a>
+</div>
+<!-- Action Bar (Primary Action + Wishlist) -->
+<div class="flex items-center gap-md mt-sm w-full md:w-auto">
+<!-- Dynamic Button Area based on Access Matrix -->
+<button class="flex-1 md:flex-none bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md py-3 px-xl rounded-lg transition-colors flex items-center justify-center gap-sm active:scale-95 duration-150 shadow-sm" id="primaryActionButton"><span class="material-symbols-outlined text-[20px]" id="actionIcon">download</span><span id="actionText" class="">DOWNLOAD APK</span></button>
+<button class="w-12 h-12 flex items-center justify-center rounded-lg border border-surface-border text-on-surface hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined">bookmark_add</span>
+</button>
+</div><div class="flex items-center gap-xs mt-2 text-status-success font-label-md text-[10px] uppercase tracking-wider"><span class="material-symbols-outlined text-[14px]">verified_user</span><span class="">Secure Professional Hosting</span></div>
+<!-- Status Message Area (e.g. Trial Active, Expired) -->
+<p class="font-label-md text-label-md text-outline mt-1 hidden" id="accessStatusMessage"></p>
+</div>
+</section>
+<!-- Stats Row -->
+<section class="grid grid-cols-4 gap-sm md:gap-md border-y border-surface-border py-md bg-surface-container-low rounded-lg px-md text-center md:text-left">
+<div class="flex flex-col items-center md:items-start gap-xs">
+<div class="flex items-center gap-1 text-on-surface font-headline-sm text-headline-sm">
+<span class="">4.8</span>
+<span class="material-symbols-outlined fill text-[16px] md:text-[20px] text-status-warning">star</span>
+</div>
+<span class="font-label-md text-label-md text-outline text-[10px] md:text-[12px]">12.5k</span>
+</div>
+<div class="w-px h-8 bg-surface-border hidden md:block mx-auto"></div>
+<div class="flex flex-col items-center md:items-start gap-xs">
+<span class="text-on-surface font-headline-sm text-headline-sm" id="totalDownloads">1M+</span>
+<span class="font-label-md text-label-md text-outline text-[10px] md:text-[12px]">Downloads</span>
+</div>
+<div class="w-px h-8 bg-surface-border hidden md:block mx-auto"></div>
+<div class="flex flex-col items-center md:items-start gap-xs">
+<span class="text-on-surface font-headline-sm text-headline-sm text-sm md:text-xl truncate w-full" id="latestVersion">v4.2.1</span>
+<span class="font-label-md text-label-md text-outline text-[10px] md:text-[12px]">Version</span>
+</div>
+<div class="w-px h-8 bg-surface-border hidden md:block mx-auto"></div>
+<div class="flex flex-col items-center md:items-start gap-xs">
+<span class="text-on-surface font-headline-sm text-headline-sm text-sm md:text-xl">42.5M</span>
+<span class="font-label-md text-label-md text-outline text-[10px] md:text-[12px]">Size</span>
+</div>
+</section>
+<!-- Screenshot Gallery -->
+<section class="space-y-sm">
+<h2 class="font-headline-sm text-headline-sm text-on-surface px-1">Screenshots</h2>
+<div class="flex overflow-x-auto hide-scrollbar gap-md pb-sm px-1 snap-x">
+<!-- Real Screenshots will map here -->
+<div class="shrink-0 w-64 h-36 rounded-xl bg-surface-container overflow-hidden snap-center border border-surface-border">
+<img alt="Screenshot 1" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQMM8d6VY_p6vewv7aeGQbOIRFm0hzdFkbSIyN4K6E5HKzMIFIXpyAaFlYazpgIvS2o6AGfQ1pbYSmha_elMDKNfiLq8GB_Erwaw1wKz78M6lv8XENK55fcYhdaba55FKJWF7ZAglcNiu9y2MGyjUJ0e8hq2P7wA9CKfltYHpVq5MRMqTHq0bCVyPRD2qP7mcye_aM0QAHthCwsNCyr5_2UfflkuPmEhT8lT67sGNvKid-vwr5Jt3zQw">
+</div>
+<div class="shrink-0 w-64 h-36 rounded-xl bg-surface-container overflow-hidden snap-center border border-surface-border">
+<img alt="Screenshot 2" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuApPhzYI38HNBKQFYNGQvr0YzQjMyDJrUavI-8cICLv4daUro8VflRsp4Ye-g72czYv3oy-csmSMAfd6N8LMX4LmPMTCUjAjcWWZ56b-O03Cw4hQM3mG5wnI5CDB9y8b-gZGBbDrft9W1z1q_-B1cW5H2-bSUmyn6nAO4Q74vfyznvW-7A3rN-zghYZMsHbqA4zG0-hLsNG068AxISgkjAYHvm7pkubqCv3skbJdpsSA8CSZhicygQkuw">
+</div>
+<div class="shrink-0 w-64 h-36 rounded-xl bg-surface-container overflow-hidden snap-center border border-surface-border">
+<img alt="Screenshot 3" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBw28CLPyWbfNOURpYAi8hJAYeXN9DkILHuKeTvCNpf-jT8rocZZyRiGzIIv6BBHxrkVaDjKk17wHuH31_r8-K2OpRVIaClFE2p7GNqsVwZNfRzmT7zweJK2F8hR2Fb8TbKc8-yJkFC-5Uigr_55qHK_3sLapH6Hq-nKsBhbVzWh0kVCgteFVbG8sGotIA0TZWxMP2ZuSRmcjZXl01L85oJrnuSuoKUHiQiZkFi3PGQcQL32V_XZku9YQ">
+</div>
+</div>
+</section>
+<!-- License Plans (Visible if Access is PAID/EXPIRED) -->
+<section class="space-y-md" id="plansSection">
+<div class="flex items-center justify-between">
+<h2 class="font-headline-md text-headline-md text-on-surface">Choose Your License</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+<label class="relative cursor-pointer group">
+<input class="plan-radio hidden" name="license_plan" type="radio" value="30">
+<div class="border border-surface-border rounded-xl p-md bg-surface transition-all duration-200 group-hover:border-primary group-hover:shadow-sm h-full flex flex-col">
+<div class="flex justify-between items-start mb-sm">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">30 Days</h3>
+<div class="w-6 h-6 rounded-full border-2 border-outline-variant flex items-center justify-center bg-surface relative">
+<div class="check-icon w-3 h-3 bg-primary rounded-full opacity-0 transform scale-0 transition-all duration-200 absolute"></div>
+</div>
+</div>
+<div class="font-price-display text-price-display text-primary mb-md">₹ 299</div>
+<ul class="space-y-sm font-body-md text-body-md text-on-surface-variant flex-grow">
+<li class="flex items-center gap-sm"><span class="material-symbols-outlined text-[16px] text-primary">check</span> Full Access</li>
+</ul>
+</div>
+</label>
+<label class="relative cursor-pointer group">
+<input checked="" class="plan-radio hidden" name="license_plan" type="radio" value="90">
+<div class="border border-primary rounded-xl p-md bg-primary-fixed shadow-sm transition-all duration-200 h-full flex flex-col relative overflow-hidden">
+<div class="absolute top-0 right-0 bg-primary text-on-primary font-label-md text-label-md px-3 py-1 rounded-bl-lg">Most Popular</div>
+<div class="flex justify-between items-start mb-sm mt-sm">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">90 Days</h3>
+<div class="w-6 h-6 rounded-full border-2 border-primary flex items-center justify-center bg-surface relative">
+<div class="check-icon w-3 h-3 bg-primary rounded-full opacity-1 transform scale-100 transition-all duration-200 absolute"></div>
+</div>
+</div>
+<div class="flex items-baseline gap-2 mb-md">
+<span class="font-price-display text-price-display text-primary">₹ 749</span>
+</div>
+<ul class="space-y-sm font-body-md text-body-md text-on-surface-variant flex-grow">
+<li class="flex items-center gap-sm"><span class="material-symbols-outlined text-[16px] text-primary">check</span> Priority Support</li>
+</ul>
+</div>
+</label>
+<label class="relative cursor-pointer group">
+<input class="plan-radio hidden" name="license_plan" type="radio" value="365">
+<div class="border border-surface-border rounded-xl p-md bg-surface transition-all duration-200 group-hover:border-primary group-hover:shadow-sm h-full flex flex-col">
+<div class="flex justify-between items-start mb-sm">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">365 Days</h3>
+<div class="w-6 h-6 rounded-full border-2 border-outline-variant flex items-center justify-center bg-surface relative">
+<div class="check-icon w-3 h-3 bg-primary rounded-full opacity-0 transform scale-0 transition-all duration-200 absolute"></div>
+</div>
+</div>
+<div class="flex items-baseline gap-2 mb-md">
+<span class="font-price-display text-price-display text-primary">₹ 2,499</span>
+</div>
+<ul class="space-y-sm font-body-md text-body-md text-on-surface-variant flex-grow">
+<li class="flex items-center gap-sm"><span class="material-symbols-outlined text-[16px] text-primary">check</span> 24/7 Premium Support</li>
+</ul>
+</div>
+</label>
+</div>
+</section>
+<!-- Description & Details -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-xl">
+<div class="md:col-span-2 space-y-md">
+<h2 class="font-headline-md text-headline-md text-on-surface">About this app</h2>
+<div class="font-body-lg text-body-lg text-on-surface-variant space-y-sm relative">
+<p class="font-bold" id="shortDescription">The ultimate enterprise-grade synchronization tool for professionals.</p>
+<p class="line-clamp-3" id="description">Ensure your critical data is backed up, encrypted, and available across all your devices instantly. Features include military-grade AES-256 encryption, granular permission controls, and real-time collaborative workspaces. Designed for teams who demand reliability without compromising security.</p>
+<button class="text-primary font-label-md text-label-md hover:underline mt-2" onclick="this.previousElementSibling.classList.remove('line-clamp-3'); this.remove();">Read More</button>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-lg">Features</h3>
+<ul class="list-disc pl-md space-y-1 font-body-md text-body-md text-on-surface-variant">
+<li class="">AES-256 Encryption</li>
+<li class="">Real-time Collaboration</li>
+<li class="">Granular Permissions</li>
+</ul>
+</div>
+<div class="space-y-md">
+<div class="bg-surface-container-low p-md rounded-xl border border-surface-border h-fit space-y-md">
+<div class="flex items-center gap-sm text-on-surface">
+<span class="material-symbols-outlined">update</span>
+<h3 class="font-headline-sm text-headline-sm">What's New</h3>
+</div>
+<div class="font-body-md text-body-md text-on-surface-variant space-y-sm">
+<p class=""><strong id="whatsNewVersion">Version 4.2.1</strong></p>
+<ul class="list-disc pl-md space-y-1">
+<li class="">Optimized sync engine for large files (&gt;2GB).</li>
+<li class="">Resolved battery drain issue.</li>
+</ul>
+<button class="text-primary font-label-md text-label-md hover:underline w-full text-left mt-2" onclick="alert('Loading full version history...');">Version History</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Reviews Section -->
+<section class="space-y-md pb-md border-t border-surface-border pt-md">
+<h2 class="font-headline-md text-headline-md text-on-surface">Ratings &amp; Reviews</h2>
+<div class="font-body-md text-body-md text-on-surface-variant">
+<p class="">Real user reviews will populate here based on authenticated user feedback.</p>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 bg-surface dark:bg-surface-container-highest border-t border-outline-variant dark:border-outline shadow-lg flex justify-around items-center h-20 pb-safe px-base transition-transform duration-100">
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim active:scale-95 transition-transform duration-100 w-16">
+<span class="material-symbols-outlined mb-1">home</span>
+<span class="font-label-md text-[10px]">Home</span>
+</button>
+<button class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container dark:bg-secondary-container dark:text-on-secondary-container rounded-xl px-4 py-1 active:scale-95 transition-transform duration-100 w-16">
+<span class="material-symbols-outlined mb-1">apps</span>
+<span class="font-label-md text-[10px]">Apps</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim active:scale-95 transition-transform duration-100 w-16">
+<span class="material-symbols-outlined mb-1">search</span>
+<span class="font-label-md text-[10px]">Search</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim active:scale-95 transition-transform duration-100 w-16">
+<span class="material-symbols-outlined mb-1">verified</span>
+<span class="font-label-md text-[10px]">Licenses</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim active:scale-95 transition-transform duration-100 w-16">
+<span class="material-symbols-outlined mb-1">person</span>
+<span class="font-label-md text-[10px]">Profile</span>
+</button>
+</nav>
+<script>
+        // Master Template Access Matrix Simulator
+        document.addEventListener('DOMContentLoaded', () => {
+            const btn = document.getElementById('primaryActionButton');
+            const icon = document.getElementById('actionIcon');
+            const text = document.getElementById('actionText');
+            const statusMsg = document.getElementById('accessStatusMessage');
+            const plansSection = document.getElementById('plansSection');
+            
+            // Simulating security handshake on click
+            btn.addEventListener('click', () => {
+                const originalText = text.textContent;
+                const originalIcon = icon.textContent;
+                
+                text.textContent = "Authorizing...";
+                icon.textContent = "lock";
+                btn.classList.add('opacity-75', 'cursor-wait');
+                
+                setTimeout(() => {
+                    text.textContent = originalText;
+                    icon.textContent = originalIcon;
+                    btn.classList.remove('opacity-75', 'cursor-wait');
+                    // Logic to process download or payment...
+                }, 1500);
+            });
+        });
+    </script>
+
+
+</body></html>
